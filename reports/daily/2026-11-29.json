@@ -1,0 +1,320 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T04:05:49.556653+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "enduser.fun",
+      "name": "END USER：和四个大模型比谁更难猜",
+      "slug": "end-user",
+      "description": "一个每日小游戏：每天同样的 5 道题，你先看到四个大模型有多大概率猜中你的答案，再在 25 秒内写下一个答案。你越难被预测、击中的模型越多，得分越高，全部击穿机器就算「不可提示」。",
+      "url": "https://enduser.fun/",
+      "homepage": "https://enduser.fun/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/enduser.fun.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 游戏",
+        "人机对比",
+        "每日一题",
+        "反可预测性",
+        "免费"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50682670",
+      "firstSeen": "2026-11-28T22:13:41+00:00",
+      "analysis": {
+        "targetAudience": "喜欢每日小游戏、对 AI 与人类差异好奇的普通网民与研究参与者。",
+        "useCases": [
+          "每天花两分钟做一组「反预测」挑战",
+          "和朋友对赌谁更难被 AI 猜中",
+          "给语言学/认知研究者提供匿名人类答案样本",
+          "在社交媒体晒「不可提示」成绩"
+        ],
+        "designIntent": "创作者想用游戏化的方式让人亲身体会「AI 可预测性」这件事：与其读文章讨论模型是否理解人，不如让你亲手打败它。刻意不展示机器答案，只给出概率，保护游戏的悬念。",
+        "problemSolved": "关于「AI 是否懂人」的讨论多为抽象观点，缺可感知的数据与体验。它把问题变成一场每天五分钟的对抗，顺手沉淀了人类答案的分布数据供研究使用。",
+        "tags": [
+          "AI 游戏",
+          "人机差异",
+          "每日挑战",
+          "轻量娱乐",
+          "研究数据"
+        ],
+        "score": 8,
+        "scoreReason": "把抽象的「模型可预测性」做成有反馈循环的每日游戏，玩法原创、上手零门槛，且有研究数据这一层公益属性。扣分在内容天花板：每日 5 题，长期留存依赖题目设计与排行榜运营。",
+        "competitors": [
+          {
+            "name": "Human or Not",
+            "url": "https://www.humanornot.ai/",
+            "comparison": "判断对方是人还是 AI 的对话游戏，偏社交实验；END USER 反向让 AI 预测你。"
+          },
+          {
+            "name": "Wikipedia:Guess the AI",
+            "url": "https://www.nytimes.com/games",
+            "comparison": "主流媒体的每日小游戏矩阵，玩法成熟但不涉及模型预测。"
+          },
+          {
+            "name": "ChatGPT 自带图灵测试类 prompt",
+            "url": "https://chat.openai.com/",
+            "comparison": "用户自娱自乐，无统一题库与排行榜，也没有横向对比四个模型。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1332846",
+      "name": "Woomool：让思考变可见的 AI 画布",
+      "slug": "woomool",
+      "description": "一款设计克制的无限画布工具，把笔记、资料、视频和 AI 对话放在同一空间里。命名为「井」，主打先自己想清楚，再让 AI 帮手——AI 助手 Ziggy 只在你开口时才回应。",
+      "url": "https://woomool.ai/",
+      "homepage": "https://woomool.ai/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1332846.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 画布",
+        "知识管理",
+        "思维整理",
+        "协作",
+        "韩国团队"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/woomool",
+      "firstSeen": "2026-11-26T21:09:46-08:00",
+      "analysis": {
+        "targetAudience": "需要大量思考与写作的知识工作者、研究者、内容创作者和产品经理。",
+        "useCases": [
+          "把零散灵感在画布上铺开后归纳成结构",
+          "边看 YouTube 讲座边在画布上记要点与摘要",
+          "和 AI 助手 Ziggy 语音对话，让它把口头想法落到画布",
+          "多人实时在同一画布上共创方案",
+          "把画布内容整理成文章草稿"
+        ],
+        "designIntent": "作者认为 AI 越强，人越容易把「思考」本身外包出去，因此刻意把 AI 设计成被动响应的伙伴（Ziggy 只在你提问时回答），并把画布放在线性笔记之上，让你先看见全局再动笔。",
+        "problemSolved": "Notion 一类的文档工具是线性结构，复杂、发散的思考很容易被压平成清单；纯思维导图工具又缺少写作与资料消费能力。Woomool 把「发散—归纳—写作」放在同一屏内完成，同时不打断你自己的思路。",
+        "tags": [
+          "无限画布",
+          "AI 助手",
+          "知识管理",
+          "实时协作",
+          "克制设计"
+        ],
+        "score": 8,
+        "scoreReason": "在 Notion、Miro、Heptabase 扎堆的赛道里，「AI 不主动打断你」是个有态度、有辨识度的产品主张，界面质感也在水准之上，PH 当日第 10 名、101 分。短板是生态与导入导出尚弱，MCP/Claude Code 接入还在规划中。",
+        "competitors": [
+          {
+            "name": "Heptabase",
+            "url": "https://heptabase.com/",
+            "comparison": "同为视觉化知识管理画布，本地优先、白板+卡片更成熟，但 AI 能力较弱。"
+          },
+          {
+            "name": "Miro",
+            "url": "https://miro.com/",
+            "comparison": "团队白板龙头，协作与模板丰富，个人深度思考场景偏重、不够安静。"
+          },
+          {
+            "name": "Notion",
+            "url": "https://www.notion.so/",
+            "comparison": "文档与数据库一体，生态庞大但以线性文档为中心，画布是附属功能。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1330192",
+      "name": "Kagi Mail：把等你回复的人顶到最前的私人邮箱",
+      "slug": "kagi-mail",
+      "description": "Kagi 推出的私人邮箱与日历服务，无广告、无追踪，用 AI 把「在等你回复的人」和需要处理的事推到收件箱最前，并用自然语言规则整理邮件。支持自有域名、无限别名与 50GB 空间。",
+      "url": "https://kagimail.com",
+      "homepage": "https://kagimail.com",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1330192.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "私人邮箱",
+        "AI 收件箱",
+        "反追踪",
+        "日历",
+        "订阅制"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/kagi",
+      "firstSeen": "2026-11-24T23:24:38-08:00",
+      "analysis": {
+        "targetAudience": "重视隐私、愿意为工具付费的知识工作者、独立开发者和 Kagi 既有订阅用户。",
+        "useCases": [
+          "让收件箱按「谁在等我回」排序，避免漏掉重要人物",
+          "用一句话给邮件打标签（例如「beta 用户的产品反馈单独归类」）",
+          "直接在收件箱里提问，拿到带出处的答案（含扫描 PDF 内文字）",
+          "把资讯订阅折成信息流，不占主收件箱",
+          "用自定义域名给家人/团队开共享地址"
+        ],
+        "designIntent": "Kagi 的逻辑一贯是「工具干完活就让开」：邮件的第一性任务是快、私密、安全，其次才是帮你判断什么重要。因此 AI 被限定为可关闭的辅助层，权限由用户逐条授予。",
+        "problemSolved": "主流免费邮箱用广告与画像换服务，重要邮件被资讯和通知淹没。Kagi Mail 用付费订阅切断广告动机，再用 AI 排序和自然语言规则把注意力还给「真正等你的人」。",
+        "tags": [
+          "隐私邮箱",
+          "AI 收件箱",
+          "自然语言规则",
+          "开放标准",
+          "付费订阅"
+        ],
+        "score": 9,
+        "scoreReason": "由 Kagi 这样有口碑的团队做完整栈（自建服务端+客户端，基于 Stalwart/JMAP 开放标准），AI 只做排序与检索而不越权，且可一键关闭——在「AI 塞进一切」的当下是少见的克制。扣分在生态早期：原生移动端要到 2027 Q3，联系人功能 Q1 才有。",
+        "competitors": [
+          {
+            "name": "Fastmail",
+            "url": "https://www.fastmail.com/",
+            "comparison": "同样主打隐私与付费的成熟邮箱，标准支持完善，AI 辅助弱于 Kagi Mail。"
+          },
+          {
+            "name": "Superhuman",
+            "url": "https://superhuman.com/",
+            "comparison": "以速度与 AI 撰写见长的邮件客户端，但不提供邮箱服务本身，且价格更高。"
+          },
+          {
+            "name": "Gmail",
+            "url": "https://mail.google.com/",
+            "comparison": "免费、生态无敌，代价是广告画像与追踪像素；Kagi Mail 正面对标这一模式。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v2ex.com/t/1260650",
+      "name": "Magi-2 Video：浏览器里直接出带声 1080p 视频",
+      "slug": "magi-2-video",
+      "description": "一个把 Sand AI 的 MAGI-2 模型包成网页工作台的小站：文生视频、图生视频、参考素材生成三种入口放在同一界面，单条最长 30 秒、1080p 且自带同步音频，按积分计费。",
+      "url": "https://magi2.video/",
+      "homepage": "https://magi2.video/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1260650.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 视频生成",
+        "文生视频",
+        "图生视频",
+        "自带音频",
+        "按积分付费"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1260650",
+      "firstSeen": "2026-11-29T03:24:00+00:00",
+      "analysis": {
+        "targetAudience": "做短视频、产品展示和视觉创意的个人创作者与小型团队。",
+        "useCases": [
+          "用一句描述生成 5-10 秒的带音效短片",
+          "拿产品图当首帧，生成动态展示视频",
+          "上传参考图/参考视频锁定角色与风格",
+          "在 6 种画幅间切换，一条素材分别出横屏与竖屏版本",
+          "先看样片再决定是否买积分"
+        ],
+        "designIntent": "作者把三种生成方式收进一个界面，是想解决「同一支视频要在多个工具间倒腾素材」的麻烦，并在站内放了真实样片和真实出片时间，让用户先判断效果再付费。",
+        "problemSolved": "MAGI-2 只有 API，普通人要么拿不到账号要么不会写请求；同类聚合站又常常把参数藏起来。它提供浏览器即用的工作台、历史记录和失败退积分机制，把门槛降到「会打字就行」。",
+        "tags": [
+          "AI 视频",
+          "MAGI-2",
+          "多模态参考",
+          "1080p 带声",
+          "积分制"
+        ],
+        "score": 7,
+        "scoreReason": "MAGI-2 是 11 月 24 日刚发布的热门模型（480B、原生音视频），把它做成开箱即用的网页是及时的落地；三种入口+真实样片的产品化做得比多数聚合站认真。扣分在它是第三方套壳、按积分计费成本不低，且同类站点正在爆发式增长，护城河浅。",
+        "competitors": [
+          {
+            "name": "Higgsfield",
+            "url": "https://higgsfield.ai/magi-2-intro",
+            "comparison": "官方合作渠道，MAGI-2 每秒 $0.08，生态与模板更强，但整体是大型创作平台。"
+          },
+          {
+            "name": "Runway",
+            "url": "https://runwayml.com/",
+            "comparison": "成熟 AI 视频平台，模型自研、剪辑工具完整，价格与学习成本更高。"
+          },
+          {
+            "name": "Magi2 Studio",
+            "url": "https://magi2.studio/",
+            "comparison": "定位几乎相同的 MAGI-2 网页工作台，同样按积分计费，差异只在界面与样片。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v2ex.com/t/1260603",
+      "name": "PDF 中文复制修复：让复制出来的字不再是方格",
+      "slug": "pdf-copy-repair",
+      "description": "一个 Windows 本地小工具：针对 PDF 复制中文出现方格、乱码或错字的问题，用本地 OCR 推断字符并修复字体的 Unicode 映射，逐页比对修复前后的渲染像素，最后输出一份独立的可复制 PDF。",
+      "url": "https://github.com/vcstock/pdf-copy-repair",
+      "homepage": "https://github.com/vcstock/pdf-copy-repair",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1260603.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "PDF 工具",
+        "中文排版",
+        "本地 OCR",
+        "离线处理",
+        "Windows"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1260603",
+      "firstSeen": "2026-11-28T13:26:00+00:00",
+      "analysis": {
+        "targetAudience": "需要大量摘录中文 PDF 的学生、研究者、法务与编辑。",
+        "useCases": [
+          "把扫描版或字体子集缺失的中文 PDF 修成可正常复制",
+          "整理论文/合同摘录时避免手打错字",
+          "批量修复资料库里的旧 PDF",
+          "在无网络的涉密环境下离线处理文档"
+        ],
+        "designIntent": "作者身边有人长期被「复制出来全是方格」的 PDF 折磨，市面工具要么联网上传要么识别率差，于是用本地 OCR + 字体 Unicode 映射补齐两条路一起解题，并把渲染像素校验作为质量闸门。",
+        "problemSolved": "中文 PDF 常用子集化字体，缺少 ToUnicode 映射时复制得到的是乱码或豆腐块；这批文档因此无法检索、无法摘录。工具在不改变版面的前提下重建文本层，让老资料重新可搜可抄。",
+        "tags": [
+          "PDF 修复",
+          "本地 OCR",
+          "Unicode 映射",
+          "离线工具",
+          "中文文档"
+        ],
+        "score": 7,
+        "scoreReason": "切口极窄但痛点真实且长期存在（学术与法务人群天天遇到），本地离线处理解决了隐私顾虑，还做了逐页像素比对这种克制的质量保障。扣分在产品化：仅 Windows、需自行装 Python 环境，GitHub 分发对普通用户门槛不低。",
+        "competitors": [
+          {
+            "name": "Adobe Acrobat Pro",
+            "url": "https://www.adobe.com/acrobat.html",
+            "comparison": "能重做 OCR 文本层，但价格昂贵、修复中文子集字体问题并不可靠。"
+          },
+          {
+            "name": "ABBYY FineReader",
+            "url": "https://www.abbyy.com/finereader/",
+            "comparison": "OCR 精度业内领先，偏整篇重新识别，会改变版面且收费。"
+          },
+          {
+            "name": "MuPDF / pdftotext",
+            "url": "https://mupdf.com/",
+            "comparison": "开源提取工具，只暴露问题不修复映射，需要使用者自己写脚本。"
+          }
+        ]
+      }
+    }
+  ]
+}
