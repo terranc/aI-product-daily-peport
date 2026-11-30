@@ -1,0 +1,316 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T04:11:20.234832+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1330663",
+      "name": "mellow",
+      "slug": "mellow",
+      "description": "打电话给 AI 朋友练口语的语言学习应用：8 种语言、20 位有自己城市和作息的 AI 朋友，对方先开口，你只管回答。",
+      "url": "https://www.mellowcall.com/en",
+      "homepage": "https://www.mellowcall.com/en",
+      "type": "app",
+      "appStoreName": "mellow: AI Speaking Practice",
+      "appStoreUrl": "https://apps.apple.com/app/id6809682341",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1330663_1796011391.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "语言学习",
+        "AI 语音通话",
+        "口语练习",
+        "旅行翻译"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/mellow-9",
+      "firstSeen": "2026-11-25T05:58:17-08:00",
+      "analysis": {
+        "targetAudience": "想练外语口语却总也开不了口、讨厌背单词打卡的自学者与旅行者。",
+        "useCases": [
+          "每天固定时间接 AI 朋友来电，练 5-10 分钟口语",
+          "出行时把一部手机放中间，用面对面翻译和当地人对话",
+          "用故事模式从机场、酒店到咖啡店逐场景闯关开口",
+          "把通话里卡住的生词存进单词卡，下次通话前复习",
+          "面试或出差前跟不同口音、不同性格的 AI 朋友模拟对话"
+        ],
+        "designIntent": "作者的痛点是「每次打开学习 App 都不知道说什么，于是关掉」，所以把练习做成接电话：朋友先开口，你只需要回答。产品刻意不设发送键，让对话像真实通话一样连续流动。",
+        "problemSolved": "解决口语练习「没有对话对象、开不了口、坚持不下去」的三重障碍。AI 朋友有自己的城市与作息，还会记得上次聊过什么并追问，降低了每次重新开始的心理成本。",
+        "tags": [
+          "语言学习",
+          "AI 语音通话",
+          "口语练习",
+          "旅行翻译"
+        ],
+        "score": 9,
+        "scoreReason": "把 AI 语音能力放进「打电话」这个最自然的场景，解决的是真实痛点而不是炫技；8 语言 + 20 位角色 + 定时来电 + 记忆追问，构成了能长期坚持的习惯闭环，订阅模式也已跑通。",
+        "competitors": [
+          {
+            "name": "Speak",
+            "url": "https://www.speak.com",
+            "comparison": "Speak 以课程化跟读和结构化练习见长，mellow 更像没有剧本的闲聊，门槛更低但系统性偏弱。"
+          },
+          {
+            "name": "TalkPal",
+            "url": "https://talkpal.ai",
+            "comparison": "TalkPal 侧重文字/语音聊天与角色扮演，mellow 强调定时来电与真人通话的节奏感。"
+          },
+          {
+            "name": "ChatGPT 语音",
+            "url": "https://chatgpt.com",
+            "comparison": "通用语音助手什么都能聊，但不会主动安排练习节奏，也不会像朋友一样记着上次的话题。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1308474",
+      "name": "DearDarling（情侣私密信使）",
+      "slug": "deardarling",
+      "description": "只容得下两个人的私密聊天，配一个不站队的小丘比特 Pip：每天聊完的内容会自动变成「我们的故事」里的一页。",
+      "url": "https://darling.dearmate.ai/",
+      "homepage": "https://darling.dearmate.ai/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1308474_1796011391.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "情侣应用",
+        "私密聊天",
+        "AI 情感陪伴",
+        "数字日记"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/deardarling",
+      "firstSeen": "2026-11-07T21:39:19-08:00",
+      "analysis": {
+        "targetAudience": "恋爱或婚姻中想留一块只属于两个人的私密空间的成年情侣。",
+        "useCases": [
+          "情侣之间的日常聊天与照片分享",
+          "冷战时点一下 Pip，要一句只有自己看得到的建议",
+          "每天聊完自动生成「我们的故事」日记页",
+          "在信里夹一句外语并由 AI 朗读出来",
+          "把纪念日、生日和计划同步到共享日历"
+        ],
+        "designIntent": "团队注意到情侣吵架时最常说的是「随便你」，那时真正需要的不是帮人代写消息的 AI，而是一个认识双方、不肯站队的朋友。于是把 AI 做成消息框旁的小丘比特，只在你点它的时候给一条提示。",
+        "problemSolved": "解决亲密关系里「没有人居中调停」和「找不到只属于两人的空间」两个问题。Pip 只提示不代写，且两人各自与 Pip 的私聊互相保密，避开了 AI 介入亲密关系最敏感的信任问题。",
+        "tags": [
+          "情侣应用",
+          "私密聊天",
+          "AI 情感陪伴",
+          "数字日记"
+        ],
+        "score": 8,
+        "scoreReason": "场景切口极准：不做通用恋爱顾问，而是把 AI 放进双人私聊里当「中立朋友」，边界设计（不代写、不站队、只给一条建议）很克制。作为 DearMate 系列的一个小景点，商业天花板不高，但完成度与叙事都讨喜。",
+        "competitors": [
+          {
+            "name": "Between",
+            "url": "https://between.us",
+            "comparison": "Between 是成熟的情侣专属应用，功能全但偏工具化，没有第三方视角的 AI。"
+          },
+          {
+            "name": "Paired",
+            "url": "https://www.paired.com",
+            "comparison": "Paired 用题库和课程做关系经营，DearDarling 更轻，不做作业只做陪伴。"
+          },
+          {
+            "name": "ChatGPT",
+            "url": "https://chatgpt.com",
+            "comparison": "通用 AI 能给恋爱建议，但不知道你俩的具体相处，也不在聊天上下文里。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v2ex.com/t/1260846",
+      "name": "Manggo（跨平台翻译与 OCR 助手）",
+      "slug": "manggo",
+      "description": "把划词翻译、截图 OCR、输入框转译、语音输入收进一个安静桌面工具里：出现在当前窗口上，用完即走。",
+      "url": "https://manggo.pylogmon.cn/",
+      "homepage": "https://manggo.pylogmon.cn/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1260846_1796011391.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "翻译工具",
+        "OCR",
+        "语音输入",
+        "效率工具",
+        "跨平台"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1260846",
+      "firstSeen": "2026-11-30T02:32:09+00:00",
+      "analysis": {
+        "targetAudience": "经常读外文 PDF、网页，需要跨语言聊天和看懂外文界面的桌面用户。",
+        "useCases": [
+          "读论文或英文 PDF 时划词翻译，也可以直接替换原文",
+          "框选截图，识别无法复制的图片和扫描件文字",
+          "在聊天输入框写完中文，一个快捷键转译成英文发送",
+          "截图后在原图上直接显示译文，看懂外文软件界面",
+          "用本地语音识别把说的话送进任意输入框，再接大模型润色"
+        ],
+        "designIntent": "作者希望翻译「不打断正在进行的工作」——它不是一个新的工作台，而是出现在当前窗口上的一层翻译。所以划词、截图、输入框转译全部做成快捷键触发的即用即走形态。",
+        "problemSolved": "解决跨语言阅读时反复复制粘贴、来回切窗口的低效，以及 PDF、图片等无法选中文本处的翻译死角。语音输入可选接大模型润色，进一步省掉打字环节。",
+        "tags": [
+          "翻译工具",
+          "OCR",
+          "语音输入",
+          "效率工具",
+          "跨平台"
+        ],
+        "score": 8,
+        "scoreReason": "把划词、截图 OCR、输入框转译、语音输入四件事收在一个安静的桌面工具里，还兼容 Bob/Pot 插件生态，工程完成度很高。是「AI 融进日常动作而不喧宾夺主」的典型，买断制定价也克制。",
+        "competitors": [
+          {
+            "name": "Bob",
+            "url": "https://bobtranslate.com",
+            "comparison": "Bob 是 macOS 上的划词翻译标杆，Manggo 覆盖三平台并把截图 OCR 一并做进来。"
+          },
+          {
+            "name": "Pot",
+            "url": "https://pot-app.com",
+            "comparison": "同一开发者生态的旧作，Manggo 是其接续版本，新增输入框转译与插件系统。"
+          },
+          {
+            "name": "沉浸式翻译",
+            "url": "https://immersivetranslate.com",
+            "comparison": "沉浸式翻译专攻网页双语对照，Manggo 面向任意桌面窗口与图片文字。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jamesrome.com/trippacketofflineaiplanner",
+      "name": "TripPacket（离线 AI 行程管家）",
+      "slug": "trippacket",
+      "description": "把几十份机票改签邮件、酒店确认单和门票 PDF 编译成一份断网也能用的行程手册，附二维码票夹与离线步行导览。",
+      "url": "https://jamesrome.com/trippacket",
+      "homepage": "https://jamesrome.com/trippacket",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/jamesrome.com_trippacket-offline-ai-planner_1796011391.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "旅行规划",
+        "离线可用",
+        "行程管理",
+        "AI 助理",
+        "隐私优先"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50693247",
+      "firstSeen": "2026-11-29T22:54:07Z",
+      "analysis": {
+        "targetAudience": "自助出国旅行、常在机场或博物馆里没信号却又急着找票据和路线的自由行旅客。",
+        "useCases": [
+          "把改签邮件、酒店确认单整理成逐日行程并标出冲突与接驳空缺",
+          "自动挑出可扫描的二维码票据，做成一个钱包",
+          "按酒店位置与门票时间生成避开陡坡的城市步行路线",
+          "把行程一键传到手机，飞行模式下看缓存地图和语音导览",
+          "临时起意时输入地址，生成当天的一日游路线"
+        ],
+        "designIntent": "作者每次旅行都被几十份改签邮件、PDF 和截图淹没，落地没信号时又找不到确认号。于是他做了个在本机编译行程的桌面工具，最终输出一份完全离线的手机网页包：不上传邮箱、不订阅、可选本地模型。",
+        "problemSolved": "解决「行程信息散落在几十封邮件里」和「落地无网络就打不开」两个老问题，顺带把语音导览与地图瓦片一起带走。发往 AI 的文本可先做护照号、卡号脱敏，本地再还原。",
+        "tags": [
+          "旅行规划",
+          "离线可用",
+          "行程管理",
+          "AI 助理",
+          "隐私优先"
+        ],
+        "score": 8,
+        "scoreReason": "抓的是旅行中非常真实的低效与焦虑（改签、二维码、没信号），并且给出的是工程上扎实的解法：本机编译 + 离线 HTML + IMAP 只走本地 TLS。相比一堆只会生成行程文案的 AI 旅行应用，它胜在落地可执行。",
+        "competitors": [
+          {
+            "name": "Wanderlog",
+            "url": "https://wanderlog.com",
+            "comparison": "Wanderlog 是在线协作行程工具，TripPacket 强调离线与本地处理。"
+          },
+          {
+            "name": "TripIt",
+            "url": "https://www.tripit.com",
+            "comparison": "TripIt 靠把邮件转发到云端自动生成行程，TripPacket 不把个人邮箱交给第三方。"
+          },
+          {
+            "name": "Google 地图列表",
+            "url": "https://maps.google.com",
+            "comparison": "地图列表能存地点，但没有票据钱包、断网导航与行程冲突校对。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "matchclick.ai",
+      "name": "MatchClick（AI 帮你找到能搭把手的人）",
+      "slug": "matchclick",
+      "description": "用一句大白话描述你缺什么，AI 找出最合适的那个陌生人并替你去问一句「方便聊一下吗」。",
+      "url": "https://www.matchclick.ai/",
+      "homepage": "https://www.matchclick.ai/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/matchclick.ai_1796011391.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "陌生人互助",
+        "AI 匹配",
+        "同城社交",
+        "技能交换"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50694246",
+      "firstSeen": "2026-11-30T00:45:09Z",
+      "analysis": {
+        "targetAudience": "临时需要帮手或同好（修车、找乐队、找家教、找球友）又不想在论坛里发帖海投的人。",
+        "useCases": [
+          "车在路边抛锚，找附近有千斤顶的人搭把手",
+          "给乐队找键盘手、给短片找 Blender 动画师",
+          "给孩子找一位 GCSE 数学家教",
+          "搬到新城市后找一起玩桌游的朋友",
+          "把自己的技能挂上去，接一些顺手的零活"
+        ],
+        "designIntent": "创始人不想再在论坛和群里大海捞针地找「谁能帮我」，于是让 AI 读懂需求、按技能和位置打分，并主动去问最合适的那个人。还纳入性格匹配，避免找来一个聊不来的人。",
+        "problemSolved": "解决陌生人互助里「找不到对的人」和「不好意思直接开口」两件事：平台替你先问，双方确认前都保持匿名，还能参考对方的帮助积分与评价再决定。",
+        "tags": [
+          "陌生人互助",
+          "AI 匹配",
+          "同城社交",
+          "技能交换"
+        ],
+        "score": 7,
+        "scoreReason": "把「发帖求人」变成「AI 定向去问」，思路比传统分类信息站聪明，人格匹配与社交积分也确实能带来复访。扣分在冷启动：匹配质量完全取决于当地用户密度，小城市早期体验容易落空。",
+        "competitors": [
+          {
+            "name": "Nextdoor",
+            "url": "https://nextdoor.com",
+            "comparison": "Nextdoor 按邻里社区聚合信息流，MatchClick 用 AI 直接点名最合适的那个人。"
+          },
+          {
+            "name": "TaskRabbit",
+            "url": "https://www.taskrabbit.com",
+            "comparison": "TaskRabbit 是付费跑腿服务市场，MatchClick 主打互助与兴趣搭子。"
+          },
+          {
+            "name": "Bumble BFF",
+            "url": "https://bumble.com",
+            "comparison": "Bumble BFF 靠滑卡片交朋友，MatchClick 从一个具体需求切入再延伸到人。"
+          }
+        ]
+      }
+    }
+  ]
+}
