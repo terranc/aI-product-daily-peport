@@ -56167,9 +56167,10 @@
       "lastSeen": "2026-11-29T04:09:46.507380+00:00",
       "metrics": {
         "featuredInDaily": 1,
-        "featuredInWeekly": false,
-        "lastFeaturedDate": "2026-11-29"
-      }
+        "featuredInWeekly": true,
+        "lastFeaturedDate": "2026-11-30"
+      },
+      "lastUpdated": "2026-11-30T04:18:27.806212+00:00"
     },
     {
       "id": "v2ex.com/t/1260650",
@@ -56650,6 +56651,6 @@
       }
     }
   ],
-  "lastUpdated": "2026-11-30T04:11:20.234832+00:00",
+  "lastUpdated": "2026-11-30T04:18:27.806212+00:00",
   "totalProducts": 906
 }

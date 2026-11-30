@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T04:18:27.806212+00:00",
+  "productCount": 1,
+  "type": "weekly",
+  "sourceDailyReport": "2026-11-29",
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1330192",
+      "product_id": "producthunt.com/r/p/1330192",
+      "name": "Kagi Mail：把等你回复的人顶到最前的私人邮箱",
+      "slug": "kagi-mail",
+      "description": "Kagi 推出的私人邮箱与日历服务，无广告、无追踪，用 AI 把「在等你回复的人」和需要处理的事推到收件箱最前，并用自然语言规则整理邮件。支持自有域名、无限别名与 50GB 空间。",
+      "url": "https://kagi.com/products/mail",
+      "homepage": "https://kagimail.com",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1330192.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "私人邮箱",
+        "AI 收件箱",
+        "反追踪",
+        "日历",
+        "订阅制",
+        "开放标准"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/kagi",
+      "firstSeen": "2026-11-24T23:24:38-08:00",
+      "lastUpdated": "2026-11-30T04:18:27.806212+00:00",
+      "cooldownExpiresAt": "2026-12-13T04:09:46.507380+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": true,
+        "lastFeaturedDate": "2026-11-30"
+      },
+      "analysis": {
+        "targetAudience": "重视隐私、愿意为工具付费的知识工作者、独立开发者与 Kagi 既有订阅用户；需要自有域名邮箱的小团队与家庭。",
+        "useCases": [
+          "让收件箱按「谁在等我回」排序（Highlights 分 Replies / Time-sensitive / To review 三组），避免漏掉重要人物",
+          "用一句话给邮件打标签（例如「beta 用户的产品反馈单独归类，跳过收件箱」），每条规则逐项授权它能读什么、能做什么",
+          "直接在收件箱里问「三月份我们预算上定了什么」，拿到带原始邮件链接的答案，连扫描件 PDF 里的文字也能查到",
+          "把资讯订阅折成信息流，不占主收件箱；首次来信先被 Triage 拦住，可疑发件人附钓鱼警告",
+          "用自定义域名给家人/团队开共享地址（team@、family@），日历走 CalDAV 同步到任意客户端"
+        ],
+        "designIntent": "Kagi 的逻辑一贯是「工具干完活就让开」：邮件的第一性任务是快、私密、安全，其次才是帮你判断什么重要。所以它明确不做「AI 替你写回信」——写出去的字必须是你自己的；AI 只被允许做排序、预览、检索与规则整理，且逐条授权、一键可关。技术上选择自建全栈（Stalwart 服务端 + 自研 JMAP 客户端）而不是套壳，正是为了能兑现「无锁定、可随时导出」。",
+        "problemSolved": "主流免费邮箱用广告与画像换服务，重要邮件被资讯和通知淹没。Kagi Mail 用付费订阅切断广告动机，再用 AI 排序和自然语言规则把注意力还给「真正等你的人」；同时以 IMAP/JMAP/CalDAV 开放标准保证你随时能带着邮件和日历离开。",
+        "tags": [
+          "隐私邮箱",
+          "AI 收件箱",
+          "自然语言规则",
+          "开放标准",
+          "付费订阅"
+        ],
+        "score": 9,
+        "scoreReason": "【深度调研亮点】1) 2026-11-23 公测上线，HN 470 分 / 387 条评论，The Verge、Ars Technica、Digital Trends 等主流媒体当天跟进，是本周讨论度最高的 AI 产品事件之一；2) 由 Kagi 这样有口碑的付费搜索团队做完整栈（Stalwart 开源服务端 + 自研 JMAP 客户端，支持 IMAP/JMAP/CalDAV/Sieve），不是套壳产品；3) AI 只做排序、预览、检索与规则整理，明确拒绝「AI 代笔」，每条规则逐项授权、一个开关全关，在「AI 塞进一切」的当下是少见的克制；4) 隐私实现具体可验证——追踪像素剥离、图片走 Kagi 代理、新发件人先拦截、可疑邮件附 DMARC/垃圾分解释；5) 定价与商业化清晰：$9/月或 $99/年，含在 Kagi Ultimate 内，60 天免费试用。扣分在于公测早期缺联系人（2027 Q1）、原生移动端要等到 2027 Q3，且明确不做端到端加密——这正是与 Proton/Tuta 的核心取舍。",
+        "competitors": [
+          {
+            "name": "Fastmail",
+            "url": "https://www.fastmail.com/",
+            "comparison": "$60/年、稳定二十年的 JMAP 老牌邮箱，开放标准与别名同样成熟；但几乎没有 AI 整理层，需要用第三方工具自己搭。"
+          },
+          {
+            "name": "Proton Mail",
+            "url": "https://proton.me/mail",
+            "comparison": "零访问加密做到「连服务商也读不到」，隐私更强；代价是端到端加密与 AI 全文检索天然冲突，且近期公司争议不断。"
+          },
+          {
+            "name": "Tuta",
+            "url": "https://tuta.com/",
+            "comparison": "全加密（含主题、日历、搜索索引）更彻底，但不支持 IMAP/JMAP 标准协议，反而牺牲了可迁移性与任意客户端。"
+          },
+          {
+            "name": "Migadu",
+            "url": "https://www.migadu.com/",
+            "comparison": "$19/年的极简邮件托管，无限域名/别名、价格碾压；但没有 AI 排序、没有日历与客户端体验，偏技术自托管替代。"
+          },
+          {
+            "name": "Gmail",
+            "url": "https://mail.google.com/",
+            "comparison": "免费、生态无敌，Gemini 也进了收件箱；代价是广告画像与追踪像素，且 AI 深度绑定在 Google 账号体系内。"
+          }
+        ]
+      },
+      "weeklyDeepDive": {
+        "growthData": "1) 产品时间线：Kagi Mail 先做封闭测试（创始人博客提到早期测试者），2026-11-23 官方博客宣布公测，同日上线 Product Hunt 与 Hacker News；目标页面显示 60 天免费试用、$9/月或 $99/年（另加税），Kagi Ultimate（$25/月，年付约 $270）用户直接包含。2) 母体增长：Kagi 官方实时统计页（2026-11-30 抓取）显示 75,995 名付费成员、10,299 个家庭账户、过去 24 小时 899,100 次查询、19,920 个 Assistant 会话；Ars Technica 报道「Kagi Search 刚超过 75,000 名付费订阅者」。3) 公司基本面：2018 年由 Vladimir Prelovac 在帕洛阿尔托创立，前四年自掏约 300 万美元，2023 年向用户募资 67 万美元、此后约 250 万美元来自约 93 位社区天使，零 VC；2024 年起为公益公司（PBC），2024 年中起盈亏平衡，团队约 50 人，官方称 2023 年跨过 100 万美元年收入。4) Kagi Mail 自身的订阅数、转化率与留存均未披露。",
+        "communityActivity": "Hacker News 主帖 470 分、387 条评论（6 天内），是 Kagi 近期讨论度最高的一次发布；The Verge、Ars Technica、Digital Trends、Privacy Affairs、TechTimes 等均在 24-48 小时内出稿。社区反馈两极但信息密度高：赞成方看重「无限域名/别名 + 开放标准 + AI 可全关 + MCP 只读」，反对方集中在三点——(a) 价格，$99/年只是邮件，不含搜索，比 Fastmail 的 $60/年与 Migadu 的 $19/年贵；(b) 没有端到端加密，Kagi FAQ 明确「目前不计划提供完整 E2EE」，隐私派认为「私人邮箱」名不副实；(c) 对 Kagi 摊子铺太开的担忧（2026-10 刚停止 Orion 的 Linux/Windows 开发并开源），有人担心邮箱这种「数字身份入口」被中途放弃。另有 Yandex 索引旧争议在评论区被重新点燃，部分用户声称要退订。也有 Ultimate 用户反馈开通时被要求再付费、客服响应以月计。",
+        "updateFrequency": "Kagi Mail 目前以 Labs 形式灰度：Inbox Highlights、Preview、Triage、Newsletter view、Thread visualization、Sender brand logos、Ask、MCP 八项功能可在 Settings > Labs 单独开关。官方路线图给出明确节奏——联系人与通讯录 Q1 2027、完整 Kagi Assistant 集成 Q1 2027、原生移动端 Q3 2027；共享邮箱「即将推出」，任务功能暂不支持。母体 Kagi 的更新节奏可参考其产品 changelog：搜索侧几乎每周发版，团队公开在 kagifeedback.org 收 bug 与需求。",
+        "marketPosition": "定位是「付费、隐私、开放标准」的三重交叉点：向上对标 Gmail（免费但广告画像），横向对标 Fastmail（同价位段成熟老牌）、Proton/Tuta（更彻底的加密但牺牲标准协议）、Migadu（极简低价托管）。Kagi 的独特资产是已有的 ~7.6 万付费用户与「把广告从搜索里拿掉」的品牌叙事，可以把搜索、浏览器（Orion）、翻译、Assistant 与邮箱打包成一套订阅；但邮箱是信任门槛最高的品类，公测早期缺联系人、缺移动端，短期更可能吃掉自家 Ultimate 用户的迁移需求，而非正面抢夺 Fastmail/Proton 存量。",
+        "differentiation": "1) AI 的边界写得最清楚：只做「帮我找、帮我排、帮我归类」，明确不做代笔，写出去的话必须是你自己的；2) 权限颗粒度罕见——自然语言规则要逐项授予「读正文 / 读整个会话 / 建标签 / 跳过收件箱」等权限，没授权就不执行；3) 非 AI 路径保留完整——Sieve 过滤、经典搜索操作符、键盘优先的 TUI 式命令面板（`:` 命令、`?` 快捷键）；4) 隐私防护在服务端完成（tracking pixel 剥离、图片代理、首次来信拦截），因此换任何客户端都生效；5) 反锁定承诺配了工程实现：IMAP/JMAP/CalDAV + 一键导出 + 退出后 6 个月邮箱访问（前 60 天可收发，后 4 个月只读导出）；6) MCP 服务只读，第三方 AI（Claude、Codex、ChatGPT）可读信但不能改、不能发——把「用不用 AI、用谁的 AI」的选择权真正交回用户。"
+      }
+    }
+  ]
+}
