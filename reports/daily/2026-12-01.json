@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T04:14:15.310574+00:00",
+ "productCount": 5,
+ "products": [
+  {
+   "id": "producthunt.com/r/p/1322425",
+   "name": "DeskFit",
+   "slug": "deskfit",
+   "description": "到点就响、不做完不算数的 AI 久坐运动闹钟：手机架起来，摄像头实时数你的深蹲和俯卧撑，做完 10/10 才换成安静。",
+   "url": "https://www.deskfit.ai/",
+   "homepage": "https://www.deskfit.ai/",
+   "type": "app",
+   "appStoreName": "DeskFit: Daily Movement Alarm",
+   "appStoreUrl": "https://apps.apple.com/app/id6815510477",
+   "screenshotUrl": "assets/screenshots/ph_deskfit_1796098206.png",
+   "appStoreScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/4d/5f/614d5ff2-77b1-645a-4f74-ce70493ae51b/iOS_Alarm_DeskFit.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/9c/71/b99c718e-6717-79ad-6284-639df4f81266/iOS_Squats_DeskFit.png/320x480bb.jpg"
+   ],
+   "tags": [
+    "健康健身",
+    "久坐提醒",
+    "AI 姿态识别",
+    "习惯养成"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/deskfit",
+   "firstSeen": "2026-11-18T20:08:43-08:00",
+   "analysis": {
+    "targetAudience": "每天在工位连坐三四小时、知道该动却总也起不来的办公室与远程办公人群。",
+    "useCases": [
+     "按 20/30/45/60 分钟间隔响起的工位微运动闹钟",
+     "手机靠墙、镜头对准自己，做满 10 个深蹲/俯卧撑才关掉闹钟",
+     "视频会议或外出时用两次「免费跳过」和休息叠加保命",
+     "用连续天数、累计 reps 与 100/500/1000 枚勋章维持习惯",
+     "下班后回看当天运动记录与完成率"
+    ],
+    "designIntent": "作者按骨科医生建议每 20 分钟起身，发现手机闹钟根本不解决问责问题——没有记录、没人验收，于是做了个「不做完就关不掉」的闹钟：摄像头本地数动作，动作不到位不算数。",
+    "problemSolved": "解决「知道久坐伤身但没人逼、坚持不下去」的执行困境。它把运动变成解锁安静的强制关卡，并顺带留下可回看的完成记录；视频帧全部在手机上由系统姿态模型处理，不上传服务器。",
+    "tags": [
+     "健康健身",
+     "久坐提醒",
+     "AI 姿态识别",
+     "习惯养成"
+    ],
+    "score": 8,
+    "scoreReason": "把 AI 姿态识别落在最日常的久坐痛点上，闭环简单粗暴又有效：不做完不静音。本地推理不传视频，隐私设计干净。扣分在于刚上 iOS、Android 未到位，长期留存还需验证。",
+    "competitors": [
+     {
+      "name": "Stretchly",
+      "url": "https://stretchly.app",
+      "comparison": "Stretchly 只做定时休息提醒，可以一键跳过；DeskFit 用摄像头验收动作，把「提醒」变成「必须完成」。"
+     },
+     {
+      "name": "Apple 健康站立提醒",
+      "url": "https://www.apple.com/ios/health/",
+      "comparison": "系统站立提醒只说「该站起来了」，不计数也不管你做没做；DeskFit 直接要求完成规定动作。"
+     },
+     {
+      "name": "7 Minute Workout",
+      "url": "https://www.7minuteworkout.com",
+      "comparison": "7 分钟训练强调一次完整课程，需要整块时间；DeskFit 走碎片化微运动，塞进工作日缝隙。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1336083",
+   "name": "Kogvio 2.0",
+   "slug": "kogvio",
+   "description": "系统级 AI 视觉助手：在任意软件里按 Ctrl+Shift+E 框选屏幕上的代码、公式或图表，解释就浮在光标旁边，不用切到浏览器。",
+   "url": "https://www.kogvio.com/",
+   "homepage": "https://www.kogvio.com/",
+   "type": "app",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/ph_kogvio-2-0_1796098213.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "屏幕理解",
+    "学习助手",
+    "桌面效率",
+    "截图问答"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/kogvio",
+   "firstSeen": "2026-11-29T11:43:13-08:00",
+   "analysis": {
+    "targetAudience": "边看论文、边写代码、边看网课，需要频繁「截屏去问 AI」的学生、研究者与开发者。",
+    "useCases": [
+     "框选论文里的公式与统计图，得到原地展开的白话解释",
+     "把 VS Code 报错、终端日志和 PDF 规格书同时放进 Context Tray 一次提问",
+     "从 Zoom 网课或录屏里截下幻灯片现场追问",
+     "识别白板手写公式与手绘流程图",
+     "按科目/项目分文件夹回看历史扫描与追问记录"
+    ],
+    "designIntent": "作者最初做的是浏览器扩展并冲到 PH 第 11 名，最集中的反馈是「一半需求在 Chrome 之外」，于是把架构重写成原生桌面应用：一次框选就替代「截图→切浏览器→重新描述上下文」的老流程。",
+    "problemSolved": "解决跨应用学习时上下文丢失与重复描述的问题。四个专用模式（解释/教学/求解/调试）让首轮输出就带上 LaTeX 与代码高亮，且用户不必自备 API key。",
+    "tags": [
+     "屏幕理解",
+     "学习助手",
+     "桌面效率",
+     "截图问答"
+    ],
+    "score": 8,
+    "scoreReason": "交互选得对：框选 + 光标旁浮层 + 多图上下文托盘，正好卡在 IDE、PDF、视频会议这些真实场景上。短板是桌面端仅 Windows、免费额度每天 5 次扫描、必须联网。",
+    "competitors": [
+     {
+      "name": "ChatGPT 桌面版",
+      "url": "https://chatgpt.com/download",
+      "comparison": "ChatGPT 桌面版能截屏提问，但要切换窗口、每次重新交代背景；Kogvio 把答案贴在当前工作位置并保留上下文托盘。"
+     },
+     {
+      "name": "Google 圈选搜索",
+      "url": "https://lens.google.com",
+      "comparison": "圈选搜索擅长「这是什么」，对代码报错、数学推导这类需要推理解释的内容帮助有限。"
+     },
+     {
+      "name": "Monica / Sider 类浏览器助手",
+      "url": "https://monica.im",
+      "comparison": "这类助手基本锁在浏览器标签内，进不了本地 IDE、Blender、Excel 与桌面 PDF。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1328187",
+   "name": "T-Scriptor",
+   "slug": "t-scriptor-lecture-notes",
+   "description": "大学生的课堂笔记应用：录音转写全部在设备本地完成，iPad 上用 Apple Pencil 边听边写，手写笔记会自动落到对应讲次的小结里。",
+   "url": "https://t-scriptor.app/",
+   "homepage": "https://t-scriptor.app/",
+   "type": "app",
+   "appStoreName": "T-Scriptor",
+   "appStoreUrl": "https://apps.apple.com/app/id6819077139",
+   "screenshotUrl": "assets/screenshots/ph_t-scriptor_1796098223.png",
+   "appStoreScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/59/eb/cb59ebfa-ae7c-19f5-245d-7a31df290669/iphone63-01-lecture-in.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/4b/85/2a4b850d-714a-334f-6eed-fedff8e8c960/iphone63-02-transcript.png/320x480bb.jpg"
+   ],
+   "tags": [
+    "学习工具",
+    "课堂笔记",
+    "本地转写",
+    "Apple Pencil"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/t-scriptor",
+   "firstSeen": "2026-11-23T11:46:30-08:00",
+   "analysis": {
+    "targetAudience": "需要边听课边记笔记、又担心课堂录音被传到别人服务器上的大学生与研究生。",
+    "useCases": [
+     "课堂录音 + 设备端实时转写，自动区分说话人",
+     "iPad 上用 Apple Pencil 画公式与图表，手写内容按时间码并入小结",
+     "让附近配对的 Mac 用自己已有的 Claude/ChatGPT 订阅写小结",
+     "考前用 Study Mode 生成复习提纲、闪卡与小测",
+     "在转写稿里按关键词检索并跳回原句时间点"
+    ],
+    "designIntent": "学生反馈集中在两件事：免费额度月中就用完、不愿把课堂录音存在别人服务器上。作者因此把转写搬到设备端（Parakeet）、录音无限免费，并让 iPad 手写真正进入小结。",
+    "problemSolved": "把录音、转写、手写、复习四件分散在多个 App 的事合成一份带时间码的讲次资料，并让转写与手写都在本地完成，顺带省掉一份订阅费——可以复用自己的 AI 计划。",
+    "tags": [
+     "学习工具",
+     "课堂笔记",
+     "本地转写",
+     "Apple Pencil"
+    ],
+    "score": 8,
+    "scoreReason": "本地转写 + 手写对齐 + 可复用自有 AI 订阅，隐私与成本都站在学生一侧，产品判断很准。扣分在于完整 AI 小结要 Plus（$5.99/月），跨设备同步依赖附近有一台 Mac。",
+    "competitors": [
+     {
+      "name": "Otter.ai",
+      "url": "https://otter.ai",
+      "comparison": "Otter 转写质量成熟但录音上传云端、免费额度有限；T-Scriptor 转写不上传且录音无限免费。"
+     },
+     {
+      "name": "Notability",
+      "url": "https://www.gingerlabs.com",
+      "comparison": "Notability 强在手写与排版，录音只是附属功能，不做转写与 AI 小结；T-Scriptor 反过来以转写为主线。"
+     },
+     {
+      "name": "NotebookLM",
+      "url": "https://notebooklm.google.com",
+      "comparison": "NotebookLM 擅长基于资料生成问答与音频概览，但需要先把音频/文档导入；T-Scriptor 从录音那一刻就开始记录并对齐。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "spokenreviews.com/demo",
+   "name": "Spoken Reviews",
+   "slug": "spoken-reviews",
+   "description": "让顾客「说出来」的评价工具：扫店里二维码或打开分享链接，在惯用的 AI 助手里语音回答一个问题，AI 整理成点评草稿，顾客自己贴到 Google。",
+   "url": "https://spokenreviews.com/",
+   "homepage": "https://spokenreviews.com/",
+   "type": "saas",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/spokenreviews.com_demo_1796098232.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "口碑营销",
+    "语音转写",
+    "Google 评价",
+    "本地商家"
+   ],
+   "sourceChannels": [
+    "hackernews"
+   ],
+   "sourceUrl": "https://news.ycombinator.com/item?id=50709773",
+   "firstSeen": "2026-12-01T01:56:58Z",
+   "analysis": {
+    "targetAudience": "靠 Google 评价获客的线下小店：餐饮、美发、汽修、诊所、健身工作室。",
+    "useCases": [
+     "柜台贴二维码，顾客扫码口述一分钟真实体验",
+     "把链接发给熟客，在 ChatGPT 等 AI 助手里语音答一题就生成草稿",
+     "顾客自行修改后从自己账号发布到 Google，规避刷评风险",
+     "商家统一查看新评价与高频抱怨点",
+     "新品或服务调整后收集更具体的口头反馈"
+    ],
+    "designIntent": "作者观察到「满意的顾客懒得打字」，于是把评价入口搬到顾客已经在用的 AI 语音助手里——只问一个问题，剩下的整理交给 AI，发布权仍留给顾客本人。",
+    "problemSolved": "解决点评「想写但太麻烦」造成的评价量少、内容空泛问题。语音输入天然带细节（谁帮了我、等了多久），且由顾客本人发布，符合 Google 对真实评价的要求。",
+    "tags": [
+     "口碑营销",
+     "语音转写",
+     "Google 评价",
+     "本地商家"
+    ],
+    "score": 7,
+    "scoreReason": "路径务实、合规意识清楚（AI 只整理不代发），语音确实能拿到更具体的细节。但本质上要商家主动铺码，与 Cedric、PostVoice 等同类打法高度重合，差异化偏弱。",
+    "competitors": [
+     {
+      "name": "Cedric",
+      "url": "https://trycedric.com",
+      "comparison": "Cedric 是完整的评价管理套件（邀评 + AI 回评 + 多门店看板），Spoken Reviews 只做语音这一个入口。"
+     },
+     {
+      "name": "PostVoice",
+      "url": "https://postvoice.ai",
+      "comparison": "PostVoice 走电话热线 + 短信回链，流程更重但适合不扫码的顾客；Spoken Reviews 借用户已有的 AI 助手，零学习成本。"
+     },
+     {
+      "name": "Google 商家资料自带邀评",
+      "url": "https://business.google.com",
+      "comparison": "官方功能免费直接，但只能发链接，顾客仍要自己敲字；Spoken Reviews 解决的是「开口比打字容易」这一层。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1328171",
+   "name": "CadYam",
+   "slug": "cadyam",
+   "description": "对着 AI 说出想法就能出图的设计软件：户型、花园、服装打版、家具、3D 打印件、视频剪辑都在同一个文件里，人和 agent 一起改。",
+   "url": "https://codeyam.com/apps/cadyam",
+   "homepage": "https://codeyam.com/apps/cadyam",
+   "type": "app",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/ph_cadyam_1796097973.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "设计工具",
+    "CAD",
+    "家居改造",
+    "AI 协作"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/cadyam",
+   "firstSeen": "2026-11-23T11:35:55-08:00",
+   "analysis": {
+    "targetAudience": "想做家装改造、服装打版或 3D 打印，却学不动专业 CAD 的普通用户与小工作室。",
+    "useCases": [
+     "口述户型，让 AI 画出两居室平面并生成 3D 漫游",
+     "按自家院子照片规划景观与花木布局",
+     "输入自己尺寸生成缝纫纸样，在 3D 人台上看效果",
+     "在图上打 pin 指定「这里加个阅读角」等局部修改",
+     "边聊边剪演示视频、做数据可视化并导出可交互 HTML"
+    ],
+    "designIntent": "团队自己学不会传统 CAD，干脆把 AI agent 拉进同一个文件：agent 提案、人审阅、打点改细节。几何在后台以毫米存储，保证「像对话一样简单，像 CAD 一样精确」。",
+    "problemSolved": "解决专业设计软件学习曲线陡峭、以及纯 prompt 无法精确描述局部位置的问题——打 pin 让 agent 知道你在说哪一块，改动以预览形式出现，可逐条撤销。",
+    "tags": [
+     "设计工具",
+     "CAD",
+     "家居改造",
+     "AI 协作"
+    ],
+    "score": 7,
+    "scoreReason": "「人和 agent 共享一个文件 + 打点交互」是对 prompt 式设计的有效修正，家居/服装/视频一套壳子的想象空间大，且现在免费。扣分在于要自备 Claude/Codex 之类的 agent、版本还在 0.6 早期。",
+    "competitors": [
+     {
+      "name": "SketchUp",
+      "url": "https://www.sketchup.com",
+      "comparison": "SketchUp 精度与生态成熟，但需要先学会建模逻辑；CadYam 用自然语言 + 打点起步，学习成本低得多。"
+     },
+     {
+      "name": "Planner 5D",
+      "url": "https://planner5d.com",
+      "comparison": "Planner 5D 面向家装的模板化拖拽，出图快但只能做室内；CadYam 覆盖 CAD、服装、3D 打印与视频。"
+     },
+     {
+      "name": "Canva",
+      "url": "https://www.canva.com",
+      "comparison": "Canva 的 AI 擅长平面视觉，不碰精确尺寸的几何与纸样；CadYam 的几何以毫米存储，可导出可编辑结构。"
+     }
+    ]
+   }
+  }
+ ]
+}
