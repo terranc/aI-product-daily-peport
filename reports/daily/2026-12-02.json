@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T04:07:15.420729+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1279087",
+      "name": "Gander（AI 语音步行导游）",
+      "slug": "gander",
+      "description": "装进 iPhone 口袋里的随身导游：不用掏手机、不用举起相机，靠位置与耳机动作判断你在看什么建筑，按一下 AirPods 耳机柄就能听到它的故事，还能追问。",
+      "url": "https://gander.fyi/",
+      "homepage": "https://gander.fyi/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1279087_1796184196.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "城市探索",
+        "语音导览",
+        "AI 问答",
+        "iPhone 应用",
+        "旅行"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/gander",
+      "firstSeen": "2026-10-13T06:48:58-07:00",
+      "analysis": {
+        "targetAudience": "喜欢城市漫步、独自旅行、想边走边了解建筑历史的 iPhone 用户。",
+        "useCases": [
+          "在老城区自由漫步，随口问眼前这栋楼的故事",
+          "按主题生成一条带讲解与导航的私人步行路线",
+          "带长辈/朋友出游时当免费讲解员",
+          "出国旅行时离线使用已下载的导览路线",
+          "散步时把喜欢的建筑、雕像、公园问个明白"
+        ],
+        "designIntent": "作者想解决的是「旅行讲解必须低头看手机」这件事：多数导览 App 要你举着屏幕看地图，破坏漫步的沉浸感。Gander 用位置加耳机运动数据推断朝向与目标物，把交互压缩成「按一下耳机柄」和「开口问一句」，让手机留在口袋里。",
+        "problemSolved": "把「这个地方是什么、为什么重要」的即时答案，变成走路时的一句提问即可获得，免去搜索、看图文攻略和雇导游的成本。同时用离线下载解决境外漫游无网的问题。",
+        "tags": [
+          "城市探索",
+          "语音导览",
+          "AI 问答",
+          "旅行工具",
+          "空间感知"
+        ],
+        "score": 8,
+        "scoreReason": "把多模态感知（位置＋耳机动作）用在一个非常自然的消费场景上，交互设计克制且想象空间大；限制是覆盖区域仍有限、AI 会讲错史实，需要用户自行核实。",
+        "competitors": [
+          {
+            "name": "Google 地图/街景",
+            "url": "https://maps.google.com",
+            "comparison": "信息全但必须举着屏幕看，没有沉浸式语音讲解与追问。"
+          },
+          {
+            "name": "VoiceMap",
+            "url": "https://voicemap.me",
+            "comparison": "提供预录制的城市语音导览，路线固定、不能自由提问。"
+          },
+          {
+            "name": "ChatGPT 语音对话",
+            "url": "https://chatgpt.com",
+            "comparison": "能讲但不知道你站在哪、面朝哪，无法做到「看哪讲哪」。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1337046",
+      "name": "Wrap（懂你在做什么的 Mac 录屏剪辑器）",
+      "slug": "wrap",
+      "description": "Mac 上的录屏+摄像头+麦克风录制工具，录制时同步记录你做了什么（终端命令与退出码、测试运行、正在编辑的文件行号），再让你常用的 AI 代理根据这份「事件日志」提出剪辑方案，每一刀都要你点头才生效，视频全程留在本机。",
+      "url": "https://thatsawrap.video/",
+      "homepage": "https://thatsawrap.video/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1337046_1796184205.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "录屏",
+        "AI 剪辑",
+        "内容创作",
+        "macOS",
+        "本地优先"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/wrap-for-mac",
+      "firstSeen": "2026-11-30T05:27:10-08:00",
+      "analysis": {
+        "targetAudience": "在屏幕前做技术教学、产品演示、直播切片的内容创作者与工程师。",
+        "useCases": [
+          "录制一集编程教程并自动剪掉重拍、长停顿与等待编译的片段",
+          "让 Claude Code/Codex 根据操作日志生成粗剪方案，逐条审阅",
+          "同一条录屏导出 YouTube 长视频、竖屏 Shorts 与社媒短片",
+          "录制前自动检查麦克风、摄像头与磁盘空间，避免白录",
+          "课件按模块录制后整门课一次性导出"
+        ],
+        "designIntent": "作者发现所有 AI 剪辑工具都只读「说了什么」的转写稿，猜不到「做了什么」——一次失败的测试、一次编译等待，才是需要剪掉的真正垃圾时间。于是 Wrap 在录制时建立事件日志，把这份上下文交给用户自己的 AI 代理。",
+        "problemSolved": "把十分钟素材的粗剪从「晚上耗掉一整晚」压到「点一下、审几刀」；同时用本地处理与逐条审批解决创作者对云端上传和 AI 乱剪的不信任。",
+        "tags": [
+          "录屏",
+          "AI 剪辑",
+          "内容创作",
+          "本地优先",
+          "macOS"
+        ],
+        "score": 8,
+        "scoreReason": "以「事件日志」为抓手切入 AI 剪辑，是与只读转写稿的同类产品真正不同的技术路线，且坚持本地处理、逐刀审批，完成度高（30 天 19 次更新）。缺点是仅支持 macOS 26 + Apple Silicon，受众偏技术向。",
+        "competitors": [
+          {
+            "name": "Screen Studio",
+            "url": "https://screen.studio",
+            "comparison": "自动缩放与动画做得很漂亮，但剪辑仍靠人手动挑时间段，不认识你的操作日志。"
+          },
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com",
+            "comparison": "基于转写稿的文本剪辑很强，但依赖云端上传，也不知道代码/测试运行发生了什么。"
+          },
+          {
+            "name": "OBS + 手动剪辑",
+            "url": "https://obsproject.com",
+            "comparison": "免费可录，但剪辑仍需在剪辑软件里逐段听、逐段找。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1337901",
+      "name": "Aulopolis 2.0（AI 生成可交互网页演示）",
+      "slug": "aulopolis",
+      "description": "输入一句想法，AI 自动写脚本、排每一页版式、配插画，几十秒生成一份可在浏览器直接讲、可内嵌 3D 与实时数据的交互式网页幻灯片，并自带 AI 助手在编辑器里改稿、翻译、配音。",
+      "url": "https://aulopolis.com/",
+      "homepage": "https://aulopolis.com/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1337901_1796184213.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "演示文稿",
+        "AI 生成",
+        "教育",
+        "网页应用",
+        "多语言"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/aulopolis-slides",
+      "firstSeen": "2026-11-30T17:42:33-08:00",
+      "analysis": {
+        "targetAudience": "需要快速产出高质量演示的老师、学生、咨询顾问与中小团队。",
+        "useCases": [
+          "把一份笔记或提纲在几分钟内变成完整演示文稿",
+          "课堂上做带 3D 模型、实时数据图表的交互式课件",
+          "生成幻灯片后自动出测验题，检验听众理解",
+          "一键把整套幻灯片翻译成英/西/葡/法/德并保持版式",
+          "给幻灯片配 AI 旁白，做成能自己讲的自播放演示"
+        ],
+        "designIntent": "团队认为市面上的 AI 做 PPT 工具产出的都是「静态死板」的模板页，一投影就显得廉价。Aulopolis 2.0 重写了引擎，直接用 Reveal.js 生成网页级演示，支持 3D、代码高亮、LaTeX 与实时数据，让 AI 生成的稿子具备可讲性。",
+        "problemSolved": "省掉「想内容」到「做出能上台的成品」之间的排版与配图工作，同时解决传统 PPT 无法嵌入交互内容和跨语言复用的问题。",
+        "tags": [
+          "演示文稿",
+          "AI 生成",
+          "教育工具",
+          "可交互",
+          "多语言"
+        ],
+        "score": 7,
+        "scoreReason": "网页原生演示 + 交互嵌入是相对清醒的产品定位，生成质量与版式审美在同类 AI 幻灯片里靠前；但赛道拥挤、免费额度有限，长期差异化要靠模板与协作能力。",
+        "competitors": [
+          {
+            "name": "Gamma",
+            "url": "https://gamma.app",
+            "comparison": "同样是 AI 生成演示，生态与协作更成熟，但版式更偏静态卡片、交互性弱。"
+          },
+          {
+            "name": "Canva Magic Design",
+            "url": "https://www.canva.com",
+            "comparison": "素材库与设计能力极强，AI 生成更偏模板套用，缺少代码与 3D 级嵌入。"
+          },
+          {
+            "name": "Google Slides + Gemini",
+            "url": "https://slides.google.com",
+            "comparison": "协作与分享最顺，AI 只做辅助润色，仍需大量手工排版。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1314103",
+      "name": "Responsly AI（自动回复 Google 评价）",
+      "slug": "responsly-ai",
+      "description": "连上 Google 商家资料后，每天三次自动收齐所有门店的新评价， AI 按你设定的语气起草回复，可一键批准或自动发布；一星二星差评单独提醒，另附评分趋势与差评主题分析。",
+      "url": "https://responsly.ai/",
+      "homepage": "https://responsly.ai/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1314103_1796184222.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "本地商家",
+        "评价管理",
+        "AI 客服",
+        "口碑营销",
+        "SaaS"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/responsly-ai",
+      "firstSeen": "2026-11-12T04:39:49-08:00",
+      "analysis": {
+        "targetAudience": "有一到多家实体门店、被 Google 评价维护拖住的中小商家老板。",
+        "useCases": [
+          "餐厅/诊所/维修店每天自动回复五星好评",
+          "连锁门店把多地点评价收进一个收件箱统一处理",
+          "差评出现时立刻收到提醒，老板亲自挽回",
+          "按语气模板生成符合品牌调性的回复文案",
+          "每周收到评分趋势与客户吐槽主题报告"
+        ],
+        "designIntent": "商家都知道回复评价能影响本地搜索排名和转化，但没人愿意天天登录 Google 后台手打回复。Responsly 把「收评价—起草—发布」整条链路自动化，同时把差评留给老板本人处理，避免 AI 冷冰冰地敷衍真实投诉。",
+        "problemSolved": "解决中小商家回复率长期接近零的问题：不用记忆、不用切后台，回复自动发出且语气像老板本人；差评被单独拎出来，避免口碑在无人察觉时崩塌。",
+        "tags": [
+          "本地商家",
+          "评价管理",
+          "AI 客服",
+          "口碑营销",
+          "自动化"
+        ],
+        "score": 7,
+        "scoreReason": "场景极具体、价值可量化（回复率与本地排名），多门店收件箱是真实痛点；但按门店收费（$10-25/店/月）对小店偏贵，且赛道已有大量同类工具，差异化主要在语气拟真与差评分流。",
+        "competitors": [
+          {
+            "name": "Birdeye",
+            "url": "https://birdeye.com",
+            "comparison": "全渠道口碑管理功能更全，但面向中大型连锁、价格与配置门槛高得多。"
+          },
+          {
+            "name": "Grade.us",
+            "url": "https://grade.us",
+            "comparison": "评价采集与回复工作流成熟，AI 回复的语气拟真与自动化程度不及 Responsly。"
+          },
+          {
+            "name": "Google 商家后台手动回复",
+            "url": "https://business.google.com",
+            "comparison": "免费，但需要人工逐条处理，多门店时几乎不可维护。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1320237",
+      "name": "Human+（AI 真人角色对话演练）",
+      "slug": "human-plus",
+      "description": "让员工先和「有脸有声、没有剧本」的 AI 真人把最难的那场对话练一遍：谈价格被压、给同事负面反馈、安抚愤怒客户。每次演练按技能打分，管理者能看到谁真的准备好了，支持 70 多种语言。",
+      "url": "https://gethumanplus.ai/",
+      "homepage": "https://gethumanplus.ai/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1320237_1796184403.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "对话演练",
+        "AI 角色扮演",
+        "企业培训",
+        "销售赋能",
+        "语音交互"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/human-6",
+      "firstSeen": "2026-11-17T03:58:27-08:00",
+      "analysis": {
+        "targetAudience": "需要训练销售、客服与一线管理者「会说话」的企业培训与销售赋能团队。",
+        "useCases": [
+          "销售新人反复演练压价、拖延、找隐藏决策人的谈判场景",
+          "新任管理者练习给下属做负面反馈与冲突调解",
+          "客服演练安抚愤怒客户与降级处理",
+          "按企业自有话术与合规要求定制场景并打分评级",
+          "跨国团队用同一套场景以 70 多种语言统一训练"
+        ],
+        "designIntent": "传统角色扮演培训要占用真人主管时间、无法规模化，而看视频课程又练不到「被反驳时怎么接」。Human+ 用有表情和声音的 AI 角色替代陪练，让每个人随时能练，并把「练得怎么样」量化成可核查的分数。",
+        "problemSolved": "解决高价值对话训练无法规模化的问题：不用排期找真人陪练，练习可重复、可评分、可留痕；同时用统一标准替代主观的主管印象，方便合规与认证。",
+        "tags": [
+          "对话演练",
+          "AI 角色扮演",
+          "企业培训",
+          "销售赋能",
+          "语音交互"
+        ],
+        "score": 7,
+        "scoreReason": "把 AI 角色扮演落在「最难开口的对话」这一真实痛点上，评分与认证闭环设计完整，多语言与合规能力对企业买家有吸引力；但定价与交付偏 B2B 项目制，个人用户难以直接受益。",
+        "competitors": [
+          {
+            "name": "Yoodli",
+            "url": "https://yoodli.ai",
+            "comparison": "侧重演讲与沟通的语音反馈分析，缺少可交互的 AI 对手角色。"
+          },
+          {
+            "name": "Second Nature",
+            "url": "https://secondnature.ai",
+            "comparison": "同样做销售对话演练，场景库偏销售单一职能，跨部门覆盖不及 Human+。"
+          },
+          {
+            "name": "Synthesia",
+            "url": "https://www.synthesia.io",
+            "comparison": "强在生成培训视频与数字人，输出是单向观看，没有实时对抗式练习。"
+          }
+        ]
+      }
+    }
+  ]
+}
