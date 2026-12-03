@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-03",
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1339533",
+      "name": "Wafflenote（AI 会议纪要）",
+      "slug": "wafflenote",
+      "description": "在你自己的电脑上运行的 AI 会议纪要工具，不派机器人入会，边说边生成逐字稿、结论和待办，会后自动成文。",
+      "url": "https://www.wafflenote.com/",
+      "homepage": "https://www.wafflenote.com/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "会议记录",
+        "本地运行",
+        "隐私保护",
+        "效率工具",
+        "Windows/Mac"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/wafflenote",
+      "firstSeen": "2026-12-03T12:10:00+08:00",
+      "analysis": {
+        "targetAudience": "每天要开多场线上会、又担心会议内容外泄的职场人和小团队。",
+        "useCases": [
+          "Zoom/Teams/飞书会议自动记录并生成待办",
+          "会中问一句「我刚才漏了什么」即时补课",
+          "客户沟通后一键导出结论和责任人",
+          "把同一场会议按不同模板整理成周报或纪要"
+        ],
+        "designIntent": "团队想做一款「不打扰会议」的记录工具：没有机器人加入房间，所有录音、转写和笔记都在本机完成。它把这件事当成默认隐私而不是增值功能，因此免费版本也能在本机跑完全流程。",
+        "problemSolved": "主流 AI 会议工具要往会议里塞一个机器人，既尴尬又要上传录音；会后还要手动整理谁答应了什么。Wafflenote 把转写、决策和待办在通话过程中同步写好，挂断即交付。",
+        "tags": [
+          "会议记录",
+          "本地运行",
+          "隐私保护",
+          "效率工具",
+          "Windows/Mac"
+        ],
+        "score": 8,
+        "scoreReason": "隐私优先 + 免费本地方案切中了企业会议记录最大的顾虑，且覆盖 Zoom、Teams、Slack、Discord 等几乎所有出声的应用。缺点是对老款 Intel Mac 的本地模型速度有要求，云端能力需要付费。",
+        "competitors": [
+          {
+            "name": "Otter.ai",
+            "url": "https://otter.ai/",
+            "comparison": "云端转写生态成熟、协作强，但需要机器人入会且录音上云，隐私敏感场景不合适。"
+          },
+          {
+            "name": "Granola",
+            "url": "https://www.granola.ai/",
+            "comparison": "同样是本机听音的 Mac 会议笔记，体验精致，但只覆盖苹果生态且付费订阅。"
+          },
+          {
+            "name": "飞书妙记",
+            "url": "https://www.feishu.cn/product/minutes",
+            "comparison": "中文转写与文档协同更顺，但绑定飞书生态，跨应用会议覆盖弱。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1327351",
+      "name": "SoKal 共享日历",
+      "slug": "sokal",
+      "description": "面向朋友、家人和同事的分组共享日历，可直接让 Claude、ChatGPT 或 Gemini 帮你看谁有空并发出邀请。",
+      "url": "https://sokal.app/",
+      "homepage": "https://sokal.app/",
+      "type": "app",
+      "appStoreName": "SoKal: Shared Calendar",
+      "appStoreUrl": "https://apps.apple.com/us/app/sokal-shared-calendar/id6758065188",
+      "screenshotUrl": null,
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/2c/b0/e12cb046-b5c5-b0a0-6af5-63285da42cef/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/61/26/b46126d1-f455-4585-baa0-63d00689f12e/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/30/4f/70304f6a-5935-a069-ac58-3c6b81844da3/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/34/93/dc349392-fc07-cd03-411b-45ff82b48882/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/5c/7c/a25c7c2a-2f5f-fa07-bce7-2559434d85c8/5.png/320x480bb.jpg"
+      ],
+      "tags": [
+        "共享日历",
+        "AI 助手",
+        "家庭协作",
+        "社交安排",
+        "跨平台"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/sokal",
+      "firstSeen": "2026-12-03T12:10:00+08:00",
+      "analysis": {
+        "targetAudience": "需要同时协调家人、朋友和同事时间，又不想把全部日程公开的人。",
+        "useCases": [
+          "对 Claude 说「周六和 Maya、Sam 去海边」自动找共同空档并发邀请",
+          "把家人、朋友、同事分组，各自只看到该看的事件",
+          "落地某城市时自动提醒当地朋友你在附近",
+          "同步 Google/Outlook/Apple 日历并共享旅行相册"
+        ],
+        "designIntent": "作者想把真实社交关系带回日历：不是把日程全部公开，而是按圈子分层可见。接入 Claude、ChatGPT、Gemini 则是让「安排聚会」这一步从填表变成一句话。",
+        "problemSolved": "群聊里来回问「大家哪天有空」效率极低，传统共享日历又容易把私人安排全暴露。SoKal 用分组可见 + AI 助手一次解决协调与隐私两个问题。",
+        "tags": [
+          "共享日历",
+          "AI 助手",
+          "家庭协作",
+          "社交安排",
+          "跨平台"
+        ],
+        "score": 8,
+        "scoreReason": "把「AI 助手」用在普通人真正高频的痛点——约时间，而不是又一个聊天壳。分组可见的设计很务实，且全平台免费。隐忧是依赖用户把朋友也拉进来，网络效应起步慢。",
+        "competitors": [
+          {
+            "name": "TimeTree",
+            "url": "https://timetreeapp.com/",
+            "comparison": "共享日历普及度最高，但缺乏 AI 规划能力与细粒度分组可见。"
+          },
+          {
+            "name": "Google 日历",
+            "url": "https://calendar.google.com/",
+            "comparison": "生态与同步能力最强，但共享是「全公开或全隐藏」，没有社交分层。"
+          },
+          {
+            "name": "Morgen",
+            "url": "https://www.morgen.so/",
+            "comparison": "自然语言建事件很强，偏个人效率，缺少多圈子社交协调。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1339433",
+      "name": "Willow 语音输入（安卓版）",
+      "slug": "willow-android",
+      "description": "在任意 App 里按住浮动麦克风说话，自动整理成可发送的干净文字，支持 100 多种语言与语气改写。",
+      "url": "https://willowvoice.com/android",
+      "homepage": "https://willowvoice.com/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "语音输入",
+        "语音转文字",
+        "移动办公",
+        "多语言",
+        "写作辅助"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/willow-voice",
+      "firstSeen": "2026-12-03T12:10:00+08:00",
+      "analysis": {
+        "targetAudience": "手机打字慢、经常在路上回消息写邮件的人，以及非英语母语但需用英文沟通的用户。",
+        "useCases": [
+          "微信/WhatsApp 里说话直接变成通顺消息",
+          "路上口述邮件要点自动成稿",
+          "用母语说话、按需改写为英文商务语气",
+          "给 AI 工具口述提示词，省去长段打字"
+        ],
+        "designIntent": "Willow 原本是桌面端语音输入工具，这次把同一套模型搬到安卓：不替换你的输入法，而是浮在任意 App 之上，说完就落字。目标是让「说话」成为比打字更快的默认输入方式。",
+        "problemSolved": "系统自带语音输入只会原样转录，口误、口头语、标点全要手改。Willow 做上下文纠错、口述修正与格式化，还支持加专有名词到词典，输出可直接发送。",
+        "tags": [
+          "语音输入",
+          "语音转文字",
+          "移动办公",
+          "多语言",
+          "写作辅助"
+        ],
+        "score": 8,
+        "scoreReason": "已有 15 万+ 用户和桌面端口碑，安卓版是明确的能力扩张而非概念验证；200ms 延迟、100+ 语言、语气改写都很实用。扣分点是手机端偶发延迟与多语言时强切英文的历史反馈。",
+        "competitors": [
+          {
+            "name": "Wispr Flow",
+            "url": "https://wisprflow.ai/",
+            "comparison": "同为跨应用语音输入，桌面体验成熟，安卓端覆盖较晚。"
+          },
+          {
+            "name": "Superwhisper",
+            "url": "https://superwhisper.com/",
+            "comparison": "本地模型隐私更好、可自定义，但偏苹果生态且需折腾配置。"
+          },
+          {
+            "name": "系统语音输入",
+            "url": "https://support.google.com/gboard/",
+            "comparison": "免费零安装，但只做原始转录，不做清理与改写。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1339122",
+      "name": "HobCrew AI 小队",
+      "slug": "hobcrew",
+      "description": "现成的 AI 小助手团队，帮你汇总邮件、盯待办、写回复，在安卓手机或 Mac 上以聊天方式指挥。",
+      "url": "https://hobcrew.com/",
+      "homepage": "https://hobcrew.com/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 助手",
+        "邮箱管理",
+        "自动化",
+        "个人效率",
+        "团队协作"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/hobcrew",
+      "firstSeen": "2026-12-03T12:10:00+08:00",
+      "analysis": {
+        "targetAudience": "一个人干多个岗位的小生意主、自由职业者，以及被邮件和琐事淹没的知识工作者。",
+        "useCases": [
+          "每天早晨收到「谁需要回复、什么今天到期」的邮件摘要",
+          "让预算助手核对供应商账单与付款计划",
+          "给每个 Hob 分配不同职责组成编辑/营销小队",
+          "在手机上用聊天方式派活并审批结果"
+        ],
+        "designIntent": "作者把「一个人请不起助理」当成设计前提：预先配好职责明确的 AI 角色（Hob），用户只需命名自己的小队、接上模型，就能像指挥同事一样派活。可以选托管服务，也可以自建在自己的 Linux 服务器上。",
+        "problemSolved": "通用聊天机器人什么都能聊但什么都不会持续做。HobCrew 把任务、定时执行和文件存放都固定在小队空间里，让 AI 真正承担重复性日常事务。",
+        "tags": [
+          "AI 助手",
+          "邮箱管理",
+          "自动化",
+          "个人效率",
+          "团队协作"
+        ],
+        "score": 7,
+        "scoreReason": "「现成角色 + 定时任务 + 手机聊天」的组合对小团队确实省事，且支持自带模型和自托管。但要用得好仍需自己接 AI 与邮箱，配置门槛高于普通消费级应用，定价按小队月付也偏 B 端。",
+        "competitors": [
+          {
+            "name": "Zapier",
+            "url": "https://zapier.com/",
+            "comparison": "自动化能力强、连接器最多，但需要自己搭流程，不会主动判断内容。"
+          },
+          {
+            "name": "Lindy",
+            "url": "https://www.lindy.ai/",
+            "comparison": "AI 员工概念接近，偏销售与客服场景，价格与复杂度更高。"
+          },
+          {
+            "name": "ChatGPT 助手",
+            "url": "https://chatgpt.com/",
+            "comparison": "随手可用，但没有常驻定时任务和按角色分工的小队结构。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1337934",
+      "name": "Tailwing（本地 AI 会议记录）",
+      "slug": "tailwing",
+      "description": "完全跑在 Mac 本地的免费 AI 记录助手，会议结束即在电脑上生成笔记并存成你自己的文件，无需账号、无需入会机器人。",
+      "url": "https://tailwing.co/",
+      "homepage": "https://tailwing.co/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "会议记录",
+        "本地优先",
+        "隐私保护",
+        "Mac 应用",
+        "免费"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/tailwing",
+      "firstSeen": "2026-12-03T12:10:00+08:00",
+      "analysis": {
+        "targetAudience": "常和客户、高管开敏感会议，绝不能把录音交给第三方云服务的 Mac 用户。",
+        "useCases": [
+          "董事会/客户通话后本机生成纪要",
+          "AirPods 通话时同时录麦克风与系统声音",
+          "用「脱敏模式」去掉人名与私人信息后再导出",
+          "iPhone 端记录面对面会议"
+        ],
+        "designIntent": "作者在 Fortune 50 高管身边工作十年，深知「不能让机器人进会议室」意味着大量重要对话没有被记录。于是做了一个没有账号、没有机器人、笔记就是本地文件的记录器。",
+        "problemSolved": "AI 会议工具普遍要求录音上传、账号登录和机器人入会，敏感场合完全不可用。Tailwing 把录音、转写、成文全部留在本机，笔记是用户自己拥有的文件。",
+        "tags": [
+          "会议记录",
+          "本地优先",
+          "隐私保护",
+          "Mac 应用",
+          "免费"
+        ],
+        "score": 7,
+        "scoreReason": "隐私叙事非常清晰，无账号、无限制的免费策略也很有吸引力，还配了脱敏模式和 MCP 接口。但只能覆盖 Mac 端听音场景，与同类本地记录工具差异不大，功能深度仍有待观察。",
+        "competitors": [
+          {
+            "name": "Granola",
+            "url": "https://www.granola.ai/",
+            "comparison": "本机听音 + 精致笔记体验，生态更成熟但为订阅制。"
+          },
+          {
+            "name": "Wafflenote",
+            "url": "https://www.wafflenote.com/",
+            "comparison": "同样不派机器人入会，跨 Windows 与 Mac，且会中能实时查看逐字稿。"
+          },
+          {
+            "name": "Otter.ai",
+            "url": "https://otter.ai/",
+            "comparison": "团队协作与检索更强，但数据在云端，不适合高度机密会议。"
+          }
+        ]
+      }
+    }
+  ],
+  "generatedAt": "2026-12-03T04:05:00.762200+00:00",
+  "productCount": 5
+}
