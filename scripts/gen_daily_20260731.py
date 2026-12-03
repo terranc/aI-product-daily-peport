@@ -4,7 +4,7 @@
 import json
 from datetime import datetime, timedelta, timezone
 
-BASE = '/Volumes/EXTEND/aI-product-daily-peport'
+BASE = '/home/pin/aI-product-daily-peport'
 NOW = datetime.now(timezone.utc)
 DATE = '2026-07-31'
 
@@ -19,7 +19,7 @@ products = [
         "type": "app",
         "appStoreName": "Keepers",
         "appStoreUrl": "https://apps.apple.com/us/app/keepers-smart-glasses-camera/id6792932390",
-        "screenshotUrl": "assets/screenshots/apps.apple.com_us_app_keeperssmartglassescamera_id6792932390_20260731_115750.png",
+        "screenshotUrl": "assets/screenshots/apps.apple.com_us_app_keeperssmartglassescamera_id6792932390_20260731_115750.webp",
         "appStoreScreenshots": [],
         "tags": ["智能眼镜", "AI摄影", "生活���录", "自动抓拍", "穿���设备"],
         "sourceChannels": ["hackernews"],
@@ -69,7 +69,7 @@ products = [
         "type": "website",
         "appStoreName": None,
         "appStoreUrl": None,
-        "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1210286_20260731_115757.png",
+        "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1210286_20260731_115757.webp",
         "appStoreScreenshots": [],
         "tags": ["AI助手", "iMessage", "个人效率", "消��自动化", "生活管家"],
         "sourceChannels": ["producthunt"],
@@ -119,7 +119,7 @@ products = [
         "type": "website",
         "appStoreName": None,
         "appStoreUrl": None,
-        "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1190976_20260731_115802.png",
+        "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1190976_20260731_115802.webp",
         "appStoreScreenshots": [],
         "tags": ["AI视频生成", "数字人", "内容营销", "UGC广告", "多语言本地化"],
         "sourceChannels": ["producthunt"],
@@ -169,7 +169,7 @@ products = [
         "type": "website",
         "appStoreName": None,
         "appStoreUrl": None,
-        "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1208527_20260731_115811.png",
+        "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1208527_20260731_115811.webp",
         "appStoreScreenshots": [],
         "tags": ["AI时尚摄影", "电商视觉", "AI模特", "服装设计", "批量出���"],
         "sourceChannels": ["producthunt"],
@@ -219,7 +219,7 @@ products = [
         "type": "website",
         "appStoreName": None,
         "appStoreUrl": None,
-        "screenshotUrl": "assets/screenshots/v2ex.com_t_1231165_20260731_115819.png",
+        "screenshotUrl": "assets/screenshots/v2ex.com_t_1231165_20260731_115819.webp",
         "appStoreScreenshots": [],
         "tags": ["吉他学习", "乐理教学", "AI自适应", "音乐教育", "指板练习"],
         "sourceChannels": ["v2ex"],

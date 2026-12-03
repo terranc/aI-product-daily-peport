@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 # 路径配置
-BASE_DIR = Path("/Volumes/EXTEND/aI-product-daily-peport")
+BASE_DIR = Path("/home/pin/aI-product-daily-peport")
 RAW_CANDIDATES_PATH = BASE_DIR / "data" / "raw-candidates.json"
 PRODUCTS_DB_PATH = BASE_DIR / "data" / "products.json"
 

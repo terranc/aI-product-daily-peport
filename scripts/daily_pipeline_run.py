@@ -178,7 +178,7 @@ def take_screenshot(url, product_id, max_retries=2):
         return None
     safe_id = product_id.replace('/', '_').replace('\\', '_').replace(':', '_')
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-    filename = f"{safe_id}_{timestamp}.png"
+    filename = f"{safe_id}_{timestamp}.webp"
     output_file = os.path.join(ASSETS_DIR, filename)
     
     for attempt in range(max_retries + 1):

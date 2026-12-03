@@ -1,7 +1,7 @@
 import json
 import os
 
-BASE_DIR = '/Volumes/EXTEND/aI-product-daily-peport'
+BASE_DIR = '/home/pin/aI-product-daily-peport'
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 REPORT_PATH = os.path.join(BASE_DIR, 'reports', 'daily', '2026-06-15.json')
 DB_PATH = os.path.join(DATA_DIR, 'products.json')

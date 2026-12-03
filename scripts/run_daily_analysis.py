@@ -5,7 +5,7 @@ import time
 from datetime import datetime, timezone
 
 # Setup paths
-BASE_DIR = '/Volumes/EXTEND/aI-product-daily-peport'
+BASE_DIR = '/home/pin/aI-product-daily-peport'
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 REPORTS_DIR = os.path.join(BASE_DIR, 'reports', 'daily')
 SCRIPTS_DIR = os.path.join(BASE_DIR, 'scripts')

@@ -21,7 +21,7 @@ try:
     from _paths import DATA_DIR
     OUTPUT_FILE = DATA_DIR / "raw-candidates.json"
 except ImportError:
-    OUTPUT_FILE = Path("/Volumes/EXTEND/aI-product-daily-peport/data/raw-candidates.json")
+    OUTPUT_FILE = Path("/home/pin/aI-product-daily-peport/data/raw-candidates.json")
 USER_AGENT = "agent-reach/1.0"
 # Reddit 对脚本类 UA 直接 403；浏览器 UA 可正常取数（实测 2026-10-12）
 BROWSER_UA = (

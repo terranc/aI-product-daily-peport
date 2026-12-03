@@ -2,7 +2,7 @@ import json
 import os
 from datetime import datetime, timedelta
 
-DATA_DIR = '/Volumes/EXTEND/aI-product-daily-peport/data'
+DATA_DIR = '/home/pin/aI-product-daily-peport/data'
 RAW_FILE = os.path.join(DATA_DIR, 'raw-candidates.json')
 DB_FILE = os.path.join(DATA_DIR, 'products.json')
 
@@ -15,7 +15,7 @@ with open(DB_FILE, 'r', encoding='utf-8') as f:
     db_data = json.load(f)
 
 products = db_data.get('products', [])
-    candidates = raw_data.get('products', [])
+candidates = raw_data.get('products', [])
 
 # Get IDs of products in DB that are still in cooldown
 active_cooldowns = set()

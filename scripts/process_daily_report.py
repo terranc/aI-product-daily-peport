@@ -13,8 +13,8 @@ from screenshot import process_product_screenshots
 
 NOW = datetime.now(timezone.utc)
 DATE_STR = NOW.strftime("%Y-%m-%d")
-REPORT_FILE = f"/Volumes/EXTEND/aI-product-daily-peport/reports/daily/{DATE_STR}.json"
-DB_FILE = "/Volumes/EXTEND/aI-product-daily-peport/data/products.json"
+REPORT_FILE = f"/home/pin/aI-product-daily-peport/reports/daily/{DATE_STR}.json"
+DB_FILE = "/home/pin/aI-product-daily-peport/data/products.json"
 
 # ═══════════════════════════════════════════════
 # 精选 TOP 5 产品（经过 LLM 分���筛选）

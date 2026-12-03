@@ -2,22 +2,22 @@ import json
 import os
 import glob
 
-BASE_DIR = '/Volumes/EXTEND/aI-product-daily-peport'
+BASE_DIR = '/home/pin/aI-product-daily-peport'
 SCREENSHOTS_DIR = os.path.join(BASE_DIR, 'assets', 'screenshots')
 REPORT_PATH = os.path.join(BASE_DIR, 'reports', 'daily', '2026-06-15.json')
 DB_PATH = os.path.join(BASE_DIR, 'data', 'products.json')
 
 # Map product IDs to their screenshot files
-screenshot_files = glob.glob(os.path.join(SCREENSHOTS_DIR, '*.png'))
+screenshot_files = glob.glob(os.path.join(SCREENSHOTS_DIR, '*.webp'))
 print(f"Found {len(screenshot_files)} screenshot files")
 
 # Build mapping: product_id -> relative path
 screenshot_map = {}
 for f in screenshot_files:
     fname = os.path.basename(f)
-    # Extract product_id from filename: {product_id}_{timestamp}.png
+    # Extract product_id from filename: {product_id}_{timestamp}.webp
     # Product IDs contain '/' which are replaced with '_'
-    parts = fname.rsplit('_', 2)  # split from right: _YYYYMMDD_HHMMSS.png
+    parts = fname.rsplit('_', 2)  # split from right: _YYYYMMDD_HHMMSS.webp
     if len(parts) >= 3:
         safe_id = parts[0]
         # We need to reverse the _ replacement to match product IDs

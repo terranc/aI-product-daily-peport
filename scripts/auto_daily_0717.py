@@ -6,7 +6,7 @@ import sys
 import time
 from datetime import datetime, timezone, timedelta
 
-sys.path.insert(0, '/Volumes/EXTEND/aI-product-daily-peport/scripts')
+sys.path.insert(0, '/home/pin/aI-product-daily-peport/scripts')
 
 TODAY = "2026-07-17"
 NOW = datetime.now(timezone.utc)
@@ -259,13 +259,13 @@ def main():
         daily_report["products"].append(report_product)
     
     # ===== 保存日报 =====
-    report_path = f'/Volumes/EXTEND/aI-product-daily-peport/reports/daily/{today_str}.json'
+    report_path = f'/home/pin/aI-product-daily-peport/reports/daily/{today_str}.json'
     with open(report_path, 'w', encoding='utf-8') as f:
         json.dump(daily_report, f, ensure_ascii=False, indent=2)
     print(f"✅ 日报已保存: {report_path}")
     
     # ===== 更新产品数据库 =====
-    with open('/Volumes/EXTEND/aI-product-daily-peport/data/products.json', 'r') as f:
+    with open('/home/pin/aI-product-daily-peport/data/products.json', 'r') as f:
         db = json.load(f)
     
     cooldown_date = (now + timedelta(days=14)).isoformat()
@@ -313,7 +313,7 @@ def main():
     db['lastUpdated'] = now.isoformat()
     db['version'] = db.get('version', 3)
     
-    with open('/Volumes/EXTEND/aI-product-daily-peport/data/products.json', 'w', encoding='utf-8') as f:
+    with open('/home/pin/aI-product-daily-peport/data/products.json', 'w', encoding='utf-8') as f:
         json.dump(db, f, ensure_ascii=False, indent=2)
     print(f"✅ 数据库已更新，总数: {len(db['products'])}，新增: {new_count}")
     

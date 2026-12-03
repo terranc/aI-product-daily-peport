@@ -5,6 +5,7 @@ AI 产品雷达 — 静态网站生成器
 """
 
 import json
+import os
 import shutil
 import urllib.parse
 from datetime import datetime
@@ -845,9 +846,10 @@ def render_product_detail_content(prd, depth=0):
     screenshot = prd.get('screenshotUrl', '')
     app_ss = prd.get('appStoreScreenshots', [])
     ss_h = ''
-    if screenshot:
+    img_src = rel(screenshot, depth) if screenshot else ''
+    if screenshot and os.path.exists(img_src):
         # 本地网站截图，用相对路径
-        ss_h += f'<a href="{rel(screenshot, depth)}" data-fancybox="gallery" data-caption="{prd["name"]}"><div class="screenshot-img"><img src="{rel(screenshot, depth)}" alt="{prd["name"]}" loading="lazy"></div></a>'
+        ss_h += f'<a href="{img_src}" data-fancybox="gallery" data-caption="{prd["name"]}"><div class="screenshot-img"><img src="{img_src}" alt="{prd["name"]}" loading="lazy"></div></a>'
     for s in app_ss:
         # App Store 截图是远程 URL，直接引用
         ss_h += f'<a href="{s}" data-fancybox="gallery" data-caption="App Store 截图"><div class="screenshot-img"><img src="{s}" alt="App Store 截图" loading="lazy"></div></a>'

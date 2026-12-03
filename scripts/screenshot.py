@@ -7,8 +7,10 @@
 
 import requests
 import time
+import os
 from datetime import datetime
 from pathlib import Path
+from PIL import Image
 
 from _paths import BASE_DIR
 
@@ -28,7 +30,7 @@ def take_website_screenshot(url, product_id, max_retries=2):
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
     # 清理 product_id 中的特殊字符，避免创建子目录
     safe_id = product_id.replace('/', '_').replace('\\', '_').replace(':', '_')
-    filename = f"{safe_id}_{timestamp}.png"
+    filename = f"{safe_id}_{timestamp}.webp"
     output_file = ASSETS_DIR / filename
 
     for attempt in range(max_retries + 1):
@@ -42,6 +44,15 @@ def take_website_screenshot(url, product_id, max_retries=2):
             if response.status_code == 200:
                 with open(output_file, 'wb') as f:
                     f.write(response.content)
+                # 将截图转换为 WebP（压缩格式）
+                try:
+                    img = Image.open(output_file)
+                    webp_path = output_file.with_suffix('.webp')
+                    img.save(webp_path, 'WEBP2')
+                except Exception as e:
+                    print(f"  ⚠️ 转换失败: {e}")
+                if os.path.exists(webp_path):
+                    os.replace(webp_path, output_file)  # 确保文件存在
                 size_kb = len(response.content) // 1024
                 retry_tag = "（重试）" if attempt > 0 else ""
                 print(f"  📸 网站截图{retry_tag}: {filename} ({size_kb}KB)")

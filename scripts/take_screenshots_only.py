@@ -4,7 +4,7 @@ import json
 import time
 
 # Setup paths
-BASE_DIR = '/Volumes/EXTEND/aI-product-daily-peport'
+BASE_DIR = '/home/pin/aI-product-daily-peport'
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 SCRIPTS_DIR = os.path.join(BASE_DIR, 'scripts')
 

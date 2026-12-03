@@ -13,7 +13,7 @@ from weekly_analysis import generate_problem_definition, generate_ai_indispensab
     generate_workflow_embedding, generate_monetization, generate_moat_analysis, \
     generate_competitive_positioning, generate_four_questions
 
-BASE_DIR = Path("/Volumes/EXTEND/aI-product-daily-peport")
+BASE_DIR = Path("/home/pin/aI-product-daily-peport")
 
 # 加载产品库
 products_data = load_products()

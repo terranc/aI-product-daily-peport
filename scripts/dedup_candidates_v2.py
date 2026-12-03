@@ -2,7 +2,7 @@ import json
 import os
 from datetime import datetime, timezone
 
-DATA_DIR = '/Volumes/EXTEND/aI-product-daily-peport/data'
+DATA_DIR = '/home/pin/aI-product-daily-peport/data'
 RAW_FILE = os.path.join(DATA_DIR, 'raw-candidates.json')
 DB_FILE = os.path.join(DATA_DIR, 'products.json')
 

@@ -4,7 +4,7 @@ import os
 from datetime import datetime, timedelta, timezone
 
 # Setup paths
-BASE_DIR = '/Volumes/EXTEND/aI-product-daily-peport'
+BASE_DIR = '/home/pin/aI-product-daily-peport'
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 REPORTS_DIR = os.path.join(BASE_DIR, 'reports', 'daily')
 SCRIPTS_DIR = os.path.join(BASE_DIR, 'scripts')
@@ -124,6 +124,24 @@ SELECTED_PRODUCTS = [
     }
 ]
 
+def _cleanup_old_screenshots(keep_days=60):
+    """删除 assets/screenshots/ 中于 keep_days 天前（从今天倒数）的所有截图文件"""
+    base_dir = BASE_DIR
+    cutoff = datetime.now(timezone.utc) - timedelta(days=keep_days)
+    dir_path = os.path.join(base_dir, 'assets', 'screenshots')
+    if not os.path.isdir(dir_path):
+        return
+    for f in os.listdir(dir_path):
+        filepath = os.path.join(dir_path, f)
+        if os.path.isfile(filepath):
+            mtime = os.path.getmtime(filepath)
+            if mtime < cutoff.timestamp():
+                try:
+                    os.remove(filepath)
+                except OSError:
+                    pass
+
+
 def main():
     today_str = datetime.now().strftime('%Y-%m-%d')
     now_iso = datetime.now(timezone.utc).isoformat()
@@ -151,6 +169,8 @@ def main():
     with open(report_path, 'w', encoding='utf-8') as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
     print(f"Report saved to {report_path}")
+    
+    _cleanup_old_screenshots()
     
     # 2. Update Database
     db_path = os.path.join(DATA_DIR, 'products.json')

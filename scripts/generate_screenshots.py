@@ -8,7 +8,7 @@ import time
 from pathlib import Path
 
 # 添加脚本目录到路径
-sys.path.insert(0, '/Volumes/EXTEND/aI-product-daily-peport/scripts')
+sys.path.insert(0, '/home/pin/aI-product-daily-peport/scripts')
 from screenshot import take_website_screenshot
 
 # 精选产品列表
@@ -87,7 +87,7 @@ def main():
         time.sleep(3)
     
     # 保存结果
-    output_path = Path("/Volumes/EXTEND/aI-product-daily-peport/data/screenshot-results.json")
+    output_path = Path("/home/pin/aI-product-daily-peport/data/screenshot-results.json")
     with open(output_path, 'w', encoding='utf-8') as f:
         json.dump({
             "generatedAt": time.strftime("%Y-%m-%dT%H:%M:%S+08:00"),

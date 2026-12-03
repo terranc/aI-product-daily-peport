@@ -229,7 +229,7 @@ report = {
 }
 
 # Write report
-report_path = f'/Volumes/EXTEND/aI-product-daily-peport/reports/daily/{TODAY}.json'
+report_path = f'/home/pin/aI-product-daily-peport/reports/daily/{TODAY}.json'
 with open(report_path, 'w', encoding='utf-8') as f:
     json.dump(report, f, ensure_ascii=False, indent=2)
 
@@ -239,7 +239,7 @@ for p in products:
     print(f"   - {p['name']} (score: {p['analysis']['score']}) [channel: {', '.join(p['sourceChannels'])}]")
 
 # Update database
-db_path = '/Volumes/EXTEND/aI-product-daily-peport/data/products.json'
+db_path = '/home/pin/aI-product-daily-peport/data/products.json'
 with open(db_path, 'r', encoding='utf-8') as f:
     db = json.load(f)
 
