@@ -49,7 +49,7 @@
     },
     "homepage": "https://www.oculimedical.com/",
     "type": "app",
-    "screenshotUrl": "assets/screenshots/ph_kim-personal-health-assistant_20260529_142503.png",
+    "screenshotUrl": "assets/screenshots/ph_kim-personal-health-assistant_20260529_142503.webp",
     "appStoreScreenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/fe/18/d9fe1826-7313-826f-78f4-e700b7e7dc1a/explore.jpg/392x696bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/b7/86/3db78650-e461-2814-6da7-f30e671396aa/_U65b0_U589e_U76841_U5f20_U641c_U7d22__U82f1_U8bed.png/392x696bb.png",
@@ -110,7 +110,7 @@
     },
     "homepage": "https://robinhood.com/",
     "type": "saas",
-    "screenshotUrl": "assets/screenshots/ph_robinhood-agentic-trading_20260529_142522.png",
+    "screenshotUrl": "assets/screenshots/ph_robinhood-agentic-trading_20260529_142522.webp",
     "appStoreScreenshots": [],
     "appStoreName": null,
     "appStoreUrl": null
@@ -166,7 +166,7 @@
     },
     "homepage": "https://www.promptai-app.cn/",
     "type": "app",
-    "screenshotUrl": "assets/screenshots/v2ex_1216410_20260529_142537.png",
+    "screenshotUrl": "assets/screenshots/v2ex_1216410_20260529_142537.webp",
     "appStoreScreenshots": [],
     "appStoreName": "SpeakFlow - Voice Teleprompter",
     "appStoreUrl": "https://apps.apple.com/us/app/speakflow-voice-teleprompter/id6761644502?uo=4"
@@ -221,7 +221,7 @@
     },
     "homepage": "https://github.com/0xk1h0/NeuralAgent",
     "type": "app",
-    "screenshotUrl": "assets/screenshots/ph_neuralagent-2-5_20260529_142549.png",
+    "screenshotUrl": "assets/screenshots/ph_neuralagent-2-5_20260529_142549.webp",
     "appStoreScreenshots": [],
     "appStoreName": null,
     "appStoreUrl": null
@@ -277,7 +277,7 @@
     },
     "homepage": "https://pawse.ai",
     "type": "saas",
-    "screenshotUrl": "assets/screenshots/ph_1156203_20260529_142603.png",
+    "screenshotUrl": "assets/screenshots/ph_1156203_20260529_142603.webp",
     "appStoreScreenshots": [],
     "appStoreName": null,
     "appStoreUrl": null

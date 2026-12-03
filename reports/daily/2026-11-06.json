@@ -13,7 +13,7 @@
       "type": "app",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/tellpip_eu.png",
+      "screenshotUrl": "assets/screenshots/tellpip_eu.webp",
       "appStoreScreenshots": [],
       "tags": [
         "通话助理",
@@ -76,7 +76,7 @@
       "type": "saas",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/stitch_ai.png",
+      "screenshotUrl": "assets/screenshots/stitch_ai.webp",
       "appStoreScreenshots": [],
       "tags": [
         "AI 办公套件",
@@ -205,7 +205,7 @@
       "type": "website",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/lecturetobook_com.png",
+      "screenshotUrl": "assets/screenshots/lecturetobook_com.webp",
       "appStoreScreenshots": [],
       "tags": [
         "学习工具",
@@ -268,7 +268,7 @@
       "type": "website",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/cameo_dearmate_ai.png",
+      "screenshotUrl": "assets/screenshots/cameo_dearmate_ai.webp",
       "appStoreScreenshots": [],
       "tags": [
         "AI 角色扮演",

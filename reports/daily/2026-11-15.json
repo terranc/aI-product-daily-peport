@@ -13,7 +13,7 @@
       "type": "app",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/tacie_20261115120634.png",
+      "screenshotUrl": "assets/screenshots/tacie_20261115120634.webp",
       "appStoreScreenshots": [],
       "tags": [
         "会议助手",
@@ -74,7 +74,7 @@
       "type": "website",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/aidou.studio_t_1257121_20261115120709.png",
+      "screenshotUrl": "assets/screenshots/aidou.studio_t_1257121_20261115120709.webp",
       "appStoreScreenshots": [],
       "tags": [
         "面试陪练",
@@ -196,7 +196,7 @@
       "type": "saas",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/hiringnow.ai_20261115120911.png",
+      "screenshotUrl": "assets/screenshots/hiringnow.ai_20261115120911.webp",
       "appStoreScreenshots": [],
       "tags": [
         "AI 求职",
@@ -257,7 +257,7 @@
       "type": "app",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/freeflow.audio_20261115120958.png",
+      "screenshotUrl": "assets/screenshots/freeflow.audio_20261115120958.webp",
       "appStoreScreenshots": [],
       "tags": [
         "语音输入",

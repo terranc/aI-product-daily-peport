@@ -64,7 +64,7 @@
       "type": "saas",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/ph_workclaw_20260622_120034.png",
+      "screenshotUrl": "assets/screenshots/ph_workclaw_20260622_120034.webp",
       "appStoreScreenshots": [],
       "tags": [
         "团队协作",
@@ -115,7 +115,7 @@
       "type": "app",
       "appStoreName": "Photica・Live Photo AI Animator",
       "appStoreUrl": "https://apps.apple.com/us/app/photica-live-photo-ai-animator/id6673907297?uo=4",
-      "screenshotUrl": "assets/screenshots/ph_pixlie_20260622_120045.png",
+      "screenshotUrl": "assets/screenshots/ph_pixlie_20260622_120045.webp",
       "appStoreScreenshots": [],
       "tags": [
         "视频创作",
@@ -166,7 +166,7 @@
       "type": "app",
       "appStoreName": "Wispr Flow: AI Voice Keyboard",
       "appStoreUrl": "https://apps.apple.com/us/app/wispr-flow-ai-voice-keyboard/id6497229487?uo=4",
-      "screenshotUrl": "assets/screenshots/ph_mutter-ai-dictation_20260622_120053.png",
+      "screenshotUrl": "assets/screenshots/ph_mutter-ai-dictation_20260622_120053.webp",
       "appStoreScreenshots": [],
       "tags": [
         "语音输入",
@@ -217,7 +217,7 @@
       "type": "website",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/ph_cadam_20260622_120102.png",
+      "screenshotUrl": "assets/screenshots/ph_cadam_20260622_120102.webp",
       "appStoreScreenshots": [],
       "tags": [
         "3D建模",

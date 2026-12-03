@@ -48,7 +48,7 @@ def take_website_screenshot(url, product_id, max_retries=2):
                 try:
                     img = Image.open(output_file)
                     webp_path = output_file.with_suffix('.webp')
-                    img.save(webp_path, 'WEBP2')
+                    img.save(webp_path, 'WEBP', quality=85)
                 except Exception as e:
                     print(f"  ⚠️ 转换失败: {e}")
                 if os.path.exists(webp_path):

@@ -13,7 +13,7 @@
       "type": "website",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/explainnotice.com_20260623_115734.png",
+      "screenshotUrl": "assets/screenshots/explainnotice.com_20260623_115734.webp",
       "appStoreScreenshots": [],
       "tags": [
         "AI文档解析",
@@ -73,7 +73,7 @@
       "type": "saas",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/getalai.com_20260623_115740.png",
+      "screenshotUrl": "assets/screenshots/getalai.com_20260623_115740.webp",
       "appStoreScreenshots": [],
       "tags": [
         "AI设计",
@@ -133,7 +133,7 @@
       "type": "app",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/notchkin.app_20260623_115751.png",
+      "screenshotUrl": "assets/screenshots/notchkin.app_20260623_115751.webp",
       "appStoreScreenshots": [],
       "tags": [
         "macOS效率",
@@ -193,7 +193,7 @@
       "type": "app",
       "appStoreName": "3 Card War Table Game",
       "appStoreUrl": "https://apps.apple.com/us/app/3-card-war-table-game/id1514897130?uo=4",
-      "screenshotUrl": "assets/screenshots/wartable.co_20260623_115758.png",
+      "screenshotUrl": "assets/screenshots/wartable.co_20260623_115758.webp",
       "appStoreScreenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/e6/d7/4e/e6d74e59-33f7-a3fd-f933-ee804639e183/pr_source.png/406x228bb.png"
       ],
@@ -256,7 +256,7 @@
       "type": "app",
       "appStoreName": "HAQQ Legal AI",
       "appStoreUrl": "https://apps.apple.com/us/app/haqq-legal-ai/id6760749447?uo=4",
-      "screenshotUrl": "assets/screenshots/haqq.ai_mobile-app_20260623_115807.png",
+      "screenshotUrl": "assets/screenshots/haqq.ai_mobile-app_20260623_115807.webp",
       "appStoreScreenshots": [],
       "tags": [
         "AI法律",

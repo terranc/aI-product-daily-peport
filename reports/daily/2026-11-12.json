@@ -76,7 +76,7 @@
    "type": "app",
    "appStoreName": "Kippy AI Speaking Practice",
    "appStoreUrl": "https://apps.apple.com/us/app/kippy-ai-speaking-practice/id6456224061?uo=4",
-   "screenshotUrl": "assets/screenshots/kippy-ai_20261112.png",
+   "screenshotUrl": "assets/screenshots/kippy-ai_20261112.webp",
    "appStoreScreenshots": [
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/17/50/d817504f-54bb-66c3-6723-4d9780d79688/en-iphone-Oct26-01.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/68/c3/f168c3f3-3288-3a3d-465c-a186cfb02cbd/en-iphone-Oct26-02.png/320x480bb.jpg",
@@ -143,7 +143,7 @@
    "type": "website",
    "appStoreName": null,
    "appStoreUrl": null,
-   "screenshotUrl": "assets/screenshots/tunora_20261112.png",
+   "screenshotUrl": "assets/screenshots/tunora_20261112.webp",
    "appStoreScreenshots": [],
    "tags": [
     "AI 音乐",
@@ -204,7 +204,7 @@
    "type": "saas",
    "appStoreName": null,
    "appStoreUrl": null,
-   "screenshotUrl": "assets/screenshots/rodeo_20261112.png",
+   "screenshotUrl": "assets/screenshots/rodeo_20261112.webp",
    "appStoreScreenshots": [],
    "tags": [
     "团队协作",

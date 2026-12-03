@@ -13,7 +13,7 @@
       "type": "app",
       "appStoreName": "Postmarks: Steps & Stamps",
       "appStoreUrl": "https://apps.apple.com/us/app/postmarks-steps-stamps/id6761856446?uo=4",
-      "screenshotUrl": "assets/screenshots/postmarks.app_20261003_120643.png",
+      "screenshotUrl": "assets/screenshots/postmarks.app_20261003_120643.webp",
       "appStoreScreenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/0f/54/ca0f54d4-ddb5-bc7b-48cc-28a083e6205d/Hero_pane.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/a8/91/cca891e4-4d1f-f328-3a81-f5cbcea22329/Travel_pane.png/320x480bb.jpg",
@@ -75,7 +75,7 @@
       "type": "saas",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/teacherplanner.ai_20261003_120649.png",
+      "screenshotUrl": "assets/screenshots/teacherplanner.ai_20261003_120649.webp",
       "appStoreScreenshots": [],
       "tags": [
         "教育",
@@ -131,7 +131,7 @@
       "type": "saas",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/interviewbasecamp.com_20261003_120656.png",
+      "screenshotUrl": "assets/screenshots/interviewbasecamp.com_20261003_120656.webp",
       "appStoreScreenshots": [],
       "tags": [
         "求职",
@@ -187,7 +187,7 @@
       "type": "website",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/news.svpn.com_chat_20261003_120703.png",
+      "screenshotUrl": "assets/screenshots/news.svpn.com_chat_20261003_120703.webp",
       "appStoreScreenshots": [],
       "tags": [
         "新闻",
@@ -242,7 +242,7 @@
       "type": "website",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/chromewebstore.google.com_detail_koshbookmarkmanager_meldjdfnfgefeoegccphimkmgmeamcce_20261003_120710.png",
+      "screenshotUrl": "assets/screenshots/chromewebstore.google.com_detail_koshbookmarkmanager_meldjdfnfgefeoegccphimkmgmeamcce_20261003_120710.webp",
       "appStoreScreenshots": [],
       "tags": [
         "书签管理",

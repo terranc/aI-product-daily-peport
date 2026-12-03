@@ -13,7 +13,7 @@
       "type": "app",
       "appStoreName": "Buddy: the AI mobile browser",
       "appStoreUrl": "https://apps.apple.com/us/app/buddy-the-ai-mobile-browser/id6788047483?uo=4",
-      "screenshotUrl": "assets/screenshots/apps.apple.com_us_app_buddytheaimobilebrowser_id6788047483_20260808_121854.png",
+      "screenshotUrl": "assets/screenshots/apps.apple.com_us_app_buddytheaimobilebrowser_id6788047483_20260808_121854.webp",
       "appStoreScreenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/91/0b/38910b5b-d527-9a58-80f7-fcde0970b6bc/01-hook.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/7d/e0/707de09b-e93b-bb02-ed25-01e06e268d1b/02-ask.png/320x480bb.jpg",
@@ -80,7 +80,7 @@
       "type": "website",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/framewrite.cc_20260808_121904.png",
+      "screenshotUrl": "assets/screenshots/framewrite.cc_20260808_121904.webp",
       "appStoreScreenshots": [],
       "tags": [
         "视频转文档",
@@ -139,7 +139,7 @@
       "type": "app",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/play.google.com_store_apps_details_20260808_121911.png",
+      "screenshotUrl": "assets/screenshots/play.google.com_store_apps_details_20260808_121911.webp",
       "appStoreScreenshots": [],
       "tags": [
         "语音待办",
@@ -198,7 +198,7 @@
       "type": "app",
       "appStoreName": "오도독 - 나만의 다람쥐 식사 코치 & 일일 기록",
       "appStoreUrl": "https://apps.apple.com/kr/app/%EC%98%A4%EB%8F%84%EB%8F%85-%EB%82%98%EB%A7%8C%EC%9D%98-%EB%8B%A4%EB%9E%8C%EC%A5%90-%EC%8B%9D%EC%82%AC-%EC%BD%94%EC%B9%98-%EC%9D%BC%EC%9D%BC-%EA%B8%B0%EB%A1%9D/id6784962920?uo=4",
-      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1215080_20260808_121920.png",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1215080_20260808_121920.webp",
       "appStoreScreenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/f8/f8/9ff8f898-e528-39aa-4d3b-11c89ab122f9/home.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/81/0a/23810ac8-8d08-4276-fcc4-5e18fc18094b/eating.png/320x480bb.jpg",
@@ -264,7 +264,7 @@
       "type": "saas",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1214599_20260808_121927.png",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1214599_20260808_121927.webp",
       "appStoreScreenshots": [],
       "tags": [
         "AI站会",
