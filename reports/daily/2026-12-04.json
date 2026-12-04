@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T04:08:20.249432+00:00",
+ "productCount": 5,
+ "products": [
+  {
+   "id": "producthunt.com/r/p/1340822",
+   "name": "Reverbot",
+   "slug": "reverbot",
+   "url": "https://reverbot.ai/",
+   "description": "在耳塞里实时回答的 AI 语音助手：听懂你周围的对话，答题、查词典、实时翻译，还能当随身助理。",
+   "type": "app",
+   "appStoreUrl": "https://apps.apple.com/us/app/reverbot-ai/id6804459406",
+   "appStoreName": "Reverbot.ai",
+   "tags": [
+    "语音助手",
+    "实时翻译",
+    "耳机",
+    "个人助理",
+    "iOS"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/reverbot",
+   "firstSeen": "2026-12-02T12:37:47-08:00",
+   "analysis": {
+    "targetAudience": "经常在开车、走路、开会或双手占用场景下需要立刻查信息的人",
+    "useCases": [
+     "开车或走路时随口提问，答案直接进耳朵",
+     "和外国人面对面聊天，实时双向翻译",
+     "工作中查设备手册、扭矩和型号等参数",
+     "把待办、日程、购物清单用嘴交代给助理",
+     "看视频/听讲座时随时查定义和专有名词"
+    ],
+    "designIntent": "让 AI 从「看屏幕」退回「听声音」这个最省注意力的通道。开发者把手机锁屏、耳机按键、摇一摇取消都做成原生交互，目标是让你把手机揣兜里也能持续使用。",
+    "problemSolved": "解决「手忙、眼忙时无法用手机查东西」的老问题，也解决跨语言对话中来不及查、来不及组织语言的尴尬。",
+    "score": 9,
+    "scoreReason": "把实时语音、双向翻译、个人助理和自有文档问答整合进一副普通耳机，交互设计（说到哪算说完、锁屏继续、耳机手势跳过）做得比多数同类细腻，属于「AI 融进日常动作」的典型样本。缺点是必须 iPhone 12+/iOS 26，订阅外还要另买 AI 额度。",
+    "competitors": [
+     {
+      "name": "ChatGPT 语音模式",
+      "url": "https://chatgpt.com/",
+      "comparison": "通用语音对话更强，但需要亮屏操作、没有实时翻译旁人说话和耳机手势控制"
+     },
+     {
+      "name": "Timekettle 翻译耳机",
+      "url": "https://www.timekettle.co/",
+      "comparison": "专做硬件翻译耳机，翻译质量稳定但要另买整套硬件，也没有通用问答和文档问答"
+     },
+     {
+      "name": "Apple 翻译 App",
+      "url": "https://www.apple.com/",
+      "comparison": "系统自带免费，但必须手动开启、逐句操作，无法做到持续监听和自动判断问题"
+     }
+    ]
+   },
+   "homepage": "https://reverbot.ai/",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1340822_1796357000.png",
+   "appStoreScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/d0/33/f6d03302-9d4f-3268-afc2-095c9855e5fc/01-Questions.png/600x900bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/f2/30/8ff2300d-ba94-2883-68c1-44b121ae0691/02-Messenger.png/600x900bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/e4/52/9ce4523a-d72f-bbe7-d7cd-2e483afa40f6/03-Voicify.png/600x900bb.jpg"
+   ]
+  },
+  {
+   "id": "producthunt.com/r/p/1341333",
+   "name": "CLIPZO",
+   "slug": "clipzo",
+   "url": "https://clipzo.studio/",
+   "description": "一句话生成完整 3D 动画短视频：自动写分镜脚本、配音选角、逐镜渲染，还能按排期自动发布到频道。",
+   "type": "saas",
+   "appStoreUrl": null,
+   "appStoreName": null,
+   "tags": [
+    "AI 视频",
+    "3D 动画",
+    "内容创作",
+    "自动发布",
+    "短视频"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/clipzo",
+   "firstSeen": "2026-12-02T22:56:55-08:00",
+   "analysis": {
+    "targetAudience": "想稳定更新竖屏动画内容、但不会 3D 建模和剪辑的个人创作者与小团队",
+    "useCases": [
+     "用一个句子生成 15 秒到 10 分钟的 3D 动画短片",
+     "做系列剧集，让角色外形和声音在每一集保持一致",
+     "提前规划一个月的更新，按排期自动发到 YouTube",
+     "把科普、历史、悬疑题材写成有导演视角的脚本",
+     "用自然语言改片：「换更平静的旁白」「删掉第二场」"
+    ],
+    "designIntent": "作者认为现有生成工具卡在「画面能生成、但故事和角色接不住」，所以把重点放在创作方向、叙事连贯和角色一致性上，用真 3D 渲染而不是逐帧生成，保证角色不漂移。",
+    "problemSolved": "解决 AI 视频「每段风格都不一样、角色一换镜头就变脸」的痛点，也把脚本、配音、渲染、发布这一整条流水线合并成一句话输入。",
+    "score": 8,
+    "scoreReason": "在 AI 视频普遍「抽卡式出片」的当下，用真 3D + 固定角色资产解决一致性，这是内容创作者最真实的痛点；自动排期发布也省掉运营环节。扣分在于成片风格自由度仍受模板限制，且主要面向 YouTube。",
+    "competitors": [
+     {
+      "name": "Sora",
+      "url": "https://openai.com/sora",
+      "comparison": "画面质感更强，但角色和场景跨镜头一致性差，也不提供排期发布"
+     },
+     {
+      "name": "HeyGen",
+      "url": "https://www.heygen.com/",
+      "comparison": "数字人口播更成熟，但偏真人讲解而非 3D 动画叙事"
+     },
+     {
+      "name": "InVideo AI",
+      "url": "https://invideo.io/",
+      "comparison": "素材拼接式成片速度快，缺少真 3D 角色和系列剧集能力"
+     }
+    ]
+   },
+   "homepage": "https://clipzo.studio/",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1341333_1796357000.png",
+   "appStoreScreenshots": []
+  },
+  {
+   "id": "producthunt.com/r/p/1338850",
+   "name": "Eevi",
+   "slug": "eevi",
+   "url": "https://eevi.ai/",
+   "description": "语音优先的 AI 语言私教：用真实对话练口语，课程随你的水平和错误动态调整，已支持 Apple CarPlay。",
+   "type": "app",
+   "appStoreUrl": null,
+   "appStoreName": null,
+   "tags": [
+    "语言学习",
+    "口语陪练",
+    "语音对话",
+    "CarPlay",
+    "教育"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/eevi",
+   "firstSeen": "2026-12-01T08:01:00-08:00",
+   "analysis": {
+    "targetAudience": "背了几年单词却开不了口的成人语言学习者，尤其是通勤族",
+    "useCases": [
+     "通勤时在车上用 CarPlay 和 AI 老师练口语",
+     "模拟点咖啡、赶火车、看电影等真实场景对话",
+     "听分级故事并回答理解题，练真实语速",
+     "跟读句子并获得语法和用词即时纠正",
+     "按自己的兴趣和目标生成下一节课"
+    ],
+    "designIntent": "开发者刻意不做积分、连击和游戏化奖励，而是按真人私教的节奏设计课程：每节课都是真实对话，课程根据你的错误和兴趣继续调整，目标是「能开口」而不是「打卡」。",
+    "problemSolved": "解决语言 App 上「学了很久但不敢说」的断层，把练习从选择题变成必须开口的对话，并把碎片通勤时间变成上课时间。",
+    "score": 8,
+    "scoreReason": "切中口语这个最难的环节，CarPlay 集成让它进入了一个几乎没人竞争的用车场景，价格也远低于真人外教。语言只覆盖 15 种、上限到 B1+，高阶学习者会觉得不够深。",
+    "competitors": [
+     {
+      "name": "Duolingo",
+      "url": "https://www.duolingo.com/",
+      "comparison": "游戏化和用户量压倒性，但以选择题为主，真实开口时间少"
+     },
+     {
+      "name": "Speak",
+      "url": "https://www.speak.com/",
+      "comparison": "同样主打口语 AI 陪练，课程体系更成熟，但缺少车载免手操作场景"
+     },
+     {
+      "name": "ChatGPT 语音",
+      "url": "https://chatgpt.com/",
+      "comparison": "对话自由度高，但没有课程结构、进度跟踪和针对性纠错"
+     }
+    ]
+   },
+   "homepage": "https://eevi.ai/",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1338850_1796357000.png",
+   "appStoreScreenshots": []
+  },
+  {
+   "id": "producthunt.com/r/p/1340755",
+   "name": "Chui",
+   "slug": "chui-ai-meeting-notes",
+   "url": "https://chui.io/",
+   "description": "不用机器人入会的会议笔记工具：电脑录线上会、手机录线下会，还会边开边提示该问什么，并带全局语音键盘。",
+   "type": "app",
+   "appStoreUrl": null,
+   "appStoreName": null,
+   "tags": [
+    "会议记录",
+    "语音转写",
+    "实时字幕",
+    "多语言",
+    "语音输入"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/chui-ai-meeting-notes",
+   "firstSeen": "2026-12-02T11:32:49-08:00",
+   "analysis": {
+    "targetAudience": "每天跨语言开会、需要在会中不掉链子的商务与远程办公人群",
+    "useCases": [
+     "在自己电脑上录 Zoom/Teams/Meet，不用拉机器人进会",
+     "把手机放在桌上录线下会议，锁屏也能继续",
+     "会议中看实时字幕，并按行翻译成母语",
+     "会前列好必答问题，会中被逐条勾掉，结尾提醒还没问的",
+     "在任何 App 里按住快捷键说话，转成整理好的文字"
+    ],
+    "designIntent": "作者本人每天在法语、英语、保加利亚语之间切换，所以把「多语言混说也要准」当作硬指标；同时坚持不做会加入会议的机器人，因为很多人不愿意让第三方 bot 出现在客户会议里。",
+    "problemSolved": "解决会议记录工具扰人会、跨语言会议听不懂、会后想不起答应过什么这三件事，把记录、提醒、追问合成一个动作。",
+    "score": 8,
+    "scoreReason": "无 bot 入会这一条就绕开了大量企业禁用场景，脚本勾选和「还差什么没问」是很实用的差异化，语音键盘把会议工具变成了日常输入法。转录需上传服务器、免费版每月 10 场，是主要限制。",
+    "competitors": [
+     {
+      "name": "Otter.ai",
+      "url": "https://otter.ai/",
+      "comparison": "英文会议记录老牌，但默认拉 bot 入会，多语言混说支持弱"
+     },
+     {
+      "name": "Granola",
+      "url": "https://www.granola.ai/",
+      "comparison": "同样无 bot 的 Mac 会议笔记，体验简洁，但没有实时字幕、脚本勾选和语音键盘"
+     },
+     {
+      "name": "飞书妙记",
+      "url": "https://www.feishu.cn/",
+      "comparison": "中英文转写和协作好，但绑定飞书生态，无法自由转录任意会议"
+     }
+    ]
+   },
+   "homepage": "https://chui.io/",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1340755_1796357000.png",
+   "appStoreScreenshots": []
+  },
+  {
+   "id": "producthunt.com/r/p/1160989",
+   "name": "BiteBye",
+   "slug": "bitebye",
+   "url": "https://bitebye.app/",
+   "description": "用摄像头当习惯教练：本地 AI 察觉你的手靠近嘴边时立刻提醒，帮你戒掉咬指甲，画面从不离开电脑。",
+   "type": "app",
+   "appStoreUrl": null,
+   "appStoreName": null,
+   "tags": [
+    "习惯养成",
+    "本地 AI",
+    "摄像头",
+    "隐私",
+    "桌面应用"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/bitebye",
+   "firstSeen": "2026-06-01T13:26:38-07:00",
+   "analysis": {
+    "targetAudience": "长期咬指甲、自己都没意识到就动手的上班族和学生",
+    "useCases": [
+     "写代码或办公时后台运行，手一抬就弹提醒",
+     "用每日提醒次数和「无咬天数」看自己是否在改善",
+     "开会时调成轻微提示音，专注时用浮层卡片",
+     "对「托腮」等常见手势做灵敏度调整，减少误报",
+     "暂停 15/30/60 分钟，避免在需要专注时被打断"
+    ],
+    "designIntent": "作者自己在凌晨两点写 bug 时发现手指已经到了嘴边，由此意识到咬指甲是无意识行为——你没法停止你没注意到的动作。所以产品不是事后统计，而是在动作发生的那两秒里打断反射。",
+    "problemSolved": "解决「靠意志力戒不掉无意识小动作」的问题，同时用 100% 本地处理打消摄像头隐私顾虑。",
+    "score": 7,
+    "scoreReason": "场景极窄但打得极准，本地推理 + 一次性买断 + 不存任何画面，是把视觉 AI 落到一个具体生活小毛病上的好样本。受众面小、只覆盖咬指甲一种行为，因此分数止步于 7。",
+    "competitors": [
+     {
+      "name": "苦甲水",
+      "url": "https://www.amazon.com/",
+      "comparison": "便宜直接，但味道依赖忍受度，无法记录和量化进展"
+     },
+     {
+      "name": "Habitica 等习惯打卡 App",
+      "url": "https://habitica.com/",
+      "comparison": "靠自我记录，管不到无意识动作发生的那一瞬间"
+     },
+     {
+      "name": "Apple 屏幕使用时间",
+      "url": "https://www.apple.com/",
+      "comparison": "能约束手机使用，但完全看不到现实中的身体习惯"
+     }
+    ]
+   },
+   "homepage": "https://bitebye.app/",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1160989_1796357207.png",
+   "appStoreScreenshots": []
+  }
+ ]
+}
