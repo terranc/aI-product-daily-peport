@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T12:11:15.554599+08:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1342194",
+      "name": "Ripply 便签笔记",
+      "slug": "ripply-notes",
+      "description": "在 ChatGPT、Claude、Gemini 的对话、网页和 PDF 上划重点、贴便签，之后一键跳回原句的 Chrome 扩展。",
+      "url": "https://ripplynotes.com/",
+      "homepage": "https://ripplynotes.com/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "浏览器扩展",
+        "AI对话",
+        "标注笔记",
+        "知识管理",
+        "隐私"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/ripply-notes",
+      "firstSeen": "2026-12-03T08:59:03-08:00",
+      "analysis": {
+        "targetAudience": "把 AI 对话当学习和工作主战场、经常回头找某段回答的人",
+        "useCases": [
+          "在很长的 ChatGPT/Claude/Gemini 对话里标出关键结论，下次直接跳回",
+          "给网页文章和文档划线并加批注，页面小幅改动也不会失效",
+          "在 Ripply 里打开 PDF 标注重点并留存批注",
+          "按站点汇总自己做过的笔记，避免翻聊天记录",
+          "把高亮导出成 Markdown，接进 Obsidian 等笔记系统"
+        ],
+        "designIntent": "作者发现现在大部分学习发生在 AI 对话里，但好答案很快被新消息埋掉。于是把 AI 聊天两侧的空白当成便签区，让重点和想法留在原句旁边，而不是被复制到另一个应用里。",
+        "problemSolved": "解决对话越聊越长、用过的好答案再也找不到的问题；也解决网页批注与原文容易脱节、页面一改就失效的老毛病。",
+        "score": 8,
+        "scoreReason": "场景非常准，用法零学习成本，免费且笔记默认只存在本机、无需注册。扣分在于只有 Chrome 端成熟，跨浏览器同步和 PDF 导出要订阅 Pro。",
+        "competitors": [
+          {
+            "name": "Readwise",
+            "url": "https://readwise.io/",
+            "comparison": "高亮汇总和复习做得好，但主要面向阅读器和文章，AI 对话里贴便签的体验弱"
+          },
+          {
+            "name": "Notion Web Clipper",
+            "url": "https://www.notion.com/product/web-clipper",
+            "comparison": "能把内容收进数据库，但要打断当前上下文复制粘贴，不能贴着原句回头找"
+          },
+          {
+            "name": "Hypothesis",
+            "url": "https://web.hypothes.is/",
+            "comparison": "网页批注老牌且偏学术，不专门支持 AI 聊天，注册和界面门槛更高"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1342942",
+      "name": "Doodle 桌面小人",
+      "slug": "doodle-1-0",
+      "description": "活在你 Windows 桌面边缘的火柴人助手：一个快捷键唤出，能听写、看屏幕、写会议纪要、自己攒技能。",
+      "url": "https://www.getdoodle.app/",
+      "homepage": "https://www.getdoodle.app/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "Windows",
+        "桌面助手",
+        "语音听写",
+        "本地记忆",
+        "会议纪要"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/doodle-5",
+      "firstSeen": "2026-12-03T22:58:20-08:00",
+      "analysis": {
+        "targetAudience": "整天在 Windows 上多窗口切换、想少打字少复制粘贴的知识工作者",
+        "useCases": [
+          "在任意应用里按住快捷键口述，文字边说边打进光标处",
+          "开会时自动整理会议纪要和逐字稿，以 Markdown 存在本机",
+          "对着报错截图问一句，让它帮你点按钮、填表单",
+          "让它每天早上播报日程和待办",
+          "用 Ollama 跑本机模型，敏感内容完全不外发"
+        ],
+        "designIntent": "让 AI 以「住在屏幕角落的火柴人」这种低压力形象常驻，用一叠本地笔记文件累积对你的了解，把每次对话都从零开始变成越用越懂你。",
+        "problemSolved": "解决聊天窗口没有长期记忆、每次都要重新解释背景的问题；也解决在多个软件之间截图、复制、切换的割裂感。",
+        "score": 9,
+        "scoreReason": "把语音输入、屏幕理解、技能自建和可读的本地记忆文件整合进一个快捷键，而且坦诚说明「只有发给模型的请求离开本机」。缺点是只支持 Windows，云额度按次消耗、重度使用要订阅。",
+        "competitors": [
+          {
+            "name": "Microsoft Copilot",
+            "url": "https://copilot.microsoft.com/",
+            "comparison": "系统级集成更顺，但绑定微软生态，记忆不可读也搬不走"
+          },
+          {
+            "name": "Raycast",
+            "url": "https://www.raycast.com/",
+            "comparison": "Mac 上体验极佳，AI 靠插件拼装，Windows 用户用不上"
+          },
+          {
+            "name": "ChatGPT 桌面版",
+            "url": "https://chatgpt.com/",
+            "comparison": "模型能力强，但要切窗口对话，不能在任意应用里直接听写和代操作"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1333200",
+      "name": "finerd 群体分账",
+      "slug": "finerd-split",
+      "description": "把 AI 拉进 WhatsApp、Telegram、iMessage 群里，说一句「我垫了 300 房租」它就把账记好并算出谁该给谁。",
+      "url": "https://finerd.ai/split",
+      "homepage": "https://finerd.ai/split",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI助手",
+        "分账",
+        "群聊",
+        "记账",
+        "生活工具"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/finerd-split",
+      "firstSeen": "2026-11-27T02:48:43-08:00",
+      "analysis": {
+        "targetAudience": "经常和朋友、家人、室友一起花钱又懒得催账的人",
+        "useCases": [
+          "朋友聚餐按各人点的菜分别结算",
+          "旅行时一人先垫机票酒店，群里自动记账并算出差额",
+          "合租水电宽带按月平摊",
+          "「晚点转你」这类口头欠款被记住并温和提醒",
+          "多币种旅行账单自动换算"
+        ],
+        "designIntent": "分账真正的痛点不是算数而是催账和让每个人都装一个新 App。于是把 agent 直接塞进大家已经在用的群聊，收款方不用开口，账自己在那里。",
+        "problemSolved": "解决 Splitwise 类工具「要全员注册才能用」的落地失败；解决口头承诺「我下次转你」最后没人记得。",
+        "score": 8,
+        "scoreReason": "切入点极巧：不新建 App，寄生在现成群聊里，零摩擦。官方说明只处理点名、回复和付款类消息，其余消息在代码层直接丢弃不进模型，隐私边界讲得清楚。扣分在于强依赖各平台机器人接口，稳定性不由自己掌控。",
+        "competitors": [
+          {
+            "name": "Splitwise",
+            "url": "https://www.splitwise.com/",
+            "comparison": "账单管理成熟，但要求每个人安装并注册，小圈子用不起来"
+          },
+          {
+            "name": "Tricount",
+            "url": "https://tricount.com/",
+            "comparison": "旅行分账体验好，同样需要账号，离开 App 就没有提醒"
+          },
+          {
+            "name": "微信/支付宝群收款",
+            "url": "https://www.alipay.com/",
+            "comparison": "能收钱但不记账、不算谁欠谁，多人多笔就乱"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1342382",
+      "name": "Deeta 人脉记忆",
+      "slug": "deeta",
+      "description": "把「客户孩子叫什么、朋友不吃麸质」这类细节记在 iPhone 上，随时用大白话问出来的私人 CRM。",
+      "url": "https://deeta.app",
+      "homepage": "https://deeta.app",
+      "type": "app",
+      "appStoreName": "Deeta",
+      "appStoreUrl": "https://apps.apple.com/us/app/deeta/id6782957569?uo=4",
+      "screenshotUrl": null,
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/44/29/9b4429b4-e37c-91bd-e402-e3a7bbeb6fc2/AppStore-Screen-1d.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/b0/5e/40b05e20-00fe-a142-c4d6-4f6313f40ca3/appstore-02-contacts-1320x2868-v5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/6d/a4/f26da408-ca01-0525-1954-dd7f9137aceb/appstore-03-nesting-1320x2868-v4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/56/6d/b0566d3f-1f8d-298b-ceee-ca122dfd748a/appstore-04-ai-query-1320x2868-v3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/f6/84/6bf68445-603d-72ce-d089-d0e8e112c957/appstore-05-contact-seam-1320x2868-v1-1.png/320x480bb.jpg"
+      ],
+      "tags": [
+        "iOS",
+        "人脉管理",
+        "AI记忆",
+        "隐私",
+        "效率"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/deeta",
+      "firstSeen": "2026-12-03T11:55:44-08:00",
+      "analysis": {
+        "targetAudience": "要维护大量弱关系、又记不住对方细节的销售、顾问和社交型职场人",
+        "useCases": [
+          "见客户前查上次聊了什么、孩子几岁、爱去哪家餐厅",
+          "记住朋友忌口、生日和礼物偏好并设提醒",
+          "按字段选择性分享联系方式，随时可撤回",
+          "借手表或 Siri 口述刚听到的信息，自动归到对的人",
+          "面试后补录候选人细节，避免混淆"
+        ],
+        "designIntent": "作者认为通用 CRM 太重、没人愿意填，而关键的人情细节只存在脑子里并会褪色。Deeta 从 iPhone 通讯录出发，用自然语言记录与查询，把维护成本降到「顺口说一句」。",
+        "problemSolved": "解决「我知道他有个孩子但想不起名字」的尴尬；也解决共享联系人信息过期、无法只分享某几项的问题。",
+        "score": 7,
+        "scoreReason": "思路扎实：以现有通讯录为起点、字段级分享与撤回、加密经 Cure53 审计，隐私叙事可信。局限是价值高度依赖用户主动记录，Android 还在开发，短期只服务 iPhone 用户。",
+        "competitors": [
+          {
+            "name": "Dex",
+            "url": "https://getdex.com/",
+            "comparison": "人脉 CRM 能力强，偏桌面和 LinkedIn 同步，录入仍要手动"
+          },
+          {
+            "name": "Monica",
+            "url": "https://www.monicahq.com/",
+            "comparison": "开源可自建、隐私可控，但部署门槛高、移动端体验一般"
+          },
+          {
+            "name": "Apple 通讯录",
+            "url": "https://www.apple.com/",
+            "comparison": "免费且系统级，但没有 AI 记忆、自然语言查询和字段分享"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1341758",
+      "name": "Daymoon 文档 AI 可读性检测",
+      "slug": "daymoon",
+      "description": "贴一个文档链接，就告诉你 ChatGPT、Claude、Cursor 读不到哪些内容、应该先修哪一处。",
+      "url": "https://daymoon.ch/",
+      "homepage": "https://daymoon.ch/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "文档",
+        "AI可见性",
+        "开发者工具",
+        "检测",
+        "免费"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/daymoon",
+      "firstSeen": "2026-12-03T04:03:12-08:00",
+      "analysis": {
+        "targetAudience": "维护产品文档、希望 AI 能准确回答自家产品问题的小团队和独立开发者",
+        "useCases": [
+          "上线新文档前自查 AI 能否抓到内容",
+          "排查内容被 JS 渲染或折叠面板藏住导致抓不到",
+          "检查 llms.txt 是否存在且链接可达",
+          "按严重程度排修复优先级，而不是看一堆报错",
+          "修复后复测同一份文档的 AI 可读性"
+        ],
+        "designIntent": "作者认为越来越多人先问 AI 再翻文档，如果 agent 读不到你的页面，它就会自己编答案。Daymoon 把「AI 能不能读懂你的文档」当成新的技术底线来做体检。",
+        "problemSolved": "解决 AI 答不上来就编造、把用户引到错误信息的问题；让团队在客服收到投诉之前发现文档的抓取和渲染缺陷。",
+        "score": 7,
+        "scoreReason": "抓住了 AI 搜索时代的新问题，报告能区分「被封禁」和「渲染不出来」，免费免注册。但视野窄：只查能否读到，不查 AI 实际回答得对不对，主要服务有文档站的团队。",
+        "competitors": [
+          {
+            "name": "Google Search Console",
+            "url": "https://search.google.com/search-console",
+            "comparison": "看传统搜索的抓取与曝光，完全不管 AI agent 能否读取"
+          },
+          {
+            "name": "Ahrefs",
+            "url": "https://ahrefs.com/",
+            "comparison": "关键词和外链分析强，不做 AI 抓取模拟和 llms.txt 检查"
+          },
+          {
+            "name": "手工自查 robots.txt",
+            "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+            "comparison": "免费直观，但发现不了客户端渲染和折叠内容导致的问题"
+          }
+        ]
+      }
+    }
+  ]
+}
