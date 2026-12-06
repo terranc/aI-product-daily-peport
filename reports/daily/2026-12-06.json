@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T12:10:45.319172+08:00",
+ "productCount": 5,
+ "products": [
+  {
+   "name": "纸上小屋 TinyNook",
+   "slug": "tinynook",
+   "description": "一本离线的 2.5D 家庭收纳手帐：拍一下物品，端侧 Vision 自动抠图成贴纸放进对应的柜子抽屉，还能识别包装上的保质期。",
+   "url": "https://apps.apple.com/us/app/tinynook-2-5d-home-journal/id6795382787",
+   "homepage": "https://luinn.github.io/MyStuff-Support/",
+   "type": "app",
+   "appStoreName": "TinyNook: 2.5D Home Journal",
+   "appStoreUrl": "https://apps.apple.com/us/app/tinynook-2-5d-home-journal/id6795382787",
+   "tags": [
+    "家庭收纳",
+    "离线AI",
+    "端侧识别",
+    "iOS应用",
+    "买断制"
+   ],
+   "sourceChannels": [
+    "v2ex"
+   ],
+   "sourceUrl": "https://www.v2ex.com/t/1262387",
+   "firstSeen": "2026-12-05T22:14:55+00:00",
+   "analysis": {
+    "targetAudience": "习惯靠空间记忆找东西、又不想把家里照片上传云端的 iPhone / iPad 用户。",
+    "useCases": [
+     "拍照录入药品、数据线、证件，自动抠图成贴纸放进对应抽屉",
+     "用端侧 OCR 识别包装保质期，临期食品与药品提前提醒",
+     "为收纳箱导出手帐风二维码箱贴，扫一下直达该格清单",
+     "给工位、汽车后备箱、行李箱分别建独立手帐",
+     "与家人共享家庭手帐，同时保留只有自己可见的私人物品"
+    ],
+    "designIntent": "作者认为传统收纳 App 像进销存表格，还要注册账号、上传照片、按月订阅，违背了「记住书房斗柜上层」这种空间记忆本能。于是用纯 SwiftUI Canvas 手写 2.5D 渲染与昼夜天光，把家画成一本可以翻的绘本手帐，让整理更像翻本子而不是填表格。",
+    "problemSolved": "解决「东西明明在家却想不起塞哪个柜子」的高频困扰，以及药品食品过期了才发现的问题。识别与存档全部在设备本地完成，不注册账号、不传照片，隐私不外包给服务器。",
+    "tags": [
+     "家庭收纳",
+     "离线AI",
+     "端侧识别",
+     "iOS应用",
+     "买断制"
+    ],
+    "score": 8,
+    "scoreReason": "端侧 Vision 抠图加 OCR 与 2.5D 绘本交互结合得很巧，零账号零订阅的隐私定位在同类里少见；上架一天就收到大量真实反馈并承诺快速迭代。扣分在于仅 iOS、国区备案仍在审核、受众偏窄。",
+    "competitors": [
+     {
+      "name": "Homebox",
+      "url": "https://homebox.software/",
+      "comparison": "偏表单式的自建资产管理，适合极客，但录入重、界面不像手帐，也没有端侧抠图与保质期识别。"
+     },
+     {
+      "name": "Sortly",
+      "url": "https://www.sortly.com/",
+      "comparison": "面向家庭与小企业的库存管理，支持照片与条码，但需要账号和订阅，数据放在云端。"
+     },
+     {
+      "name": "备忘录 / 相册手动记录",
+      "url": "https://www.apple.com/ios/notes/",
+      "comparison": "零成本、零门槛，但没有空间结构与保质期提醒，东西一多就重新变成翻聊天记录。"
+     }
+    ]
+   },
+   "id": "v2ex.com/t/1262387",
+   "screenshotUrl": "assets/screenshots/v2ex.com_t_1262387_1796529970.png",
+   "appStoreScreenshots": []
+  },
+  {
+   "name": "Tapslate 全屏 AI 翻译",
+   "slug": "tapslate",
+   "description": "安卓上的全屏 AI 翻译工具：点一下屏幕边缘的悬浮球，整屏文字按原布局原位翻成 35 种语言，文字识别在手机本地完成。",
+   "url": "https://tapslate.geekicool.com",
+   "homepage": "https://tapslate.geekicool.com",
+   "type": "app",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "tags": [
+    "安卓应用",
+    "屏幕翻译",
+    "AI翻译",
+    "本地OCR",
+    "悬浮球"
+   ],
+   "sourceChannels": [
+    "v2ex"
+   ],
+   "sourceUrl": "https://www.v2ex.com/t/1262465",
+   "firstSeen": "2026-12-06T00:47:14+00:00",
+   "analysis": {
+    "targetAudience": "需要看懂外文 App、游戏、购物与社交界面的安卓用户，尤其是常玩外服游戏的人。",
+    "useCases": [
+     "玩外服游戏时整屏翻译任务描述与道具说明",
+     "跨境电商 App 里看懂商品页、规格与评论区",
+     "刷外语新闻或社交信息流时原位翻译，不打断阅读",
+     "出国旅行时翻译地图与本地生活类 App",
+     "长按对比原文，核对翻译是否准确"
+    ],
+    "designIntent": "作者希望翻译不打断当前操作：不切 App、不截图上传，而是把整屏文字连同上下文一起交给模型，译文直接盖回原来的位置，布局保持不变。",
+    "problemSolved": "解决逐词硬翻导致的语义断裂与排版错乱，也解决截图翻译要离开当前 App、来回切换的摩擦。本地 OCR 只把文字发出去，截图不上传，隐私成本更低。",
+    "tags": [
+     "安卓应用",
+     "屏幕翻译",
+     "AI翻译",
+     "本地OCR",
+     "悬浮球"
+    ],
+    "score": 7,
+    "scoreReason": "整屏上下文翻译配合本地 OCR，体验明显优于传统截图取词，免费且可接任意 OpenAI 兼容接口，对重度外语用户很实用。但系统自带翻译与老牌翻译工具覆盖更广，差异化主要靠排版保留与可选模型。",
+    "competitors": [
+     {
+      "name": "Google 翻译",
+      "url": "https://translate.google.com/",
+      "comparison": "系统级取词翻译、语言覆盖面最广，但多为逐段翻译，结果常跳到独立界面，不保留原布局。"
+     },
+     {
+      "name": "沉浸式翻译",
+      "url": "https://immersive-translate.owenyoung.com/",
+      "comparison": "浏览器里的整页双语对照很强，但覆盖不到原生 App 与游戏这类主要场景。"
+     },
+     {
+      "name": "DeepL",
+      "url": "https://www.deepl.com/",
+      "comparison": "译文质量口碑好，以文本和文档翻译为主，没有安卓全屏原位覆盖的能力。"
+     }
+    ]
+   },
+   "id": "v2ex.com/t/1262465",
+   "screenshotUrl": "assets/screenshots/v2ex.com_t_1262465_1796529970.png",
+   "appStoreScreenshots": []
+  },
+  {
+   "name": "SHOTCOUNT 篮球投篮 AI 追踪",
+   "slug": "shotcount",
+   "description": "把手机架在球场边，摄像头实时判定每一次投篮的命中与不中，并画出投篮热区、测量弧线、起跳高度与手型角度。",
+   "url": "https://www.myshotcount.com/",
+   "homepage": "https://www.myshotcount.com/",
+   "type": "app",
+   "appStoreName": "SHOTCOUNT - Basketball AI",
+   "appStoreUrl": "https://apps.apple.com/us/app/shotcount-basketball-ai/id1486237449",
+   "tags": [
+    "运动AI",
+    "篮球训练",
+    "计算机视觉",
+    "手机应用",
+    "数据复盘"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/shotcount",
+   "firstSeen": "2026-11-29T14:37:51+00:00",
+   "analysis": {
+    "targetAudience": "想在没有传感器背心和智能球的情况下量化投篮训练的篮球爱好者、青训教练与球员家长。",
+    "useCases": [
+     "个人训练时实时计数命中率，并按出手点位查看热区",
+     "回看投篮弧线、最高点、起跳高度、屈膝与手肘角度",
+     "教练把一次训练的会话卡片分享到球队群",
+     "对比数周命中率变化，验证训练计划是否有效",
+     "在网页端大屏复盘整场训练的每个出手位置"
+    ],
+    "designIntent": "团队希望把过去要靠传感器背心和智能球才能拿到的投篮数据压缩进一部手机：AI 直接看球、看框、看人，让「今天练了什么」变成「看得见的进步」。",
+    "problemSolved": "解决自助训练没人帮忙计球、无法量化手型与出手点位的问题，也免去为数据购买场馆级硬件的门槛。多个 AI 判官对每次出手投票，降低误判。",
+    "tags": [
+     "运动AI",
+     "篮球训练",
+     "计算机视觉",
+     "手机应用",
+     "数据复盘"
+    ],
+    "score": 8,
+    "scoreReason": "纯手机视觉方案替代硬件传感器，投篮点位图与手型指标构成完整训练闭环，产品定位与官网信息都很清晰。扣分在于每年近 70 美元的订阅偏贵，且很依赖固定机位与场地光线。",
+    "competitors": [
+     {
+      "name": "HomeCourt",
+      "url": "https://www.homecourt.ai/",
+      "comparison": "同样是手机视觉投篮追踪，交互与社区运营更成熟，但整体偏娱乐化与订阅生态。"
+     },
+     {
+      "name": "Noah Basketball",
+      "url": "https://noahbasketball.com/",
+      "comparison": "专业级投篮弧线分析系统，精度最高，但依赖场馆级硬件与球队预算。"
+     },
+     {
+      "name": "Wilson X Connected Basketball",
+      "url": "https://www.wilson.com/",
+      "comparison": "智能球内置传感器统计命中，但只能给出总数，没有出手点位与手型分析。"
+     }
+    ]
+   },
+   "id": "producthunt.com/r/p/1335803",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1335803_1796529970.png",
+   "appStoreScreenshots": []
+  },
+  {
+   "name": "Toat - 自带一台手机的 AI 助理",
+   "slug": "toat",
+   "description": "在云端拥有一台自己手机的个人 AI 助理：在你的各个 App 里比价、复购、订位、改签，只把真正需要你决定的事推给你。",
+   "url": "https://toat.bot/",
+   "homepage": "https://toat.bot/",
+   "type": "saas",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "tags": [
+    "AI助理",
+    "智能体",
+    "云手机",
+    "生活服务",
+    "Product Hunt"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/toat",
+   "firstSeen": "2026-12-02T06:00:56+00:00",
+   "analysis": {
+    "targetAudience": "被 App 通知和琐碎事务占满时间、想把数字杂活外包出去的 iPhone 与网页用户。",
+    "useCases": [
+     "跨购物 App 比对只在 App 内出现的优惠后下单",
+     "学习你的常用清单，在快用完之前自动复购",
+     "朋友约饭时自动在餐厅 App 里订位",
+     "航班延误后自动改签，并把接送与晚餐一起顺延",
+     "你睡觉时继续盯着价格与订单状态，只在出事时叫你"
+    ],
+    "designIntent": "团队判断个人助理的瓶颈不是智力而是入口：大量生活事务发生在没有 API 的 App 里。于是直接给助理一台云手机，让它像人一样打开 App 做事，绕开「等所有商家开放接口」的死结。",
+    "problemSolved": "解决 AI 助理能聊不能做的尴尬：真正跨 App 执行购物、预订、改签，并在花钱前请求确认，设置单笔与总额上限。助理不与你的手机共用登录，也不必交出密码。",
+    "tags": [
+     "AI助理",
+     "智能体",
+     "云手机",
+     "生活服务",
+     "Product Hunt"
+    ],
+    "score": 8,
+    "scoreReason": "「给代理一台手机」这个思路在同类助理里很新，PH 当日第 5 名，讨论集中在 2FA、支付授权这些真实难点上，团队给出了具体机制而非概念。局限是仅美印地区、18+、仍为邀请制 beta，安卓版尚未上线。",
+    "competitors": [
+     {
+      "name": "Rabbit r1",
+      "url": "https://www.rabbit.tech/",
+      "comparison": "用专用硬件跑动作模型操作 App，思路接近，但需要额外买设备且实际体验争议较大。"
+     },
+     {
+      "name": "ChatGPT Agent",
+      "url": "https://openai.com/",
+      "comparison": "通用代理能力很强，主要在网页里操作，对只有 App 的服务覆盖有限。"
+     },
+     {
+      "name": "MultiOn",
+      "url": "https://www.multion.ai/",
+      "comparison": "浏览器自动化代理，能代用户完成下单等流程，但同样受限于网页而非原生 App。"
+     }
+    ]
+   },
+   "id": "producthunt.com/r/p/1339632",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1339632_1796529970.png",
+   "appStoreScreenshots": []
+  },
+  {
+   "name": "Excalideo 浏览器 AI 视频剪辑",
+   "slug": "excalideo",
+   "description": "完全跑在浏览器里的免费 AI 视频剪辑器：字幕、抠像、竖屏重构都在本地完成，还能让 Claude、ChatGPT 带着自己的光标直接在时间线上动手剪。",
+   "url": "https://excalideo.com/",
+   "homepage": "https://excalideo.com/",
+   "type": "website",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "tags": [
+    "视频剪辑",
+    "浏览器应用",
+    "AI字幕",
+    "本地优先",
+    "短视频"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/excalideo",
+   "firstSeen": "2026-11-30T23:47:54+00:00",
+   "analysis": {
+    "targetAudience": "经常剪短视频与口播内容、既不想装软件也不想把素材上传到云端的创作者和运营。",
+    "useCases": [
+     "把长视频交给 Claude 或 ChatGPT 挑高光，自动生成带字幕的 9:16 竖屏短片",
+     "删掉转写文本里的口误与废话即可剪片，相当于本地版 Descript",
+     "本地生成逐词字幕，并一键翻译成多语言",
+     "录完屏幕教程后自动加点击缩放、自动重构为竖屏",
+     "绿幕抠像、去静音、压缩、合并等小工具直接在浏览器里处理"
+    ],
+    "designIntent": "作者认为剪辑的未来是人机共用一条时间线：素材不上传、AI 不抢控制权，代理只是带着自己能看见的光标在时间线上操作，每一步都能撤销。",
+    "problemSolved": "解决在线剪辑必须上传素材、导出带水印，以及 AI 剪辑把成片变成黑盒的问题，让 AI 操作与手动剪辑共享同一条可回滚的历史。",
+    "tags": [
+     "视频剪辑",
+     "浏览器应用",
+     "AI字幕",
+     "本地优先",
+     "短视频"
+    ],
+    "score": 7,
+    "scoreReason": "本地优先加 MCP 代理共编时间线的定位很清晰，免费无水印 1080p 导出对创作者吸引力大，字幕与竖屏重构都是高频刚需。但时间线复杂度与性能受浏览器限制，Pro 能力尚未上线，重度剪辑仍会回到桌面软件。",
+    "competitors": [
+     {
+      "name": "CapCut",
+      "url": "https://www.capcut.com/",
+      "comparison": "模板与特效生态成熟、移动端体验强，但在线协作需上传素材，部分功能与导出受限制。"
+     },
+     {
+      "name": "Descript",
+      "url": "https://www.descript.com/",
+      "comparison": "文本式剪辑的开创者，转写与协作成熟，但依赖云端上传与桌面客户端。"
+     },
+     {
+      "name": "Clipchamp",
+      "url": "https://clipchamp.com/",
+      "comparison": "浏览器剪辑、与微软生态集成好，但导出规格与 AI 能力受订阅档位限制。"
+     }
+    ]
+   },
+   "id": "producthunt.com/r/p/1337833",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1337833_1796529970.png",
+   "appStoreScreenshots": []
+  }
+ ]
+}
