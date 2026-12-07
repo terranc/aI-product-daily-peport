@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T04:14:03.187675+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1329293",
+      "name": "Spelly 发音教练",
+      "slug": "spelly",
+      "description": "逐音素打分的 AI 发音教练，告诉你每个音错在哪、口型舌位该怎么摆。",
+      "url": "https://spelly.ch/",
+      "homepage": "https://spelly.ch/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1329293_20261207120340.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "语言学习",
+        "发音纠正",
+        "音素分析",
+        "AI 语音"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/spelly-ai",
+      "firstSeen": "2026-11-24T06:45:02-08:00",
+      "analysis": {
+        "targetAudience": "想把英语、西语等外语发音练到接近母语的自学者、留学生和语言机构。",
+        "useCases": [
+          "每天 10 分钟念读三段均衡语料，生成个人「发音指纹」",
+          "把自己真实要说的句子输进去，逐个音素看对不对",
+          "对着口型舌位图对比母语者，纠正顽固替换音",
+          "学校或企业用白标/API 把发音评分嵌进自有产品"
+        ],
+        "designIntent": "多数语音工具只判断「有没有听懂」，Spelly 想判断「每个音说得对不对」。它把目标句拆成国际音标音素逐一比对，用 nailed/close/swap 标记出来。",
+        "problemSolved": "没有老师时，学习者只能盲目重复，不知道具体错在哪个音。Spelly 把模糊的「口音」拆成可量化的音素问题，并给出下一步该练哪一个。",
+        "tags": [
+          "语言学习",
+          "发音纠正",
+          "音素分析",
+          "AI 语音"
+        ],
+        "score": 9,
+        "scoreReason": "反馈颗粒度明显细于同类：不只给分，还指出替换音与口型差异，且覆盖 7 种语言、23 阶段学习路径。扣分在于发音类工具付费转化普遍偏弱，长期留存仍待验证。",
+        "competitors": [
+          {
+            "name": "ELSA Speak",
+            "url": "https://elsaspeak.com",
+            "comparison": "只在自家课程内容上打分，反馈以总分和单词为主，不如 Spelly 的逐音素拆解细。"
+          },
+          {
+            "name": "Duolingo",
+            "url": "https://duolingo.com",
+            "comparison": "游戏化驱动学习习惯，发音环节只做识别判断，不解释哪里发错。"
+          },
+          {
+            "name": "BoldVoice",
+            "url": "https://boldvoice.com",
+            "comparison": "真人教练视频课 + AI 评分，强调系统课程，单次练习的即时反馈深度较弱。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1335268",
+      "name": "Where Did I Go? 旅行足迹回顾",
+      "slug": "where-did-i-go",
+      "description": "直接读手机相册的拍摄地点与时间，自动生成你去过的国家和每一次旅行。",
+      "url": "https://apps.apple.com/us/app/where-did-i-go-travel-recap/id6829398533",
+      "homepage": "https://apps.apple.com/us/app/where-did-i-go-travel-recap/id6829398533",
+      "type": "app",
+      "appStoreName": "Where Did I Go? Travel Recap",
+      "appStoreUrl": "https://apps.apple.com/us/app/where-did-i-go-travel-recap/id6829398533?uo=4",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1335268_20261207120354.png",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/c7/69/7dc76902-471a-13a7-1fb7-d9090a3b411d/01-map.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/78/d7/de78d7b0-5554-ac2d-a8c6-4cc38fd4808b/02-r2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/53/a8/3253a8c6-178a-3bc8-b960-c14698435b0c/03-r15.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/bf/83/febf83c3-5781-c4ea-40e0-adcc96cfe090/04-rev1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/84/04/ae840456-12eb-a2cd-ead5-1c93fd1c7a1a/05-feed.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/c9/49/64c94992-1626-d19f-eda7-94285b2228bd/06-p20.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/26/d4/eb26d4f3-d004-be49-fd9d-3b6a846cfdad/07-wall.png/320x480bb.jpg"
+      ],
+      "tags": [
+        "旅行记录",
+        "相册智能",
+        "隐私本地",
+        "年度回顾"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/where-did-i-go-travel-recap",
+      "firstSeen": "2026-11-28T20:23:11-08:00",
+      "analysis": {
+        "targetAudience": "爱旅行、相册里存了大量带定位照片，却懒得一个个手点国家的人。",
+        "useCases": [
+          "打开就自动生成已去国家地图与护照印章",
+          "按次整理每次旅行，挑出最值得发的照片",
+          "生成年度旅行回顾、旅行海报与卡片视频",
+          "和朋友开「旅行 Party」房间比谁更爱出门"
+        ],
+        "designIntent": "大多数旅行地图 App 要用户自己一个个点国家。这款产品反过来：从照片的 EXIF 定位与时间反推行程，先给出答案再让人确认。",
+        "problemSolved": "解决「照片很多但回忆是散的」问题：旅行记录门槛高、事后整理成本大，用户往往放弃了。它把整理这件事完全自动化，并顺带产出可分享的年度回顾。",
+        "tags": [
+          "旅行记录",
+          "相册智能",
+          "隐私本地",
+          "年度回顾"
+        ],
+        "score": 8,
+        "scoreReason": "起点很聪明——用已有的照片元数据代替手工录入，且照片全程在 iPhone 本地处理，隐私叙事站得住。扣分在于依赖相册定位覆盖率，且同类「年度回顾」玩法季节性较强。",
+        "competitors": [
+          {
+            "name": "Been",
+            "url": "https://been.app",
+            "comparison": "同样做国家打卡地图，但主要靠手动标记，自动化程度不如它。"
+          },
+          {
+            "name": "Polarsteps",
+            "url": "https://www.polarsteps.com",
+            "comparison": "以行程分享和社区为核心，需要用户主动上传与编辑行程。"
+          },
+          {
+            "name": "Google 相册",
+            "url": "https://photos.google.com",
+            "comparison": "能按地点聚合照片，但不生成旅行清单、护照印章与年度回顾视频。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ayigora.com",
+      "name": "Ayigora 苏格拉底式追问",
+      "slug": "ayigora",
+      "description": "不给你答案、只不断追问的 AI 思考伙伴，对话可整理成文章，全程密封加密。",
+      "url": "https://ayigora.com/",
+      "homepage": "https://ayigora.com/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/ayigora.com_20261207120403.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 思考",
+        "苏格拉底式提问",
+        "隐私优先",
+        "写作"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50789756",
+      "firstSeen": "2026-12-07T01:08:24Z",
+      "analysis": {
+        "targetAudience": "要做重要决定、想验证自己观点是否站得住脚的思考者、写作者与创业者。",
+        "useCases": [
+          "带着一个纠结的决定进去，被一个问题一个问题地追问",
+          "检验自己坚信的观点，看是否只是情绪",
+          "把对话整理成一篇结构清晰的文章并分享",
+          "在完全私密的密封环境里谈敏感话题"
+        ],
+        "designIntent": "市面上的 AI 都在抢着给建议、给总结。Ayigora 反过来只提问，由「哲学家角色」一句一句追问，让人自己得出结论。",
+        "problemSolved": "解决「AI 太顺着你说、越聊越确认偏见」的问题：它不复述你的观点也不奉承，只把你的推理漏洞逼出来。同时用 Nitro Enclave 解决「不敢跟 AI 说真话」的顾虑。",
+        "tags": [
+          "AI 思考",
+          "苏格拉底式提问",
+          "隐私优先",
+          "写作"
+        ],
+        "score": 8,
+        "scoreReason": "反共识的产品方向很有辨识度：不给答案、只追问，配合可验证的密封计算（浏览器校验证明 + 开源可复现构建）。扣分在于 $7.99/月的订阅对「被追问」这种体验的付费意愿是硬考验。",
+        "competitors": [
+          {
+            "name": "ChatGPT",
+            "url": "https://chatgpt.com",
+            "comparison": "通用助手，倾向直接给答案与建议，需要用户自己写提示词才会追问。"
+          },
+          {
+            "name": "Claude",
+            "url": "https://claude.ai",
+            "comparison": "擅长长文推理，但默认仍是完成任务的助手，不承担「反驳你」的角色。"
+          },
+          {
+            "name": "Pi",
+            "url": "https://pi.ai",
+            "comparison": "走共情陪伴路线，语气温和，更不会刻意挑战用户的立场。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v2ex.com/t/1262691",
+      "name": "DeskSprite 桌面宠物",
+      "slug": "desksprite",
+      "description": "住在你桌面上的小宠物，用 1-3 张照片就能让 AI 把你家的猫变成会走会睡的桌宠。",
+      "url": "https://desksprite.com",
+      "homepage": "https://desksprite.com",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1262691_20261207120411.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "桌面宠物",
+        "AI 形象生成",
+        "专注陪伴",
+        "独立开发"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1262691",
+      "firstSeen": "2026-12-07T02:58:18+00:00",
+      "analysis": {
+        "targetAudience": "长时间对着电脑工作、喜欢宠物或想在桌面加一点情绪价值的人。",
+        "useCases": [
+          "把自家猫狗的照片生成专属桌宠陪着工作",
+          "开番茄钟时宠物趴下睡觉，结束叫你回来",
+          "拖到任意位置并记忆位置，光标靠近会转头看你",
+          "装 Chrome 扩展让宠物在网页上走动"
+        ],
+        "designIntent": "作者做了大半年，想把「陪伴感」做成不打扰的桌面小物件：不用打开新窗口，宠物就住在透明置顶的小窗里。AI 定制是为了解决「桌宠形象不是我的宠物」的遗憾。",
+        "problemSolved": "解决久坐办公缺少情绪反馈、以及桌宠类产品形象千篇一律的问题：上传 1-3 张照片，5 分钟生成含 11 个动作的完整桌宠。",
+        "tags": [
+          "桌面宠物",
+          "AI 形象生成",
+          "专注陪伴",
+          "独立开发"
+        ],
+        "score": 7,
+        "scoreReason": "情绪价值明确、免费部分完整可玩，AI 生成桌宠是真正的差异化，作为独立开发作品完成度高。扣分在于 Windows 未签名、容易被 SmartScreen 拦，且桌宠类产品生命周期普遍偏短。",
+        "competitors": [
+          {
+            "name": "Shimeji",
+            "url": "https://github.com/CheckeredSushi/Shimeji-ee",
+            "comparison": "经典开源桌宠，形象固定、需自行找素材，没有 AI 定制。"
+          },
+          {
+            "name": "Desktop Goose",
+            "url": "https://samperson.itch.io/desktop-goose",
+            "comparison": "病毒式传播的搞怪桌宠，只有单一角色且以捣乱为卖点。"
+          },
+          {
+            "name": "Wallpaper Engine",
+            "url": "https://www.wallpaperengine.io",
+            "comparison": "更偏动态壁纸与场景装饰，没有可交互的角色行为。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v2ex.com/t/1262706",
+      "name": "一言输入法",
+      "slug": "yiyan-ime",
+      "description": "纯本地跑轻量 AI 模型的中文拼音输入法，按前文语境排候选词，全程不联网。",
+      "url": "https://ime.nibbly.cn/",
+      "homepage": "https://ime.nibbly.cn/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1262706_20261207120742.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "输入法",
+        "本地 AI",
+        "隐私保护",
+        "macOS"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1262706",
+      "firstSeen": "2026-12-07T03:38:49+00:00",
+      "analysis": {
+        "targetAudience": "在意输入内容被上传、又想要更聪明的候选词排序的中文 macOS 用户。",
+        "useCases": [
+          "日常打字时按前文语境自动把同音词排在前面",
+          "输入中文直接输出英文，翻译也在本地完成",
+          "导入语言包离线使用，断网不降级",
+          "替代带广告、强制联网的商用输入法"
+        ],
+        "designIntent": "作者厌烦主流输入法偷偷上传输入内容并塞广告，于是用自己蒸馏的 4 层、约 1M 参数的 rerank 小模型，把 AI 候选排序塞进输入法本体。",
+        "problemSolved": "解决两难：本地输入法（如小狼毫）隐私好但候选排序笨，云端输入法聪明但会上传你的文字。它用 4MB 的本地模型把两者合到一处，内存占用约 200MB。",
+        "tags": [
+          "输入法",
+          "本地 AI",
+          "隐私保护",
+          "macOS"
+        ],
+        "score": 7,
+        "scoreReason": "方向清楚、工程克制（4MB 模型、纯离线、无广告），切中了输入法隐私这个长期痛点。扣分在于目前只有 macOS 尝鲜版、模型仍在训练，成熟度还早。",
+        "competitors": [
+          {
+            "name": "小狼毫 RIME",
+            "url": "https://rime.im",
+            "comparison": "完全本地、高度可定制，但候选排序靠规则与词频，不理解上下文。"
+          },
+          {
+            "name": "搜狗输入法",
+            "url": "https://pinyin.sogou.com",
+            "comparison": "词库与联想能力强，但联网上传输入内容并带广告。"
+          },
+          {
+            "name": "微信输入法",
+            "url": "https://z.weixin.qq.com",
+            "comparison": "体验干净、跨端同步好，但仍是云端模型且绑定生态。"
+          }
+        ]
+      }
+    }
+  ]
+}
