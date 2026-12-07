@@ -55639,19 +55639,20 @@
       "id": "v2ex.com/t/1260512",
       "name": "译哥 Poly",
       "slug": "poly-dub",
-      "description": "Mac 上的视频换语言工具：把中文视频变成英文（或反过来），用原片说话人的音色重新配音，自动压好双语字幕；识别、翻译、配音全程跑在 Apple 芯片本机，视频不上传。",
+      "description": "Mac 原生视频换语言工具：把中文视频变成英文（或反过来）出成片，配音沿用原片说话人的音色，并压好双语字幕。识别、翻译、配音都在 Apple 芯片本机上完成，视频不上传；目前支持中、英、日、韩、西、法、德、葡、意、俄等 11 种语言任意互译（俄文仅作译文）。",
       "url": "https://poly.uulili.com",
       "homepage": "https://poly.uulili.com",
       "type": "app",
       "appStoreName": null,
       "appStoreUrl": null,
-      "screenshotUrl": "assets/screenshots/v2ex.com_t_1260512_1795838673.webp",
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1260512_20261207121703.png",
       "appStoreScreenshots": [],
       "tags": [
-        "AI 配音",
         "视频翻译",
-        "音色克隆",
-        "本地运行",
+        "本地优先",
+        "声音克隆",
+        "双语字幕",
+        "买断制",
         "macOS"
       ],
       "sourceChannels": [
@@ -55699,8 +55700,8 @@
       "cooldownExpiresAt": "2026-12-12T04:09:27.497990+00:00",
       "metrics": {
         "featuredInDaily": 1,
-        "lastFeaturedDate": "2026-11-28",
-        "featuredInWeekly": false
+        "lastFeaturedDate": "2026-12-07",
+        "featuredInWeekly": true
       }
     },
     {
@@ -58767,6 +58768,6 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-07T04:14:03.187675+00:00",
+  "lastUpdated": "2026-12-07T04:19:00.356225+00:00",
   "totalProducts": 934
 }

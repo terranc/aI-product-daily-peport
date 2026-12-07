@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>译哥 Poly：Mac 本机把视频换成另一种语言，还用原片音色配音 每周深度分析 · AI 产品雷达</title>
+  <link rel="stylesheet" href="../styles.css">
+  
+    <style>
+    /* ── Product Detail Modal ── */
+    .product-modal-overlay {
+      display:none; position:fixed; inset:0; z-index:9000;
+      background:rgba(0,0,0,.5); backdrop-filter:blur(4px);
+      overflow-y:auto; -webkit-overflow-scrolling:touch;
+    }
+    .product-modal-overlay.active { display:block; }
+    .product-modal-container {
+      position:relative; max-width:1120px; width:90%; margin:40px auto;
+      min-height:auto; background:var(--c-bg);
+      border-radius:var(--radius-lg); box-shadow:0 8px 32px rgba(0,0,0,.2);
+      overflow:hidden;
+    }
+    .product-modal-close {
+      position:sticky; top:0; z-index:10;
+      display:flex; align-items:center; justify-content:space-between;
+      padding:12px 16px; background:var(--c-surface);
+      border-bottom:1px solid var(--c-border);
+    }
+    .product-modal-close button {
+      background:none; border:none; cursor:pointer;
+      font-size:1rem; color:var(--c-text-2); padding:4px 8px;
+    }
+    .product-modal-close .title { font-weight:600; font-size:.9rem; color:var(--c-text); }
+    .product-modal-body {
+      padding:0;
+    }
+    </style>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container-wide">
+    <a href="../" class="site-logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 2a6 6 0 0 1 0 12"/><circle cx="12" cy="8" r="1" fill="currentColor"/></svg> AI 产品雷达</a>
+    <nav class="site-nav"><a href="../">每日简报</a><a href="../weekly.html" class="active">每周深度</a><a href="../archive.html">归档</a><a href="../starred.html" class="nav-starred"><svg class="star-ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="nav-label">星标</span><span class="star-count-badge"></span></a><a href="https://github.com/terranc/aI-product-daily-peport" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a></nav>
+  </div>
+</header>
+  <main>
+    <div class="container-wide">
+      <a href="../weekly.html" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg> 返回每周深度</a>
+      <div id="weekly-detail-content">
+      <article class="detail-card">
+        <div class="detail-hero">
+          <div class="entry-meta">
+            <span class="blog-post-date">2026-12-07</span>
+            <div class="entry-tags"><a href="../tags.html?tag=视频翻译" class="tag">视频翻译</a><a href="../tags.html?tag=本地优先" class="tag">本地优先</a><a href="../tags.html?tag=声音克隆" class="tag">声音克隆</a><a href="../tags.html?tag=双语字幕" class="tag">双语字幕</a><a href="../tags.html?tag=买断制" class="tag">买断制</a><a href="../tags.html?tag=macOS" class="tag">macOS</a></div>
+          </div>
+          <h1 class="detail-title">译哥 Poly：Mac 本机把视频换成另一种语言，还用原片音色配音 · 每周深度分析</h1>
+          <p class="detail-subtitle">Mac 原生视频换语言工具：把中文视频变成英文（或反过来）出成片，配音沿用原片说话人的音色，并压好双语字幕。识别、翻译、配音都在 Apple 芯片本机上完成，视频不上传；目前支持中、英、日、韩、西、法、德、葡、意、俄等 11 种语言任意互译（俄文仅作译文）。</p>
+          <div class="detail-actions">
+            <span class="detail-score-badge">9</span>
+            <a href="https://poly.uulili.com" target="_blank" class="btn btn-primary"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> 访问官网</a>
+          </div>
+        </div>
+        <div class="detail-body">
+          <div class="detail-main">
+            <div class="weekly-metric-grid">
+              <div class="weekly-metric"><strong>9</strong><span>距首次发现天数</span></div>
+              <div class="weekly-metric"><strong>0</strong><span>近 7 天提及</span></div>
+              <div class="weekly-metric"><strong>0</strong><span>增长分数</span></div>
+            </div>
+            
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span> 增长证据</h2>
+              <p>1) 产品时间线：1.0.0 早鸟版 2026-11-14 上线；11-16 连发 1.1.0/1.1.1（字幕时间按字对齐、样片与最近处理）；11-17 发 1.1.2（通过苹果签名与公证）与 1.1.3（可接任何 OpenAI 兼容翻译服务）；11-18 1.1.4（应用内一键更新）；11-22 1.1.5（校对窗口）；11-30 1.1.6（术语表独立页 + CSV 导入导出）；12-04 1.2.0（一次新增 8 种语言）。2) 发布事件：11-28 在 V2EX「分享创造」发帖，当天 2175 次浏览、36 条回复，是当周被 Indie Radar、静show 第 48 周科技周报与 aihotradar 日报收录的少数中文独立产品之一；freeaidog 收录为「本机离线视频多语言翻译配音工具」并给出优点/限制评测。3) 第三方仓库：GitHub shisaq/Poly 于 2026-11-17 建立，仅用于分发安装包与收集反馈（应用本身不开源），目前 0 star、0 open issue，说明外部开发者社区尚未形成。4) 商业化：首发买断 ¥69（后续 ¥129），国际站 $29 首发价（后续 $49），一个激活码可授权两台自己的 Mac、支持离线激活、1.x 更新免费；销量、营收、付费用户数均未披露。</p>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg></span> 社区反馈</h2>
+              <p>V2EX 36 条回复信息密度较高，可归为三类。场景：英语新闻与无字幕美剧、物理数学科普教学片、跨境电商产品视频、软件录屏教程「一份录、中英两版」、给父母翻译国外电视剧、给不同母语用户做多语言宣传。能力边界：多人担心「口型对不上会不会奇怪」，作者明确回复口型同步要等 Mac 显卡生态更完善、现阶段更适合不露脸内容；长视频（20–40 分钟）的内存与耗时有疑问，作者承认除效率外还要考虑准确率，否则校对更花时间。价格：有人直言 ¥69 偏贵、理由是「AI 时代一周就能复制一个」；也有人认为「本机处理 + 买断」值这个价。作者逐条回复并把「术语表按项目导入导出」「长视频分段处理 + 断点续跑」列入更新清单，前者已在 1.1.6 落地。官网页脚也把「不保留 BGM、多人共用一个音色、不做口型同步」写明，社区反馈里反而被当成加分项。</p>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span> 近期更新</h2>
+              <p>20 天 8 个版本（11-14 → 12-04），平均 2–3 天一版，节奏是「上线即按社区反馈改」：签名公证、应用内更新、任意 OpenAI 兼容端点、校对窗口、术语表 CSV、语言从 3 种扩到 11 种依次落地。发布说明中英双语、逐条写「改了什么/修了什么 bug」，官网页脚保留完整更新记录；1.1.4 起支持应用内一键更新。单人开发，无公开 roadmap，路线主要来自 V2EX 与邮件反馈。</p>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span> 市场定位</h2>
+              <p>赛道分三层：云端 SaaS（Rask AI、ElevenLabs、HeyGen，$0.2–2.4/分钟，开精确口型同步可到 $4/分钟，语言 100+，面向团队与批量本地化）；开源自托管（VideoLingo 18k stars、KrillinAI/OpenCreator 14.5k stars、pyVideoTrans，软件免费但要 Python/Docker、自备 API 与 TTS 部署）；成品桌面软件（MemoAI、UTranDub，安装即用、部分内置克隆）。Poly 站在「Mac 原生 + 全本机 + 一次买断 + 单人创作者」这条空档：语言只 11 种、不做口型同步，因此不与 HeyGen 抢广告级本地化预算，而是接住「一台 Mac、一条口播、要两个语言版本」的长尾需求——这类用户对分钟计费最敏感、对隐私与音色真实性最在意。</p>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg></span> 差异化</h2>
+              <p>1) 音色来自原片：自动挑约 10 秒清晰人声做零样本参考，不录样本、不训练，换语言后还是本人的声音。2) 两个重模型都在本机：识别与配音不联网，云端最多只收到字幕文本，所以长视频不会按分钟烧钱——10 分钟与 10 小时同价。3) 对轨思路不同：不硬压语速也不做口型，而是让配音保持自然语速、只把说话段画面变速（上限 1.5 倍），气口与停顿保持原样。4) 校对成本低：按句重配、已配句子走缓存，改一句再导出只要几秒。5) 原生 Swift + AVFoundation（不依赖 ffmpeg），DMG 经苹果签名公证、买断码离线激活、一码两台机器，符合国内创作者「买了就是我的」的心理预期。</p>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/><line x1="19" y1="21" x2="21" y2="19"/><polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"/><line x1="5" y1="14" x2="9" y2="18"/><line x1="7" y1="17" x2="4" y2="20"/><line x1="3" y1="19" x2="5" y2="21"/></svg></span> 风险挑战</h2>
+              None
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span> 后续观察</h2>
+              None
+            </div>
+          </div>
+          <aside class="detail-aside">
+            <div class="aside-block">
+              <div class="aside-label">标签</div>
+              <div class="aside-tags"><a href="../tags.html?tag=视频翻译" class="tag">视频翻译</a><a href="../tags.html?tag=本地优先" class="tag">本地优先</a><a href="../tags.html?tag=声音克隆" class="tag">声音克隆</a><a href="../tags.html?tag=双语字幕" class="tag">双语字幕</a><a href="../tags.html?tag=买断制" class="tag">买断制</a><a href="../tags.html?tag=macOS" class="tag">macOS</a></div>
+            </div>
+            <div class="aside-block">
+              <div class="aside-label">跟踪渠道</div>
+              <p style="color:var(--c-text-2);font-size:.85rem">v2ex</p>
+            </div>
+            <div class="aside-block">
+              <div class="aside-label">元数据</div>
+              <div class="meta-row"><span class="label">周报日期</span><span class="value">2026-12-07</span></div>
+              <div class="meta-row"><span class="label">首次发现</span><span class="value">2026-11-28</span></div>
+              <div class="meta-row"><span class="label">产品类型</span><span class="value">desktop_app</span></div>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </div>
+    </div>
+  </main>
+  
+  <!-- 产品详情 Modal -->
+  <div class="product-modal-overlay" id="product-modal">
+    <div class="product-modal-container">
+      <div class="product-modal-close">
+        <span class="title" id="modal-title"></span>
+        <button onclick="closeProductModal()" aria-label="关闭">✕ 关闭</button>
+      </div>
+      <div class="product-modal-body" id="modal-body">
+        <div style="text-align:center;padding:40px;color:var(--c-text-3)">加载中...</div>
+      </div>
+    </div>
+  </div>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-links">
+      <a href="../archive.html">历史归档</a>
+      <a href="https://github.com/terranc/aI-product-daily-peport" target="_blank">GitHub</a>
+    </div>
+    <p>AI 产品雷达 · 自动化 AI 产品发现与分析</p>
+  </div>
+</footer>
+  
+    <script>
+    // 标星功能（共享）
+
+const STAR_KEY = 'ai_radar_starred';
+function getStarredSlugs() {
+  try { return JSON.parse(localStorage.getItem(STAR_KEY) || '[]'); } catch(e) { return []; }
+}
+function saveStarredSlugs(arr) {
+  try { localStorage.setItem(STAR_KEY, JSON.stringify(arr)); } catch(e) {}
+}
+function isStarred(slug) {
+  if (!slug) return false;
+  return getStarredSlugs().indexOf(String(slug).toLowerCase()) !== -1;
+}
+function toggleStar(btn) {
+  const slug = (btn.getAttribute('data-slug') || '').toLowerCase();
+  if (!slug) return;
+  let arr = getStarredSlugs();
+  const idx = arr.indexOf(slug);
+  const nowStarred = idx === -1;
+  if (nowStarred) { arr.push(slug); } else { arr.splice(idx, 1); }
+  saveStarredSlugs(arr);
+  refreshStarButton(btn);
+  updateStarBadges();
+  window.dispatchEvent(new CustomEvent('star-changed', { detail: { slug: slug, starred: nowStarred } }));
+}
+function refreshStarButton(btn) {
+  if (!btn || !btn.classList || !btn.classList.contains('btn-star')) return;
+  const slug = (btn.getAttribute('data-slug') || '').toLowerCase();
+  const starred = isStarred(slug);
+  if (starred) {
+    btn.classList.add('is-starred');
+    btn.setAttribute('aria-pressed', 'true');
+  } else {
+    btn.classList.remove('is-starred');
+    btn.setAttribute('aria-pressed', 'false');
+  }
+  const lbl = btn.querySelector('.star-label');
+  if (lbl) lbl.textContent = starred ? '已标星' : '标星';
+}
+function updateStarBadges() {
+  const count = getStarredSlugs().length;
+  document.querySelectorAll('.star-count-badge').forEach(el => {
+    el.textContent = count > 0 ? String(count) : '';
+    el.style.display = count > 0 ? '' : 'none';
+  });
+}
+function initStarButtons(root) {
+  (root || document).querySelectorAll('.btn-star[data-slug]').forEach(btn => {
+    refreshStarButton(btn);
+  });
+}
+document.addEventListener('DOMContentLoaded', function() {
+  updateStarBadges();
+  initStarButtons(document);
+});
+
+    // Modal 逻辑（所有设备）
+    const modal = document.getElementById('product-modal');
+    const modalBody = document.getElementById('modal-body');
+    const modalTitle = document.getElementById('modal-title');
+
+    // 大屏设备用 Modal，手机端和无 JS 环境保持普通链接跳转
+    const isDesktop = window.matchMedia('(min-width: 769px)').matches;
+    if (isDesktop) {
+      document.querySelectorAll('.source-link[href]').forEach(card => {
+        card.addEventListener('click', function(e) {
+          if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          const name = this.textContent?.trim() || '产品详情';
+          openProductModal(this.getAttribute('href'), name);
+        });
+      });
+    }
+
+    function rebaseModalUrls(root, baseUrl) {
+      // 修复：如果 baseUrl 是产品详情页，使用根页面作为基准，避免相对路径计算错误
+      let adjustedBase = baseUrl;
+      try {
+        const urlObj = new URL(baseUrl);
+        if (urlObj.pathname.startsWith('/products/') || urlObj.pathname.startsWith('/weekly/')) {
+          // 使用根页面作为基准
+          adjustedBase = urlObj.origin + '/';
+        }
+      } catch (e) {}
+
+      root.querySelectorAll('[src]').forEach(el => {
+        const value = el.getAttribute('src');
+        if (value && !value.startsWith('http') && !value.startsWith('data:')) {
+          el.setAttribute('src', new URL(value, adjustedBase).href);
+        }
+      });
+      root.querySelectorAll('[href]').forEach(el => {
+        const value = el.getAttribute('href');
+        if (value && !value.startsWith('http') && !value.startsWith('#') && !value.startsWith('mailto:')) {
+          el.setAttribute('href', new URL(value, adjustedBase).href);
+        }
+      });
+    }
+
+    async function openProductModal(detailUrl, name) {
+      modalTitle.textContent = name;
+      modalBody.innerHTML = '<div style="text-align:center;padding:40px;color:var(--c-text-3)">加载中...</div>';
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+
+      try {
+        const resp = await fetch(detailUrl);
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const html = await resp.text();
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+
+        const detailContent = doc.querySelector('#product-detail-content');
+        if (detailContent) {
+          rebaseModalUrls(detailContent, new URL(detailUrl, window.location.href).href);
+          modalBody.replaceChildren(detailContent);
+          initStarButtons(modalBody);
+        } else {
+          throw new Error('详情主体不存在');
+        }
+      } catch (err) {
+        modalBody.innerHTML = '<div style="text-align:center;padding:40px;color:var(--c-text-3)">加载失败，请<a href="' + detailUrl + '" style="color:var(--c-accent);font-weight:600">打开详情页</a></div>';
+      }
+
+      modal.scrollTop = 0;
+    }
+
+    function closeProductModal() {
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    modal.addEventListener('click', function(e) {
+      if (e.target === modal) closeProductModal();
+    });
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal.classList.contains('active')) {
+        closeProductModal();
+      }
+    });
+    </script>
+</body>
+</html>
