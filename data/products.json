@@ -58766,8 +58766,359 @@
         "featuredInDaily": 1,
         "featuredInWeekly": false
       }
+    },
+    {
+      "id": "producthunt.com/r/p/1346700",
+      "name": "Miga —— 把 TikTok 短视频变成能下厨的菜谱",
+      "slug": "miga",
+      "description": "把 TikTok、Instagram、YouTube 上的美食视频分享给 Miga，AI 会观看画面、听语音、读取字幕与封面文字，自动拆出食材、份量与步骤，生成能长期保存的文字菜谱；再配上周计划、购物清单、逐步烹饪模式与每份营养估算。",
+      "url": "https://getmiga.app/",
+      "homepage": "https://getmiga.app/",
+      "type": "app",
+      "appStoreName": "Meal & Recipe Planner: Miga",
+      "appStoreUrl": "https://apps.apple.com/us/app/meal-recipe-planner-miga/id6827658817",
+      "screenshotUrl": "assets/screenshots/ph_miga_1796702578.png",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/07/db/8e07db80-a2d0-252a-7d06-d0ea418d85c1/en-US-01.png/600x900bb.jpg"
+      ],
+      "tags": [
+        "AI 菜谱",
+        "视频转文字",
+        "购物清单",
+        "iOS 应用",
+        "多语言翻译"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/miga",
+      "firstSeen": "2026-12-07T00:27:13+00:00",
+      "cooldownExpiresAt": "2026-12-22T04:11:32.741269+00:00",
+      "lastFeaturedDate": "2026-12-08",
+      "analysis": {
+        "targetAudience": "爱刷美食短视频、但懒得手抄菜谱的 iPhone 用户与家庭主厨。",
+        "useCases": [
+          "把刷到的美食短视频一键转成食材清单和步骤",
+          "按冰箱里现成的食材（如剩下的罗勒）反向搜菜谱",
+          "排一周菜单并自动汇总成购物清单",
+          "做饭时用逐步大字模式，每步自带计时，屏幕不熄",
+          "把外语菜谱一键翻译成本国语言和本地食材叫法",
+          "拍食谱书页或手写菜谱卡批量入库"
+        ],
+        "designIntent": "创作者发现短视频菜谱几乎从不被写下来，收藏夹里的视频一旦被删除就彻底消失。Miga 想把「视频→文字菜谱」压缩进分享按钮，让收藏夹变成真能照着下厨的菜谱箱。",
+        "problemSolved": "解决视频菜谱没有文字、份量只念一遍、字幕只有半截、无法按食材检索的问题；即使原视频被删，已提取的食材与步骤仍留在本地。",
+        "tags": [
+          "AI 菜谱",
+          "视频转文字",
+          "购物清单",
+          "iOS 应用",
+          "多语言翻译"
+        ],
+        "score": 8,
+        "scoreReason": "场景极具体、痛点真实（短视频菜谱的存档流失率很高），且 AI 是完成这件事的唯一手段而不是营销装饰；月付 6.99 美元/年付 29.99 美元的定价也指向明确的付费意愿。扣分在于只能 iPhone、无免费档，成品准确度仍取决于原视频信息量。",
+        "competitors": [
+          {
+            "name": "ReciMe",
+            "url": "https://recime.app/",
+            "comparison": "同样主打「社媒菜谱保存」，但它更依赖帖文里已有的文字素材，遇到纯口播视频容易只存下空卡片；Miga 明确以「分析视频本身」为卖点。"
+          },
+          {
+            "name": "Paprika Recipe Manager",
+            "url": "https://www.paprikaapp.com/",
+            "comparison": "老牌菜谱管理+购物清单工具，结构化能力更强，但导入靠网页剪藏，不处理短视频，也没有多语言翻译。"
+          }
+        ]
+      },
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1346704",
+      "name": "Verduni —— 点词即译的多语言阅读学习器",
+      "slug": "verduni",
+      "description": "把「阅读」变成语言学习：导入 PDF、EPUB、图片，或直接拍下纸质书页，正文每个词都可点击，立刻看到释义、原形、词性与复数；另有 1000 多篇 A1 到 Advanced 的分级短文、每日单词卡与永久免费的离线词典。",
+      "url": "https://verduni-app.com/",
+      "homepage": "https://verduni-app.com/",
+      "type": "app",
+      "appStoreName": "Verduni",
+      "appStoreUrl": "https://apps.apple.com/us/app/verduni/id6829043850",
+      "screenshotUrl": "assets/screenshots/ph_verduni_1796702585.png",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/57/26/26572693-cdcd-7690-6ed5-d6204be07ec6/01.png/600x900bb.jpg"
+      ],
+      "tags": [
+        "语言学习",
+        "点词翻译",
+        "分级阅读",
+        "离线词典",
+        "PDF/EPUB"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/verduni",
+      "firstSeen": "2026-12-07T00:37:07+00:00",
+      "cooldownExpiresAt": "2026-12-22T04:11:32.741269+00:00",
+      "lastFeaturedDate": "2026-12-08",
+      "analysis": {
+        "targetAudience": "想用真实材料（小说、PDF、纸质书）学德语/英语/西语/法语/意语/日语的成年自学者。",
+        "useCases": [
+          "读原版 EPUB 或 PDF 时点词查义，不必离开当前页",
+          "拍下纸质书页、菜单或信件，整页文字变成可点",
+          "用 A1 到 Advanced 的分级短文安排每日阅读",
+          "整句翻译对照，看清长句里每个词的位置",
+          "地铁或飞机上离线阅读，仅生僻词才联网查询",
+          "快速翻译生词并跟读发音"
+        ],
+        "designIntent": "传统查词要切应用、复制粘贴，阅读节奏被打断几次就不想读了。Verduni 把查词压成一次点击，让人用自己真想读的内容持续输入，而不是被教材短文绑住。",
+        "problemSolved": "解决二语阅读中「查一个词要切三次应用」的摩擦，也解决分级读物脱离真实阅读材料的问题；离线词典免费，把长期使用成本降到零。",
+        "tags": [
+          "语言学习",
+          "点词翻译",
+          "分级阅读",
+          "离线词典",
+          "PDF/EPUB"
+        ],
+        "score": 8,
+        "scoreReason": "把 OCR、词典与语法信息压进一个极简手势，并且覆盖了教材类产品忽略的高价值场景——用户自带的 PDF 与纸书；免费层给得实在（离线词典永久免费）。不足是目标语言仅 6 种，扫描版 PDF 的版面还原与复合词处理质量仍待验证。",
+        "competitors": [
+          {
+            "name": "LingQ",
+            "url": "https://www.lingq.com/",
+            "comparison": "同属「用真实内容学语言」，但以网页端+导入流程为主，移动端查词体验偏重，且依赖自有课程库。"
+          },
+          {
+            "name": "Readlang",
+            "url": "https://readlang.com/",
+            "comparison": "浏览器插件式点词翻译的经典方案，强在网页阅读；但无法处理纸质书拍照与本地 EPUB，离线能力弱。"
+          },
+          {
+            "name": "Duolingo",
+            "url": "https://www.duolingo.com/",
+            "comparison": "游戏化课程适合从零起步，但与真实阅读材料脱节；Verduni 走的是「以读代练」的反向路径。"
+          }
+        ]
+      },
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1343753",
+      "name": "numen —— 没有窗口的 Mac 主动式 AI 助理",
+      "slug": "numen",
+      "description": "numen 不做独立窗口，而是常驻 Mac 屏幕顶端：它读取邮件、日历与任务，在你开口之前就备好晨间简报、会前背景、邮件草稿和逾期提醒；任何发送、删除、付款动作都必须先经你批准，会议转写与笔记全部留在本机。",
+      "url": "https://www.heynumen.co/",
+      "homepage": "https://www.heynumen.co/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/ph_numen_1796702593.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "主动式助理",
+        "Mac 工具",
+        "邮件与日历",
+        "本地转写",
+        "人在回路"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/numen-2",
+      "firstSeen": "2026-12-04T17:37:32+00:00",
+      "cooldownExpiresAt": "2026-12-22T04:11:32.741269+00:00",
+      "lastFeaturedDate": "2026-12-08",
+      "analysis": {
+        "targetAudience": "被收件箱、日历和各种 AI 聊天窗口夹击的 Mac 重度办公用户。",
+        "useCases": [
+          "早晨自动汇总今日日程、待办与待回复邮件的草稿",
+          "开会前给出与会人背景、上次谈了什么、这次该谈什么",
+          "会议中本机转写，会后自动成稿，不拉机器人进会议",
+          "后台盯截止日期与久未回复的联系人",
+          "用一句自然语言设定周期性例程（例如竞品动态监控）",
+          "顺手管理文件、剪贴板历史和计时器，不用打开任何窗口"
+        ],
+        "designIntent": "两位创始人认为 AI 承诺减少工作，实际却让人花更多时间写 prompt、在应用间复制粘贴、盯着工具跑。numen 想让助理主动走到前面，把「先问再答」改成「提前备好，只等你批准」。",
+        "problemSolved": "解决聊天式 AI 必须由人主动发起、并且散落在多个标签页的问题；同时用「直连你自己的 Claude 订阅 + 本地加密」回应隐私顾虑与订阅成本。",
+        "tags": [
+          "主动式助理",
+          "Mac 工具",
+          "邮件与日历",
+          "本地转写",
+          "人在回路"
+        ],
+        "score": 7,
+        "scoreReason": "「无窗口 + 主动式 + 处处要批准」是很清醒的取舍，直连自有订阅也避开了 API Key 与中间服务器。但只支持 macOS 14.6 及以上、目前仅能接 Claude，桌面自动化类产品在长期稳定性上历来口碑分化，实际体验仍需观察。",
+        "competitors": [
+          {
+            "name": "Raycast",
+            "url": "https://www.raycast.com/",
+            "comparison": "Mac 上的启动器+AI 入口，强在手动唤起的效率操作；numen 赌的是「不唤起也被提前准备好」，两者是相反的使用姿势。"
+          },
+          {
+            "name": "Shortwave",
+            "url": "https://www.shortwave.com/",
+            "comparison": "把 AI 深度做进邮件客户端，邮件场景更强，但只覆盖收件箱一个入口，不碰日历、文件与桌面操作。"
+          },
+          {
+            "name": "ChatGPT 桌面版",
+            "url": "https://chatgpt.com/",
+            "comparison": "能力上限更高，但每次都要人开口、贴上下文；numen 用现成订阅换来主动性，代价是被 Claude 消费级套餐的额度约束。"
+          }
+        ]
+      },
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1347143",
+      "name": "Centaur Video —— 人机各半的视频生产流水线",
+      "slug": "centaur-video",
+      "description": "用你自己的脸和声音出镜，AI 负责其余全部：调研并撰写脚本、提词器、重音提示、灯光与音频修复、剪辑与镜头切换。选好用途（创始人故事、客户跟进、求职、个人品牌）后，十分钟内就能产出一条成品视频。",
+      "url": "https://centaur.video/",
+      "homepage": "https://centaur.video/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/ph_centaur-video_1796702603.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 视频",
+        "口播制作",
+        "提词器",
+        "内容营销",
+        "人机协同"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/centaur-video",
+      "firstSeen": "2026-12-07T07:55:28+00:00",
+      "cooldownExpiresAt": "2026-12-22T04:11:32.741269+00:00",
+      "lastFeaturedDate": "2026-12-08",
+      "analysis": {
+        "targetAudience": "需要频繁出镜建立信任、却请不起制作团队的创始人、销售和求职者。",
+        "useCases": [
+          "给潜在客户发一段研究过对方业务的个性化视频跟进",
+          "做产品演示与创始人故事短片",
+          "投递岗位时附一段针对该公司定制的视频",
+          "把行业新闻做成个人品牌口播内容",
+          "读错一句只重录那一小段，不必整条重拍",
+          "不写 prompt，直接用模板出片，想改就用一句话改"
+        ],
+        "designIntent": "团队试遍现有 AI 视频工具后判断：全合成数字人「AI 味」太重，而通用编辑器又要反复调 prompt。他们反过来只保留最有人味的部分——真脸真声，把研究、提词、灯光、剪辑全部封装成可复用工作流。",
+        "problemSolved": "解决「想持续出镜，但拍摄、灯光、剪辑成本太高」的问题；也解决招聘方与客户对全合成 AI 视频的反感——真人的脸和声音加上专业制作，才换得回回复率。",
+        "tags": [
+          "AI 视频",
+          "口播制作",
+          "提词器",
+          "内容营销",
+          "人机协同"
+        ],
+        "score": 7,
+        "scoreReason": "「保留真人出镜、AI 只做外围」的定位踩中了当下反 AI 味的审美，按成片而非 token 计费也更符合买家心理。但本质是工作流封装，壁垒不深；每月 50/299 美元对个人创作者并不便宜，且模板化产出容易同质。",
+        "competitors": [
+          {
+            "name": "HeyGen",
+            "url": "https://www.heygen.com/",
+            "comparison": "数字人合成路线的代表，成本低、可批量；但「AI 脸」在求职与销售场景反而降低可信度，这正是 Centaur 反向定位的空间。"
+          },
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com/",
+            "comparison": "强在把剪辑变成改文字，适合已有素材的长视频；Centaur 从脚本和拍摄端就介入，输出的是短式口播成片。"
+          },
+          {
+            "name": "OpusClip",
+            "url": "https://opus.pro/",
+            "comparison": "把长视频自动切成短视频切片，属于后处理；Centaur 是前处理，帮不会拍的人从零产出一条能直接发的视频。"
+          }
+        ]
+      },
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "v2ex.com/t/1262998",
+      "name": "风味志 CupNote —— 拍袋即入库的精品咖啡手帐",
+      "slug": "cupnote",
+      "description": "纯离线、免注册的 iOS 咖啡手帐：拍一下咖啡豆袋，端侧中文 OCR 自动提取烘焙商、产区、品种、处理法、海拔与风味词；每记一杯自动扣减余量、推算养豆期与赏味窗口、算清单杯成本，研磨刻度必须绑定具体磨豆机，还能两杯并排对照找出差异。",
+      "url": "https://cupnote.cn/",
+      "homepage": "https://cupnote.cn/",
+      "type": "app",
+      "appStoreName": "CupNote: Coffee Brew Journal",
+      "appStoreUrl": "https://apps.apple.com/us/app/cupnote-coffee-brew-journal/id6809401857",
+      "screenshotUrl": "assets/screenshots/v2ex_1262998_1796702968.png",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/59/48/0f5948ec-a840-4582-7089-fd50d2dc39ee/01-journal.png/600x900bb.jpg"
+      ],
+      "tags": [
+        "离线 OCR",
+        "咖啡手帐",
+        "本地优先",
+        "iOS 应用",
+        "独立开发"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1262998",
+      "firstSeen": "2026-12-08T03:31:30+00:00",
+      "cooldownExpiresAt": "2026-12-22T04:11:32.741269+00:00",
+      "lastFeaturedDate": "2026-12-08",
+      "analysis": {
+        "targetAudience": "在家手冲或玩半自动意式、豆子越买越多又懒得逐字录入的精品咖啡爱好者。",
+        "useCases": [
+          "买回新豆拍标签，两秒入库，不用对着包装手打",
+          "记录粉水比、水温与刻度，下次一键套用上次配方",
+          "自动推算养豆期与黄金赏味窗口，快过期时提醒",
+          "同一包豆两杯并排对照，自动标出温差、时长与刻度差异",
+          "算清克价、单杯成本与剩余杯数，高价豆一键转入冷冻仓",
+          "导出无水印配方手卡，分享给同好"
+        ],
+        "designIntent": "开发者自己就常忘记每包豆最合适的调磨格数，也算不清一杯到底几块钱。他在写代码前定了三条原则：记录从简、所有数据挂在具体那包豆下、纯离线不做社交与广告。",
+        "problemSolved": "解决咖啡手帐「录入太麻烦所以坚持不下去」的核心阻力——用端侧 OCR 替代逐字手打；也解决参数与豆子脱节的记忆问题：研磨刻度必须绑在具体磨豆机上才有意义。",
+        "tags": [
+          "离线 OCR",
+          "咖啡手帐",
+          "本地优先",
+          "iOS 应用",
+          "独立开发"
+        ],
+        "score": 7,
+        "scoreReason": "AI 被用在最容易劝退的一步（录入），而不是硬塞一个聊天框，分寸感很好；端侧识别、免注册、免费 JSON 导出在隐私与数据可迁移性上都优于同类。扣分在于只有 iOS 版，豆袋标签五花八门，OCR 在非标准排版上的成功率仍取决于实物。",
+        "competitors": [
+          {
+            "name": "Beanconqueror",
+            "url": "https://beanconqueror.com/",
+            "comparison": "开源的咖啡冲煮记录工具，参数维度最全，但录入全手动、界面偏工程向；CupNote 用拍袋 OCR 把录入成本压到最低。"
+          },
+          {
+            "name": "Acaia 配套应用",
+            "url": "https://acaia.co/",
+            "comparison": "与自家电子秤/秤联动，数据最准，但绑定硬件生态、无中文豆袋识别；CupNote 不依赖任何设备即可开始记录。"
+          },
+          {
+            "name": "纸质手帐 / 备忘录模板",
+            "url": "https://www.notion.so/",
+            "comparison": "自由度高、零成本，但算不了余量、赏味期和单杯成本，也无法两杯并排对照；CupNote 把这些计算全部自动化。"
+          }
+        ]
+      },
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
     }
   ],
-  "lastUpdated": "2026-12-07T04:19:00.356225+00:00",
+  "lastUpdated": "2026-12-08T04:11:32.741269+00:00",
   "totalProducts": 934
 }
