@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T04:16:12.385054+00:00",
+ "productCount": 5,
+ "products": [
+  {
+   "id": "producthunt.com/r/p/1344231",
+   "name": "Buffy —— 免费无限量的私人 AI 助理",
+   "slug": "buffy-by-freebuff",
+   "description": "Freebuff 推出的免费、无限量个人 AI 助理：接上 Gmail、日历、Slack、Notion、Linear 等账号后，它能替你下单、订餐厅、回邮件、跟进待办，按「每天早上 8 点」这类计划自动跑任务，并在有事需要你拍板时主动来消息；同时它住在 Freebuff 客户端里，能把复杂的编码任务分派给内置编码代理或你自己的 Claude Code、Codex，再在任务落地后回来汇报。",
+   "url": "https://freebuff.com/buffy",
+   "homepage": "https://freebuff.com/buffy",
+   "type": "app",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1344231_1796789050.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "AI 助理",
+    "生活自动化",
+    "免费无限量",
+    "多应用连接",
+    "跨端"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/freebuff-2",
+   "firstSeen": "2026-12-04T20:19:53-08:00",
+   "analysis": {
+    "targetAudience": "想让 AI 真的替自己跑腿办事、又不想每月付订阅费的普通用户与学生、独立开发者。",
+    "useCases": [
+     "一句话让它订今晚的餐厅、买生日礼物（付款前需你确认）",
+     "每天早上自动汇总邮件与日历，把今天要处理的事发到手机上",
+     "让它盯着某个 Slack 频道或邮箱，有新消息就开一个任务去跟进",
+     "把「修掉失败的结账测试」这类编码任务派给它，它在后台开多个会话盯着跑完再汇报",
+     "出行前让它按行程排好提醒、查天气与路况"
+    ],
+    "designIntent": "团队认为个人助理真正的门槛不是模型智商，而是「接得上你的账号、记得住上下文、还会主动来找你」。于是把 Buffy 做成长期记忆的单一对话，并内置在已有的 Freebuff 客户端里，用广告收入把无限量调用变成可能。",
+    "problemSolved": "解决普通人对 AI 的三分钟热度：通用聊天机器人需要你每次手动搬运上下文、也不会主动推进事情。Buffy 常驻在你的工具链里，能自己触发任务、自己盯进度，把「问一句答一句」变成「交办一件办完一件」。",
+    "tags": [
+     "AI 助理",
+     "生活自动化",
+     "免费无限量",
+     "多应用连接",
+     "跨端"
+    ],
+    "score": 9,
+    "scoreReason": "少见的把「免费无限量 + 真能替你下单办事 + 主动触发」三件事同时做成的消费级助理，多端覆盖且已可下载试用。隐忧是广告补贴模式意味着提示词层面的广告定向与数据授权条款较激进，重度使用需评估隐私边界。",
+    "competitors": [
+     {
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "comparison": "通用能力与生态更强，但需要付费订阅、也不会常驻后台主动推进你的待办。"
+     },
+     {
+      "name": "Manus",
+      "url": "https://manus.im/",
+      "comparison": "擅长长链条自动化任务，但按次计费、偏工作场景，日常琐事用起来偏重。"
+     },
+     {
+      "name": "Grok",
+      "url": "https://grok.com/",
+      "comparison": "同样主打个人助理与实时信息，但缺少与 Gmail/Slack 这类账号的深度动作能力。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1346277",
+   "name": "Sayo —— 通话与视频的实时 AI 翻译",
+   "slug": "sayo",
+   "description": "Mac 与 Windows 上的实时翻译器：它直接听你电脑的系统音频，在 Zoom、Meet、Teams、Slack、Discord、WhatsApp 或 YouTube、TikTok、播客上方实时打出你母语的字幕，并用语音把翻译念出来，同时把原声压低而不是静音，让你仍能听出是谁在说、语气如何。支持 78 种语言自动识别，无需机器人加入会议，对方也不用装任何东西。",
+   "url": "https://sayo.so/",
+   "homepage": "https://sayo.so/",
+   "type": "app",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1346277_1796789050.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "实时翻译",
+    "会议字幕",
+    "系统音频",
+    "跨语言沟通",
+    "桌面应用"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/sayo",
+   "firstSeen": "2026-12-06T08:40:19-08:00",
+   "analysis": {
+    "targetAudience": "要和海外同事、客户或亲友开会的职场人，以及爱看外语视频、听外语播客但语言不通的重度内容消费者。",
+    "useCases": [
+     "参加英文 Zoom/Teams 会议时看中文实时字幕，不再靠会后录音补课",
+     "和海外客户视频沟通时直接听中文配音，保留对方原声作为语气参考",
+     "看 YouTube 外语教程、TikTok 短视频时即时翻译，不用等字幕组",
+     "追外语播客、听 Spotify 里的非母语节目时同步看字幕",
+     "临时和国外亲友语音通话，边听边看翻译"
+    ],
+    "designIntent": "团队发现 Google Meet 只翻 Meet、Teams 只翻 Teams，每个会议软件的翻译都停在自己应用的边界上。他们想做一个「对任何应用都生效」的翻译层，于是改为抓取系统音频，用字幕浮层覆盖，从架构上绕开「机器人入会」的尴尬。",
+    "problemSolved": "解决跨语言会议里「听得见但听不懂」的即时性问题：过去只能靠会前录音、会后转写，信息永远慢半拍；同时解决机器人入会带来的社交压力与对方安装门槛——Sayo 完全在本地监听音频，对方无感。",
+    "tags": [
+     "实时翻译",
+     "会议字幕",
+     "系统音频",
+     "跨语言沟通",
+     "桌面应用"
+    ],
+    "score": 8,
+    "scoreReason": "切口精准且体验设计到位（原声压低而非静音、不拉机器人入会、78 语种自动识别），对跨国协作人群是刚需级工具。扣分点在于只支持 Apple Silicon Mac 与 Windows 10/11、无移动端，且免费额度只有一周、之后 20 美元/月，长期成本不低。",
+    "competitors": [
+     {
+      "name": "Microsoft Teams 实时翻译",
+      "url": "https://www.microsoft.com/microsoft-teams/group-chat-software",
+      "comparison": "免费且内建，但只覆盖 Teams 会议本身，无法翻译 YouTube、Zoom 或系统里的其他声音。"
+     },
+     {
+      "name": "Google Meet 字幕翻译",
+      "url": "https://meet.google.com/",
+      "comparison": "体验顺滑但绑定 Meet，且以字幕为主，不做语音朗读，也不支持本地播放器与播客。"
+     },
+     {
+      "name": "DeepL Voice",
+      "url": "https://www.deepl.com/",
+      "comparison": "翻译质量口碑极佳，但面向企业会议场景、需集成到特定平台，个人用户难直接用来看视频。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1296402",
+   "name": "Pen Buddy —— 长在笔记本里的 AI 学伴",
+   "slug": "pen-buddy",
+   "description": "Mac 与 iPad 上的原生笔记与学习应用：AI 学伴 Buddy 就住在你的笔记本里，能读懂你的手写公式与代码、跟着你切换的窗口和页面走，只在你卡住时给提示而不直接给答案；它能用笔迹在页面上圈出错误、手绘函数图像与流程图，把每段学习过程自动整理成笔记摘要与复习卡片，支持间隔重复和口头抽背。语音转写与朗读在本地完成，笔记不上传服务器。",
+   "url": "https://www.penbuddy.app/",
+   "homepage": "https://www.penbuddy.app/",
+   "type": "app",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1296402_1796789050.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "AI 学伴",
+    "手写笔记",
+    "提示而非答案",
+    "间隔重复",
+    "本地优先"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/pen-buddy",
+   "firstSeen": "2026-10-28T14:08:41-07:00",
+   "analysis": {
+    "targetAudience": "用 iPad + Apple Pencil 做手写笔记的大学生、备考党，以及边刷算法题边查资料的编程学习者。",
+    "useCases": [
+     "写高数作业卡住时，让 Buddy 在你写错的那一行圈出问题并给一句提示",
+     "刷 LeetCode 时把题面和草稿放在同一页，卡住再让它指出思路的断点",
+     "读讲义 PDF 时划一段就让它用几句话解释清楚",
+     "让它用笔迹在页面空白处手绘函数曲线、决策树或 DP 表格",
+     "一节课结束自动生成摘要与复习卡片，之后按间隔重复抽背",
+     "对着它口述思路，它边听边在笔记里补上要点"
+    ],
+    "designIntent": "作者是维也纳大学的计算科学研究生，他发现用 Claude、ChatGPT 学习「当时很爽、过后全忘」——因为 AI 直接把答案端上来。他想把 AI 放回笔记本里，让它像同桌一样安静看着你写，只在真正卡住时递最小的一点帮助。",
+    "problemSolved": "解决 AI 学习工具的核心悖论：越方便越学不进去。Pen Buddy 用「提示而非答案」的交互约束和沉默优先的节奏，逼学习者自己完成推理；同时解决多窗口切换的割裂感——题目、草稿、资料和 AI 都在同一个笔记本里。",
+    "tags": [
+     "AI 学伴",
+     "手写笔记",
+     "提示而非答案",
+     "间隔重复",
+     "本地优先"
+    ],
+    "score": 8,
+    "scoreReason": "教育类 AI 里少见的把教学法放在功能之前的产品，手写识别、页内批注、自动生成复习卡片的闭环很完整，且语音与笔记本地处理。限制是仅 Mac/iPad、免费额度每月 25 次提问，重度使用需 9.99 美元/月起。",
+    "competitors": [
+     {
+      "name": "Goodnotes",
+      "url": "https://www.goodnotes.com/",
+      "comparison": "手写体验成熟、生态大，但 AI 只是附加的问答题功能，不会跟着你的页面持续陪学。"
+     },
+     {
+      "name": "Notability",
+      "url": "https://notability.com/",
+      "comparison": "录音与手写笔记扎实，AI 能力弱，没有提示式教学与自动复习卡片。"
+     },
+     {
+      "name": "NotebookLM",
+      "url": "https://notebooklm.google.com/",
+      "comparison": "资料整理与音频概览很强，但基于上传文档、脱离手写场景，也不会在你做题时实时介入。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1346216",
+   "name": "coemic —— 能听、能看、能翻的语音漫画",
+   "slug": "coemic",
+   "description": "日本团队做的语音漫画阅读器：漫画页面配上声优演绎，读者可以「观」（页面随配音自动翻页）、「听」（切换双耳录音，戴耳机获得立体声沉浸）、「读」（按自己节奏读，点气泡重听某句台词）、「翻」（手机上一格一格看）。在浏览器里直接打开、不用装 App，背后是开放的 coemic Format 数据规范，作者端还能从同一份数据自动生成宣传视频和多语言版本。",
+   "url": "https://coemic.app/",
+   "homepage": "https://coemic.app/",
+   "type": "website",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1346216_1796789400.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "语音漫画",
+    "沉浸阅读",
+    "双耳音频",
+    "开放格式",
+    "浏览器可用"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/coemic",
+   "firstSeen": "2026-12-06T07:56:02-08:00",
+   "analysis": {
+    "targetAudience": "习惯看日漫、也听声优广播剧的漫画读者，以及想把作品做成有声形态的漫画家与出版社。",
+    "useCases": [
+     "通勤时开「听」模式，闭眼听声优演绎整话漫画",
+     "睡前用「观」模式让页面随配音自动翻，不用手划",
+     "学日语时点气泡逐句重听台词，对照原文跟读",
+     "手机上用「翻」模式一格一格看，适配小屏阅读节奏",
+     "作者上传页面图，自动识别分格、气泡、台词与说话人，生成语音漫画与宣传短片"
+    ],
+    "designIntent": "团队想回答一个问题：漫画的魅力还能怎么被放大？他们没有做「把漫画拍成视频」，而是把漫画变成结构化数据——页面、分格、气泡、台词、说话人各自独立，于是同一份作品可以随时重组成有声版、宣传视频或外语版。",
+    "problemSolved": "解决有声漫画「一做成视频就锁死」的问题：传统漫画视频一旦导出，节奏、语言、用途都固定了。coemic 把语音与画面解耦，读者能自选观看方式，作者也能用同一份数据做多语言发行。",
+    "tags": [
+     "语音漫画",
+     "沉浸阅读",
+     "双耳音频",
+     "开放格式",
+     "浏览器可用"
+    ],
+    "score": 7,
+    "scoreReason": "产品思路扎实：用开放数据规范把漫画从「图片」升级为「可重组的作品」，双耳音频与点气泡重听是很懂读者的细节。但目前作品库只有首发的一部短篇，且内容与界面以日语为主，对中文用户的即时价值有限，更像一个值得观察的形态创新。",
+    "competitors": [
+     {
+      "name": "Webtoon",
+      "url": "https://www.webtoons.com/",
+      "comparison": "条漫平台内容量碾压，但阅读体验是纯视觉的，没有声优演绎与可切换的听读模式。"
+     },
+     {
+      "name": "YouTube 有声漫画",
+      "url": "https://www.youtube.com/",
+      "comparison": "已有大量配音漫画视频，但节奏与语言被视频锁死，不能按读者喜好切换。"
+     },
+     {
+      "name": "Audible",
+      "url": "https://www.audible.com/",
+      "comparison": "有声内容生态成熟，但只有声音没有画面，无法呈现漫画的分格与气泡互动。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "filmstills.io",
+   "name": "Filmstills —— 用一句话搜出电影镜头",
+   "slug": "filmstills",
+   "description": "一个收录 4100 多部电影、490 万个镜头的检索站：可以按文字描述（「雨夜霓虹」「黎明空荡的餐馆」）、按图片相似度、或直接按一句台词找到对应的那一格画面，还能按导演/摄影指导、景别、光比、画幅比、年代筛选。黑屏、模糊与片名卡已被过滤，每部片的最佳镜头排在最前，适合找参考、做分镜和写影评配图。",
+   "url": "https://filmstills.io/",
+   "homepage": "https://filmstills.io/",
+   "type": "website",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/filmstills.io_1796789700.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "电影镜头",
+    "以文搜图",
+    "台词检索",
+    "视觉参考",
+    "影视创作"
+   ],
+   "sourceChannels": [
+    "hackernews"
+   ],
+   "sourceUrl": "https://news.ycombinator.com/item?id=50816140",
+   "firstSeen": "2026-12-08T23:19:33Z",
+   "analysis": {
+    "targetAudience": "需要找视觉参考的导演、摄影、美术与剪辑，以及爱做电影截图考据的影迷和影视自媒体作者。",
+    "useCases": [
+     "写分镜前用「低照度雨夜广角」这类描述找参考帧",
+     "给文章或幻灯片配图，直接按台词搜到那句台词的画面",
+     "按摄影指导筛选，研究某位 DP 的用光与构图习惯",
+     "按画幅比与年代过滤，快速定位某个时期的视觉风格",
+     "上传一张图，找气质相近的电影镜头做情绪板"
+    ],
+    "designIntent": "作者认为现有的电影截图站都是「精选集」——人工挑几百张好看的图，永远覆盖不到你真正需要的那一格。他想做的是完整索引：把每部片的每一个镜头都收进来，再用语义检索让人从模糊的描述直达画面。",
+    "problemSolved": "解决影视从业者与影迷「知道想要什么画面、却搜不出来」的问题：过去只能靠记忆翻片、或在图片站按关键词碰运气。Filmstills 把镜头变成可按语义、按图像、按台词检索的结构化数据，把找参考从几小时压到几秒。",
+    "tags": [
+     "电影镜头",
+     "以文搜图",
+     "台词检索",
+     "视觉参考",
+     "影视创作"
+    ],
+    "score": 7,
+    "scoreReason": "把「完整镜头索引 + 语义检索」做成了真正可用的工具，筛选维度（景别、光比、画幅、年代）对专业用户非常对味。短板是版权边界模糊（截图版权仍归各片方）、检索结果依赖自动打标质量，且没有中文界面与中文化描述能力。",
+    "competitors": [
+     {
+      "name": "ShotDeck",
+      "url": "https://shotdeck.com/",
+      "comparison": "好莱坞常用的镜头库，按情绪与场景标签组织，但为人工精选且需付费，覆盖片量远小于全量索引。"
+     },
+     {
+      "name": "Frameset",
+      "url": "https://frameset.app/",
+      "comparison": "同样做电影截图检索，界面偏浏览与收藏，语义搜索与台词定位能力弱于 Filmstills。"
+     },
+     {
+      "name": "FilmGrab",
+      "url": "https://film-grab.com/",
+      "comparison": "免费、按片浏览体验好，但只能一部片一部片翻，没有跨片的文字与图像搜索。"
+     }
+    ]
+   }
+  }
+ ]
+}
