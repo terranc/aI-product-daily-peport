@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T04:07:36.933025+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1350952",
+      "name": "Cora（Canva 的 AI 创意助手）",
+      "slug": "cora-by-canva",
+      "description": "Canva 推出的新一代 AI 创意助手，能从一个想法直接生成整套演示文稿、文档、网站、白板和社媒图，且所有元素都是原生可编辑的设计。",
+      "url": "https://www.canva.com/canva-cora/",
+      "homepage": "https://www.canva.com/canva-cora/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1350952_20261210120559.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 设计",
+        "内容创作",
+        "办公效率",
+        "Canva"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/canva",
+      "firstSeen": "2026-12-08T13:09:47-08:00",
+      "analysis": {
+        "targetAudience": "需要快速产出成套设计物料的普通用户、小商家与内容创作者",
+        "useCases": [
+          "一句话生成整套营销物料（海报＋社媒贴＋邮件）",
+          "把提纲变成可直接修改的演示文稿",
+          "为小店生成菜单、名片与官网页面",
+          "从旧作品或品牌素材出发批量生成同风格内容",
+          "婚礼、旅行等个人场景快速做邀请函与指南"
+        ],
+        "designIntent": "Canva 想解决「AI 生成的东西改不动、改一个字就要重新提示」的老问题，所以把 Cora 直接建在 Canva 自己的设计格式上。它用一个 agent 接管整个项目，而不是按任务拆成一堆小 agent。",
+        "problemSolved": "过去 AIGC 出图往往是一次性成品，想改细节只能重来；Cora 让生成物天生就是可编辑的原生设计，还能在同一份设计里跨越文档、PPT、网站多种格式连续作业。",
+        "tags": [
+          "AI 设计",
+          "内容创作",
+          "办公效率",
+          "Canva"
+        ],
+        "score": 8,
+        "scoreReason": "定位清晰，直接长在已有海量用户的设计工具里，「生成即可编辑」比多数出图工具实用得多；扣分在于它本质是 Canva 的功能升级而非独立新品，分档计费也需要理解成本。",
+        "competitors": [
+          {
+            "name": "Adobe Firefly",
+            "url": "https://www.adobe.com/products/firefly.html",
+            "comparison": "同样把生成能力塞进既有设计软件，但更偏素材生成，跨格式成套产出不如 Cora。"
+          },
+          {
+            "name": "Gamma",
+            "url": "https://gamma.app/",
+            "comparison": "擅长一键生成演示文稿，但只覆盖 PPT 一种形态，且成品可编辑深度弱于 Canva 原生设计。"
+          },
+          {
+            "name": "Canva AI（旧版）",
+            "url": "https://www.canva.com/",
+            "comparison": "按任务拆成多个小 agent，Cora 用单一 agent 接管整个项目，是它的直接替代者。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1347751",
+      "name": "MailManager（AI 邮箱自动分类）",
+      "slug": "mailmanager",
+      "description": "用 AI 把 Gmail 或 Outlook 收件箱自动分到你自定义的文件夹，结果落在邮箱原生的标签和文件夹里，不用换客户端、不用迁移邮件。",
+      "url": "https://mailmanager.site/",
+      "homepage": "https://mailmanager.site/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1347751_20261210120607.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "邮件管理",
+        "效率工具",
+        "AI 分类",
+        "SaaS"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/mailmanager",
+      "firstSeen": "2026-12-07T05:16:26-08:00",
+      "analysis": {
+        "targetAudience": "收件箱长期堆积、但不愿迁移到新邮件客户端的 Gmail / Outlook 用户",
+        "useCases": [
+          "新邮件自动分流到「验证码」「发票账单」「订阅推广」等文件夹",
+          "一次性批量整理历史几千封旧邮件",
+          "常见发件人走自建规则、陌生发件人交给 AI 判断",
+          "出差或关闭客户端时仍在后台持续归类",
+          "Gmail 与 Outlook 多个账号统一使用同一套分类"
+        ],
+        "designIntent": "作者判断「再做一个邮件客户端」很难赢，用户真正缺的是把已有邮箱整理干净。所以它只做分类一件事，并把结果落成 Gmail 原生标签和 Outlook 原生文件夹。",
+        "problemSolved": "解决收件箱混乱与手动维护规则的负担：固定规则先跑且不耗额度，规则没覆盖的陌生邮件交给 AI 判断，并记住你每一次纠正。",
+        "tags": [
+          "邮件管理",
+          "效率工具",
+          "AI 分类",
+          "SaaS"
+        ],
+        "score": 8,
+        "scoreReason": "切入点小而准：不迁移客户端、不打开附件、按封计费且免费档可用，是典型的「把 AI 融进日常应用」；扣分在于同类工具不少，且分类错判仍需人工纠正。",
+        "competitors": [
+          {
+            "name": "SaneBox",
+            "url": "https://www.sanebox.com/",
+            "comparison": "老牌邮件分流服务，规则与训练机制成熟，但界面与反馈闭环不如 AI 分类直观。"
+          },
+          {
+            "name": "Gmail 智能分类",
+            "url": "https://mail.google.com/",
+            "comparison": "系统自带、零成本，但只能按促销/社交等固定标签分，无法自定义业务语义文件夹。"
+          },
+          {
+            "name": "Shortwave",
+            "url": "https://www.shortwave.com/",
+            "comparison": "AI 能力更强，但要求换用它的邮件客户端；MailManager 坚持在原邮箱里工作。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1345665",
+      "name": "Nekomi（多语言混说 AI 字幕工具）",
+      "slug": "nekomi",
+      "description": "专为「一句话里切换多种语言」的视频设计的 AI 字幕编辑器，每个词都保留它被说出的语言，支持 11 种口语输入、85 种语言翻译。",
+      "url": "https://www.nekomi.ai/",
+      "homepage": "https://www.nekomi.ai/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1345665_20261210120614.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "视频字幕",
+        "多语言",
+        "AI 翻译",
+        "创作者工具"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/nekomi",
+      "firstSeen": "2026-12-05T22:29:38-08:00",
+      "analysis": {
+        "targetAudience": "双语或多语创作者、需要处理多语言访谈的剪辑师与媒体团队",
+        "useCases": [
+          "给中英夹杂的口播视频生成逐词对得上的字幕",
+          "把外语采访自动转成可翻译的字幕轨",
+          "在 Premiere Pro / DaVinci Resolve 时间线上直接生成字幕",
+          "用术语表锁定人名和专有名词的写法",
+          "导出 SRT / VTT 字幕与 TXT / DOCX / PDF 逐字稿"
+        ],
+        "designIntent": "作者自己要做多语言混说视频的翻译，发现市面工具会把一句话强行压成单一语言、上下文全丢，于是做了一个按词标记语言的字幕编辑器。",
+        "problemSolved": "解决同一句里混多种语言时字幕工具整段识别错误、只能手工逐句改的问题，同时把字幕直接送回剪辑时间线，省掉导入导出的来回。",
+        "tags": [
+          "视频字幕",
+          "多语言",
+          "AI 翻译",
+          "创作者工具"
+        ],
+        "score": 8,
+        "scoreReason": "语言混说是真实且长期被忽略的痛点，按词标语言、时间线插件、术语表这套组合比通用转写工具体贴得多；扣分在于按分钟计费，重度使用成本要算一下。",
+        "competitors": [
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com/",
+            "comparison": "文本化剪辑体验强，但字幕默认把混说语言压成一种，需大量手工修正。"
+          },
+          {
+            "name": "Submagic",
+            "url": "https://www.submagic.co/",
+            "comparison": "擅长短平快的社媒字幕，混合语种与专业剪辑软件集成是短板。"
+          },
+          {
+            "name": "Whisper 系转写工具",
+            "url": "https://github.com/openai/whisper",
+            "comparison": "识别准确度高、成本低，但缺翻译、术语表与时间线回写的完整链路。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1346031",
+      "name": "Motionmallow（自动剪辑口播短视频）",
+      "slug": "motionmallow",
+      "description": "把一条口播素材和脚本交给它，直接得到剪好的短视频：自动去掉口误和重复、挑最佳镜头、配字幕，再按你说的话生成缩放和动态图形。",
+      "url": "https://motionmallow.com/",
+      "homepage": "https://motionmallow.com/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1346031_20261210120621.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 剪辑",
+        "短视频",
+        "创作者工具",
+        "本地运行"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/motionmallow",
+      "firstSeen": "2026-12-06T05:13:00-08:00",
+      "analysis": {
+        "targetAudience": "每天要发口播短视频、但不想养剪辑师的创作者、创始人与讲师",
+        "useCases": [
+          "一条口播素材自动剪成可直接发布的短视频",
+          "在逐字稿里选词即删、误删可恢复",
+          "用一句话描述想要的节奏，让它重剪风格",
+          "套用自己的品牌色、字体与 logo",
+          "导出分层工程到 Premiere / Final Cut / Resolve / CapCut 继续精修"
+        ],
+        "designIntent": "作者觉得剪自己的短视频比拍还费时间，于是做了「素材丢进去就能出片」的本地剪辑器；它刻意避开各家 AI 视频那种紫色光效和 whoosh 音效的统一模板感。",
+        "problemSolved": "解决口播视频剪辑里最耗时的机械部分：去重、对口型字幕、卡点缩放与配图；并让素材和项目留在本机，不上传云端。",
+        "tags": [
+          "AI 剪辑",
+          "短视频",
+          "创作者工具",
+          "本地运行"
+        ],
+        "score": 7,
+        "scoreReason": "精准切入口播视频的机械剪辑，一次买断＋素材不出本机对创作者有吸引力；扣分在于必须自备 Claude Pro / Max 账号、只能单机激活，且仅支持四种语言。",
+        "competitors": [
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com/",
+            "comparison": "同样以文本驱动剪辑，但订阅制且素材要上云，动态图形能力不如它自动生成。"
+          },
+          {
+            "name": "Opus Clip",
+            "url": "https://www.opus.pro/",
+            "comparison": "擅长从长视频里切片，纯口播的「最佳镜头挑选」与本地运行是 Motionmallow 的差异。"
+          },
+          {
+            "name": "CapCut",
+            "url": "https://www.capcut.com/",
+            "comparison": "通用剪辑工具、免费强大，但不会替你做判断，剪辑决策仍在人身上。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1349766",
+      "name": "AirAss（耳机里的会议提词助手）",
+      "slug": "airass",
+      "description": "常驻 Mac 菜单栏的会议助手，实时听双方对话，在你卡住时通过 AirPods 把答案悄悄说给你一个人听，不派机器人进会议。",
+      "url": "https://www.airass.wtf/",
+      "homepage": "https://www.airass.wtf/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1349766_20261210120628.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "会议助手",
+        "实时语音",
+        "个人效率",
+        "Mac 应用"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/airass",
+      "firstSeen": "2026-12-08T02:21:43-08:00",
+      "analysis": {
+        "targetAudience": "需要频繁答疑的销售、客服、面试官与远程会议重度用户",
+        "useCases": [
+          "客户问起上季度指标，耳机里递来一句准确数字",
+          "面试被问到不熟的技术点，即时获得提示",
+          "销售电话中提醒对方上次亲口承诺的细节",
+          "跨语言会议里做实时小声提示",
+          "不必等会后纪要才知道自己漏掉了什么"
+        ],
+        "designIntent": "作者试过的会议 AI 要么会后才给总结、要么派一个可见的机器人进会，但人真正需要帮助的是被问到的那三秒钟。于是它只在需要时开口，大部分时间保持沉默。",
+        "problemSolved": "把 AI 从「事后复盘」挪到「事中救场」，并且不打扰他人：另一个模型专门判断该不该出声，答案一句话一句话地递进耳里。",
+        "tags": [
+          "会议助手",
+          "实时语音",
+          "个人效率",
+          "Mac 应用"
+        ],
+        "score": 7,
+        "scoreReason": "场景抓得很准（会中三秒 vs 会后纪要），安静不打断的设计也做了克制处理；扣分在于只支持 macOS、邀请制发放，且录音本身涉及合规与伦理风险，适用场合有限。",
+        "competitors": [
+          {
+            "name": "Granola",
+            "url": "https://www.granola.ai/",
+            "comparison": "会中辅助体验好，但输出的是结构化笔记，不会在对话中即时提词。"
+          },
+          {
+            "name": "Otter.ai",
+            "url": "https://otter.ai/",
+            "comparison": "转写与纪要成熟，前提是让机器人入会并公开可见，即时性也不足。"
+          },
+          {
+            "name": "Cluely",
+            "url": "https://cluely.com/",
+            "comparison": "定位最接近的「面试/会议隐藏提词器」，同样有伦理争议，功能与平台覆盖尚未稳定。"
+          }
+        ]
+      }
+    }
+  ]
+}
