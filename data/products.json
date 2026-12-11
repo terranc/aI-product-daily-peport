@@ -59798,8 +59798,376 @@
         "featuredInDaily": 1,
         "featuredInWeekly": false
       }
+    },
+    {
+      "id": "producthunt.com/r/p/1341331",
+      "name": "Haiva 私人 AI 伙伴",
+      "slug": "haiva-companion",
+      "description": "一款跑在手机上的私人 AI 伴侣：它把照片、文档与对话整理成只存在于本机的「私人生活图谱」，断网也能回答，还能跨 App 替你打电话、发消息、订日程。",
+      "url": "https://www.haiva.ai/products/companion",
+      "homepage": "https://www.haiva.ai/products/companion",
+      "type": "app",
+      "appStoreName": "Haiva Companion",
+      "appStoreUrl": "https://apps.apple.com/us/app/haiva-companion/id6758130679?uo=4",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1341331_1796961934.png",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/5d/b5/135db57f-e73e-2792-9150-7e3533acfb45/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/28/fa/0728fa41-80d2-7834-9c4b-506f78f2aa4f/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/e8/e3/fde8e3f0-8b51-5417-2fde-0601cbad6907/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/9a/8b/879a8bfb-c16f-1824-716a-bec6aa366511/04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/6e/7a/8c6e7ab8-e882-eb48-7ce9-7fb64d131939/05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/76/eb/ba76eb7f-9355-8efe-02ec-b63d03dd48a1/06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/f8/09/fef809f0-59c1-dfdc-cad7-97dd1e24a25e/07.png/320x480bb.jpg"
+      ],
+      "tags": [
+        "私人助理",
+        "端侧 AI",
+        "离线可用",
+        "语音代打",
+        "隐私优先"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/haiva",
+      "firstSeen": "2026-12-02T22:56:10-08:00",
+      "analysis": {
+        "targetAudience": "想把日常事务交给 AI、又在意数据留在自己手机上的普通用户与小微商家",
+        "useCases": [
+          "飞机模式下询问手机里的合同、发票、说明书内容",
+          "让它在通话里用自己的声音替你沟通",
+          "一句话建日程、回邮件、填网页表单",
+          "把差旅、账单订阅等杂事交给它雇的 AI 员工",
+          "小微商家用它接电话、记预约、跟进客户"
+        ],
+        "designIntent": "把「个人上下文」从云端拉回设备：用本地的生活图谱让助手真的懂你，再按需雇一个 AI 员工来处理更大的活。设计上强调「做重要的事之前先问一句」，把控制权留给用户。",
+        "problemSolved": "通用助手不掌握你的私人资料，问什么都要你重新交代；而把照片、文档、通话都交给云端的助手又让人不放心。Haiva 让离线问答和跨 App 代办同时成立，隐私不再是要额外付费的高级功能。",
+        "tags": [
+          "私人助理",
+          "端侧 AI",
+          "离线可用",
+          "语音代打",
+          "隐私优先"
+        ],
+        "score": 9,
+        "scoreReason": "端侧推理、离线文档问答、跨 App 动作三者同时落地，是消费端目前最完整的一体化私人助手形态之一；从个人伴侣到商家 AI 员工的商业化路径也清晰。风险在于手机端模型能力与算力上限，效果仍需实机验证。",
+        "competitors": [
+          {
+            "name": "ChatGPT",
+            "url": "https://chatgpt.com/",
+            "comparison": "模型能力更强、生态更全，但依赖云端，默认不掌握你手机里的本地资料，也不会以你的声音代打电话。"
+          },
+          {
+            "name": "Apple 智能（Siri）",
+            "url": "https://www.apple.com/apple-intelligence/",
+            "comparison": "系统级、免费、深度集成，但跨 App 代办范围和可雇佣 AI 员工的扩展性远不如 Haiva。"
+          },
+          {
+            "name": "Rewind / Limitless",
+            "url": "https://www.limitless.ai/",
+            "comparison": "同样做「个人记忆」，但重心是记录与回顾，缺少主动办事与业务侧 AI 员工。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2026-12-25T04:07:16.860938+00:00",
+      "lastFeaturedDate": "2026-12-11",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1338534",
+      "name": "Nawtara 乐谱扫描演奏器",
+      "slug": "nawtara",
+      "description": "用手机拍下纸质乐谱或导入 PDF，AI 读出音符并直接演奏给你听，连阿拉伯音乐里的四分音（半降、半升）都能准确弹出来，还能变速循环练难点小节。",
+      "url": "https://nawtara.com/",
+      "homepage": "https://nawtara.com/",
+      "type": "app",
+      "appStoreName": "Nawtara: Sheet Music Scanner",
+      "appStoreUrl": "https://apps.apple.com/us/app/nawtara-sheet-music-scanner/id6821701019?uo=4",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1338534_1796961941.png",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/7f/85/267f8548-629e-f996-59d5-002034eed8b3/1-hear-it.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/b6/73/a8b67313-51b1-29ee-bf08-03ce046b6e9a/2-quarter-tones.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/df/88/efdf88ff-f28c-3382-74fe-bcb73dda1594/6-your-library.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/25/51/0b2551c1-72ed-2260-cd47-c9e9413e8d77/4-your-instrument.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/19/ec/7919eca5-912c-de9a-8c83-524d8ba4fafc/5-any-sheet.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/7b/14/e37b1433-3531-2a01-9652-c6bd2c96c63a/6-your-library.png/320x480bb.jpg"
+      ],
+      "tags": [
+        "乐谱识别",
+        "音乐练习",
+        "四分音",
+        "阿拉伯音乐",
+        "离线播放"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/nawtara",
+      "firstSeen": "2026-12-01T03:59:18-08:00",
+      "analysis": {
+        "targetAudience": "学阿拉伯/中东音乐（乌德琴、卡农、纳伊等）的学生与老师，以及「先听一遍再练」的普通乐手",
+        "useCases": [
+          "拍一张纸谱立刻试听整段旋律",
+          "25%–150% 变速 + 单小节循环抠难点",
+          "同一旋律换乌德琴、钢琴、小提琴等九种音色对比",
+          "导出 MusicXML 进 MuseScore 继续编辑",
+          "老师课堂发谱，全班同时听到标准示范"
+        ],
+        "designIntent": "作者本人弹乌德琴，想练的曲子大多只有带四分音的纸质谱，市面上没有 App 能把它弹出来，于是自己做了「拍一下就能弹给你听」的练习器。它对自己读不准的小节会明确标注，请用户核对。",
+        "problemSolved": "纸质与 PDF 乐谱无法试听，学新曲只能靠老师或录音；而阿拉伯记谱里的半降号几乎会被所有扫描类 App 抹平成最近的钢琴键，调式韵味全丢。Nawtara 把这两件事一起解决。",
+        "tags": [
+          "乐谱识别",
+          "音乐练习",
+          "四分音",
+          "阿拉伯音乐",
+          "离线播放"
+        ],
+        "score": 8,
+        "scoreReason": "切中一个被主流工具长期忽略的真实刚需，四分音支持基本没有对手，且对不确定的小节坦白标注、允许手动修正，产品诚实度很高。局限是密集钢琴谱识别一般，细分市场的商业上限有限。",
+        "competitors": [
+          {
+            "name": "PlayScore 2",
+            "url": "https://www.playscore.co/",
+            "comparison": "主流乐谱扫描播放工具，识别成熟但只支持西方十二平均律，四分音会被抹平。"
+          },
+          {
+            "name": "Sheet Music Scanner",
+            "url": "https://apps.apple.com/us/app/sheet-music-scanner/id1450585901",
+            "comparison": "上手快、价格低，功能偏轻量，同样不支持阿拉伯记谱与四分音。"
+          },
+          {
+            "name": "MuseScore",
+            "url": "https://musescore.org/",
+            "comparison": "专业制谱软件，能力最强但必须手工录入音符，不能拍谱即听。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2026-12-25T04:07:16.860938+00:00",
+      "lastFeaturedDate": "2026-12-11",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1349108",
+      "name": "Typist 混说语音键盘",
+      "slug": "typist",
+      "description": "一款 iPhone 语音键盘：用 Hinglish、Tamilish 等 11 种印度语言混着说，它按你平时发消息的样子打出来——不改写、不翻译、脚本随你切换。",
+      "url": "https://apps.apple.com/in/app/typist-ai-voice-keyboard/id6832993767",
+      "homepage": "https://apps.apple.com/in/app/typist-ai-voice-keyboard/id6832993767",
+      "type": "app",
+      "appStoreName": "Typist: AI Voice Keyboard",
+      "appStoreUrl": "https://apps.apple.com/us/app/typist-ai-voice-keyboard/id6832993767?uo=4",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1349108_1796961945.png",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/ee/9a/c5ee9a07-af2d-98fb-018a-c17acc644596/typist-01-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/79/38/1879384b-b870-a494-eca6-5cb6239efc11/typist-02-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/8a/a7/348aa787-00db-7794-f1f0-5dee4d801722/typist-03-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/c0/8d/f4c08da7-4c4c-5ad3-7394-a65d11475125/typist-04-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/00/a1/0800a169-e2c7-8e6a-5dda-e369fde7be68/typist-05-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/e2/2d/c9e22d28-a473-6e3e-2142-0ddbecfa9cce/typist-06-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/cf/33/74cf338e-b30f-a157-d8ed-963731fd44e0/typist-07-1206x2622.png/320x480bb.jpg"
+      ],
+      "tags": [
+        "语音输入",
+        "多语言混说",
+        "键盘",
+        "无障碍",
+        "隐私"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/typist-3",
+      "firstSeen": "2026-12-07T19:56:32-08:00",
+      "analysis": {
+        "targetAudience": "印度多语言用户、在 WhatsApp 里母语混英语聊天的人、以及打字吃力的长辈",
+        "useCases": [
+          "一句混说印地语+英语，直接出可发送的文本",
+          "随意/工作/简洁三种语气只调整标点与分段",
+          "拉丁字母与天城文等本地文字一键切换",
+          "自定义词典让人名、专名按你的拼法出现",
+          "打字困难的人全程语音输入完成聊天"
+        ],
+        "designIntent": "开发者自己的 Hinglish 总被转成英文或错误文字，父母干脆不打字，于是做了「你怎么说，它就怎么打」的键盘。它只改标点排版，绝不改写你说的话，也不做翻译。",
+        "problemSolved": "多语言混说场景下，通用语音输入会把话翻译走、把脚本写错、或者把口语润色成书面语，发出去就不像自己了。Typist 保住原话与语气，让语音输入真正可用于日常聊天。",
+        "tags": [
+          "语音输入",
+          "多语言混说",
+          "键盘",
+          "无障碍",
+          "隐私"
+        ],
+        "score": 8,
+        "scoreReason": "把「说人话，出人话」做得很干净，键盘形态覆盖所有 App，隐私边界也讲清楚了（只传按下语音键之后的音频、不留录音）。市场虽集中在印度，但那是十亿级刚需，订阅模型也简单。",
+        "competitors": [
+          {
+            "name": "Gboard 语音输入",
+            "url": "https://gboard.app/",
+            "comparison": "免费且装机量巨大，但混说时容易翻译或改写，脚本切换也不自然。"
+          },
+          {
+            "name": "Wispr Flow",
+            "url": "https://wisprflow.ai/",
+            "comparison": "英文口述体验一流，印度语言混说支持弱，且以桌面端为主。"
+          },
+          {
+            "name": "Apple 键盘听写",
+            "url": "https://www.apple.com/",
+            "comparison": "系统自带零成本，但无法在同句内混说多语言并自由切换文字脚本。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2026-12-25T04:07:16.860938+00:00",
+      "lastFeaturedDate": "2026-12-11",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1350657",
+      "name": "Ink AI 味消除器",
+      "slug": "ink-egoist",
+      "description": "把 AI 生成文本里的套话、口水话和机械句式洗掉，只留事实与意思，还会核对人名、数字、日期、引用和链接有没有在改写中丢掉。",
+      "url": "https://ink.ego.ist/",
+      "homepage": "https://ink.ego.ist/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1350657_1796961953.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 写作",
+        "改写润色",
+        "事实核对",
+        "反 AI 腔",
+        "网页与插件"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/ink-9",
+      "firstSeen": "2026-12-08T09:50:40-08:00",
+      "analysis": {
+        "targetAudience": "需要对外署名发布内容的知识工作者、创业者与学生（邮件、领英、报告、论文）",
+        "useCases": [
+          "把 AI 草稿改成敢署自己名字的文稿",
+          "长文带入原始资料逐段改写并核对每个数字",
+          "在 ChatGPT / Claude 里直接调用 Ink 插件",
+          "邮件去掉客套开场直奔主题",
+          "学术模式按资料来源核对后重写"
+        ],
+        "designIntent": "目标不是「骗过 AI 检测器」，而是缩短从「AI 给了我一份草稿」到「我愿意把自己名字挂上去」的距离。它跑的是专为改写训练的自有模型，并且每次都拿改写结果对照原文做缺失核查。",
+        "problemSolved": "AI 文风高度同质化，读起来一眼假；而让通用大模型「说人话点」时，它常悄悄改掉名字、数字、日期甚至引用，正式文稿根本不敢用。Ink 把改写做成可控、可核对、可逐句审阅的流程。",
+        "tags": [
+          "AI 写作",
+          "改写润色",
+          "事实核对",
+          "反 AI 腔",
+          "网页与插件"
+        ],
+        "score": 8,
+        "scoreReason": "定位非常清楚——保事实地洗掉机器味，而不是教用户作弊；对照原文的缺失核查和逐句审阅让它能用于正式文稿。扣分在只支持英文，且事实保真仍需在长文上实测。",
+        "competitors": [
+          {
+            "name": "Undetectable AI",
+            "url": "https://undetectable.ai/",
+            "comparison": "主打绕过 AI 检测，对事实与数字的保真几乎没有约束。"
+          },
+          {
+            "name": "ChatGPT 改写",
+            "url": "https://chatgpt.com/",
+            "comparison": "零成本随手可用，但通用模型改写时容易改事实、也无法系统核查缺失项。"
+          },
+          {
+            "name": "Grammarly",
+            "url": "https://www.grammarly.com/",
+            "comparison": "强在语法与语气，不针对 AI 腔的套话与节奏，也没有原文对照核查。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2026-12-25T04:07:16.860938+00:00",
+      "lastFeaturedDate": "2026-12-11",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1353028",
+      "name": "Dicta 本地听写",
+      "slug": "dicta-local-dictation",
+      "description": "macOS 上的本地听写工具：按住 Option 说话、松开即出字，Whisper 全程在你 Mac 上跑；说话开头带 note:、task: 之类的前缀，口述内容还能自动落到 Markdown、日历或 webhook。",
+      "url": "https://dicta-liart.vercel.app",
+      "homepage": "https://dicta-liart.vercel.app",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1353028_1796961957.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "本地听写",
+        "隐私",
+        "Mac 效率",
+        "语音指令",
+        "一次买断"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/dicta-2",
+      "firstSeen": "2026-12-09T14:36:49-08:00",
+      "analysis": {
+        "targetAudience": "整天口述写邮件、提案、笔记，又不愿把声音交给云端的 Mac 用户",
+        "useCases": [
+          "在任何 App 里按住 Option 口述落字",
+          "说 note: 把口述直接存成 Markdown 笔记",
+          "说 task: 触发 webhook 进待办系统",
+          "说 cita: 预填一个日历事件",
+          "90+ 语言 + 自定义词典修正专名"
+        ],
+        "designIntent": "作者常年口述工作，既受不了云端订阅的费用，也介意声音上传到别人服务器，西语与拉美口音识别还总出错，于是给自己做了一个纯本地、一次买断、不打扰视线的听写工具。",
+        "problemSolved": "云端听写要按月付费、声音离开本机、对小语种和口音识别不稳；而系统自带听写只能落字，没法把口述结果分流到笔记、日历或自己的系统里。Dicta 用本地 Whisper 加「咒语前缀」解决这两件事。",
+        "tags": [
+          "本地听写",
+          "隐私",
+          "Mac 效率",
+          "语音指令",
+          "一次买断"
+        ],
+        "score": 7,
+        "scoreReason": "本地 Whisper 加语音前缀路由是很实用的组合，一次买断对隐私敏感用户有吸引力，模型档位可选也照顾了不同机器。扣分在同类本地听写工具已经不少，差异主要在分发路由，且目前仅支持 Mac。",
+        "competitors": [
+          {
+            "name": "Superwhisper",
+            "url": "https://superwhisper.com/",
+            "comparison": "同为本地 Whisper 听写，模式与 AI 处理能力更全，但价格更高、配置也更重。"
+          },
+          {
+            "name": "Wispr Flow",
+            "url": "https://wisprflow.ai/",
+            "comparison": "体验流畅、跨平台，但走云端且按订阅收费，隐私叙事弱。"
+          },
+          {
+            "name": "macOS 听写",
+            "url": "https://www.apple.com/macos/",
+            "comparison": "系统自带免费，但无法把口述内容按前缀分流到笔记、日历或 webhook。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2026-12-25T04:07:16.860938+00:00",
+      "lastFeaturedDate": "2026-12-11",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
     }
   ],
-  "lastUpdated": "2026-12-10T04:07:36.933025+00:00",
+  "lastUpdated": "2026-12-11T04:07:16.860938+00:00",
   "totalProducts": 954
 }
