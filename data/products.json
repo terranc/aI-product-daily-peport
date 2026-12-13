@@ -60511,8 +60511,353 @@
     "featuredInWeekly": false,
     "lastFeaturedDate": "2026-12-12"
    }
+  },
+  {
+   "id": "producthunt.com/r/p/1348657",
+   "name": "Echoes 实时通话翻译",
+   "slug": "echoes",
+   "description": "打一通普通电话就能跨语言对话的实时翻译服务：对方无需装 App、无需账号，听到的是用你自己的声音说出的他的母语，支持 58 种语言、双方实时字幕，还能用键盘导航外语电话菜单。",
+   "url": "https://callechoes.com",
+   "homepage": "https://callechoes.com",
+   "type": "saas",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1348657_20261213120626.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "通话翻译",
+    "实时语音",
+    "跨语言沟通",
+    "旅行",
+    "声音克隆"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/echoes-4",
+   "firstSeen": "2026-12-11T15:43:21+00:00",
+   "analysis": {
+    "targetAudience": "要给出国旅行、跨境做生意或国外亲属打越洋电话的普通用户",
+    "useCases": [
+     "给外语国家的餐厅、酒店、诊所打电话预约",
+     "在国外看医生时和前台沟通挂号与症状",
+     "走完自动语音菜单（按 1 预约、按 2 查询）",
+     "跨语言的亲友日常通话",
+     "跨境售后、面试与房东沟通"
+    ],
+    "designIntent": "作者发现翻译 App 只在面对面时好用，真正要「打电话」时没人帮得上忙。他想让语言不再成为打电话的门槛，而且刻意保证接听方不用装任何东西——接到的就是一通普通来电。",
+    "problemSolved": "解决「必须会说对方语言才能打电话」的困境，把双向实时翻译接进原生电话链路；还保留「同传模式」让人声在译文下低音量并行，听得到对方的情绪与语气。",
+    "tags": [
+     "通话翻译",
+     "实时语音",
+     "跨语言沟通",
+     "旅行",
+     "声音克隆"
+    ],
+    "score": 9,
+    "scoreReason": "痛点真实且此前无人正经解决——电话是最难翻译的场景，因为对方完全不配合安装任何软件。完成度也高：自建双向翻译流、TURN 中继兜底、电话菜单处理、按分钟付费无订阅。扣分在通话被转译的内容隐私与延迟体验仍待验证。",
+    "competitors": [
+     {
+      "name": "Google 翻译",
+      "url": "https://translate.google.com",
+      "comparison": "免费且语言多，但只能面对面或输入文字，无法代你拨打对方的电话。"
+     },
+     {
+      "name": "Apple 电话实时翻译",
+      "url": "https://www.apple.com",
+      "comparison": "系统级集成、无额外费用，但目前只覆盖约五种语言，且要求两边都用 iPhone。"
+     },
+     {
+      "name": "Interpreter 类翻译 App",
+      "url": "https://apps.apple.com",
+      "comparison": "擅长面对面对话，缺少来电显示保持、自动语音菜单与跨网通话能力。"
+     }
+    ]
+   },
+   "cooldownExpiresAt": "2026-12-27T04:08:26.773216+00:00",
+   "metrics": {
+    "featuredInDaily": 1,
+    "featuredInWeekly": false,
+    "lastFeaturedDate": "2026-12-13"
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1355076",
+   "name": "Weaver 邮件事务助理",
+   "slug": "weaver",
+   "description": "把邮箱与消息里散落的往来聚成一件件「正在办的事」，主动告诉你谁在等你回复、哪些已经推进，并按你的语气起草回信，发送前必须由你确认。",
+   "url": "https://weaver.app",
+   "homepage": "https://weaver.app",
+   "type": "saas",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1355076_20261213120626.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "邮件助理",
+    "AI 代理",
+    "待办提取",
+    "多语言沟通",
+    "隐私可控"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/weaver-5",
+   "firstSeen": "2026-12-11T01:56:00+00:00",
+   "analysis": {
+    "targetAudience": "每天被上百封邮件与消息淹没的创业者、销售、招聘和自由职业者",
+    "useCases": [
+     "早晨打开就看到「今天谁在等我」的进展简报",
+     "把邮件里的请求自动变成带截止日的待办并自动勾掉已完成",
+     "用你惯用的语气起草回复，你只负责点发送",
+     "收英文邮件用中文读完，再用对方的语言回",
+     "设置「每周一 8 点告诉我有哪些事在等我」的常驻规则"
+    ],
+    "designIntent": "作者认为写回信早就不难，难的是记住哪些线还开着、谁在等谁、上周之后有什么变化。他想让每天开机第一眼看到的是行动项而不是消息列表，于是把产品做成「事」而不是「收件箱」。",
+    "problemSolved": "消除漏回、忘跟进、重复写同类回信的隐性消耗；把散落在 Gmail、Outlook、Slack 里的上下文连成一条有阶段感的事务线，跨语言沟通也不再是障碍。",
+    "tags": [
+     "邮件助理",
+     "AI 代理",
+     "待办提取",
+     "多语言沟通",
+     "隐私可控"
+    ],
+    "score": 9,
+    "scoreReason": "以「事」为单位重组邮件，比又一个智能收件箱更贴近真实工作方式；把记忆做成可读可改可导出的「记忆页」、敏感动作默认等审批，信任设计明显比同类成熟。风险在于深度接入 Gmail/Outlook 后的权限审查，以及与大厂原生助理正面竞争。",
+    "competitors": [
+     {
+      "name": "Superhuman",
+      "url": "https://superhuman.com",
+      "comparison": "速度与键盘流一流，但核心仍是「更快读信写信」，不主动推进事务。"
+     },
+     {
+      "name": "Shortwave",
+      "url": "https://www.shortwave.com",
+      "comparison": "AI 搜索与摘要强，偏重收件箱内的检索，缺少跨周跟踪一件事的阶段。"
+     },
+     {
+      "name": "Fyxer AI",
+      "url": "https://www.fyxer.com",
+      "comparison": "自动分类与代写回信做得早，但审批链路与可解释记忆不如 Weaver 透明。"
+     }
+    ]
+   },
+   "cooldownExpiresAt": "2026-12-27T04:08:26.773216+00:00",
+   "metrics": {
+    "featuredInDaily": 1,
+    "featuredInWeekly": false,
+    "lastFeaturedDate": "2026-12-13"
+   }
+  },
+  {
+   "id": "unshut.org",
+   "name": "Unshut 离线问答",
+   "slug": "unshut",
+   "description": "断网也能用嘴提问的离线知识库：把全部英文维基百科（3250 万段）装进手机，按语义找到真正回答你的那一段，附来源与日期，不生成、不编造。",
+   "url": "https://unshut.org",
+   "homepage": "https://unshut.org",
+   "type": "app",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/unshut.org_20261213120626.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "离线 AI",
+    "语义检索",
+    "应急知识",
+    "隐私优先",
+    "端侧模型"
+   ],
+   "sourceChannels": [
+    "hackernews"
+   ],
+   "sourceUrl": "https://news.ycombinator.com/item?id=50872111",
+   "firstSeen": "2026-12-13T02:04:50+00:00",
+   "analysis": {
+    "targetAudience": "常在野外、灾害多发地区活动，或单纯在意隐私与断网可用性的普通用户和家庭",
+    "useCases": [
+     "停电断网时查急救：止血、误吞电池、中风征兆",
+     "山里没信号时查净水、生火、失温处置",
+     "把孩子问不完的「为什么」交给本地百科回答",
+     "把自己家的说明书、笔记做成可提问的私有库",
+     "给本地 AI 代理提供不花钱的离线检索层"
+    ],
+    "designIntent": "作者在加拿大安大略北部做这个项目，认定「知识不该依赖网络通不通」。他自研了一套压缩索引和两个能在手机上跑的小模型，目标是让一台普通手机装下一整座图书馆，并在约一秒内给出有出处的那一段。",
+    "problemSolved": "断网时搜索引擎彻底失效，而在线 AI 又会一本正经编造答案。Unshut 只返回真实存在的段落，并标注来源、许可与日期；生死攸关的问题会先弹出「立即求助」卡片。",
+    "tags": [
+     "离线 AI",
+     "语义检索",
+     "应急知识",
+     "隐私优先",
+     "端侧模型"
+    ],
+    "score": 8,
+    "scoreReason": "技术含金量高——同尺寸索引在标准检索基准上优于 Google ScaNN，且真的在飞行模式手机里跑起来了。定位也聪明：把「应急」放在「离线」之前，情绪价值与刚需兼备。扣分在 9.7GB 全库下载、来源仅英文、语音仍为 beta。",
+    "competitors": [
+     {
+      "name": "Kiwix",
+      "url": "https://www.kiwix.org",
+      "comparison": "离线维基的事实标准，但只能按标题检索文章，你得自己从整页里找答案。"
+     },
+     {
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai",
+      "comparison": "答案式搜索体验顺滑，但完全依赖联网，且答案经过生成存在幻觉风险。"
+     },
+     {
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com",
+      "comparison": "离线不可用；即使在线也是生成式回答，无法保证与原始出处逐句对应。"
+     }
+    ]
+   },
+   "cooldownExpiresAt": "2026-12-27T04:08:26.773216+00:00",
+   "metrics": {
+    "featuredInDaily": 1,
+    "featuredInWeekly": false,
+    "lastFeaturedDate": "2026-12-13"
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1350740",
+   "name": "Pocket Clear 极简记账",
+   "slug": "pocket-clear",
+   "description": "两下点完一笔账的极简记账 App，靠手机本地 AI 读银行短信、收据和 Apple Pay 记录自动入账，不连银行、无广告、数据默认不出手机。",
+   "url": "https://pocketclear.app",
+   "homepage": "https://pocketclear.app",
+   "type": "app",
+   "appStoreName": "Pocket Clear: Expense Tracker",
+   "appStoreUrl": "https://apps.apple.com/us/app/pocket-clear-expense-tracker/id6757503402",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1350740_20261213120626.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "记账",
+    "端侧 AI",
+    "隐私",
+    "自动记账",
+    "情侣共账"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/pocket-clear-2",
+   "firstSeen": "2026-12-08T18:38:47+00:00",
+   "analysis": {
+    "targetAudience": "想记账但受不了手动录入和银行授权的普通个人与情侣",
+    "useCases": [
+     "每天两下记录现金与刷卡开销",
+     "把银行扣款短信分享进去自动变成一笔支出",
+     "拍一张收据照片自动入账",
+     "直接问「这个月吃饭花了多少」并从自己的账本算答案",
+     "情侣共享一份账，各记各的又都看得见"
+    ],
+    "designIntent": "主流记账 App 要么强制连接银行账户，要么靠广告变现。作者想在「5 秒记一笔」与「完全不碰你的银行凭据」之间找到平衡，于是把解析工作交给手机自带的端侧模型，让输入成本无限接近于零。",
+    "problemSolved": "记账失败的第一原因是录入摩擦，第二是隐私顾虑。端侧 Apple Intelligence / Gemini Nano 就地解析短信与收据，既省掉手动输入，也不必把财务数据交给任何 AI 厂商。",
+    "tags": [
+     "记账",
+     "端侧 AI",
+     "隐私",
+     "自动记账",
+     "情侣共账"
+    ],
+    "score": 8,
+    "scoreReason": "把端侧 AI 用在最实在的地方——读短信、读收据，而不是做一个能聊天的记账助手。「不连银行 + 零广告 + 数据留在手机」构成清晰差异化，且已有 4.9 分评分与上万下载验证。扣分在功能相对基础，复杂理财与多币种需求会外流到专业工具。",
+    "competitors": [
+     {
+      "name": "YNAB",
+      "url": "https://www.ynab.com",
+      "comparison": "预算方法论成熟，但订阅贵、需连接银行，学习曲线陡。"
+     },
+     {
+      "name": "MoneyWiz",
+      "url": "https://www.wiz.money",
+      "comparison": "多账户多币种能力强，偏重度用户，手动录入负担不小。"
+     },
+     {
+      "name": "随手记",
+      "url": "https://www.sui.com",
+      "comparison": "中文记账习惯适配好，但广告与理财产品推荐多，隐私感弱。"
+     }
+    ]
+   },
+   "cooldownExpiresAt": "2026-12-27T04:08:26.773216+00:00",
+   "metrics": {
+    "featuredInDaily": 1,
+    "featuredInWeekly": false,
+    "lastFeaturedDate": "2026-12-13"
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1343842",
+   "name": "Wenya 聊天内约时间",
+   "slug": "wenya",
+   "description": "在聊天窗口里直接把时间定下来的排期助手：用自带键盘在 WhatsApp、iMessage、Telegram 里发可选时段，或让 AI 助手 Wendy 帮你找共同空闲；对方不用装 App，也永远看不到你的日历。",
+   "url": "https://wenyawanna.ai",
+   "homepage": "https://wenyawanna.ai",
+   "type": "app",
+   "appStoreName": "Meeting Scheduling: Wenya",
+   "appStoreUrl": "https://apps.apple.com/us/app/meeting-scheduling-wenya/id6760712684",
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1343842_20261213120626.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "日程安排",
+    "AI 助手",
+    "即时通讯",
+    "时区换算",
+    "隐私"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/wenya",
+   "firstSeen": "2026-12-04T18:36:53+00:00",
+   "analysis": {
+    "targetAudience": "跨时区工作的自由职业者、招聘、教练，以及常常负责张罗聚会的组织者",
+    "useCases": [
+     "在 Telegram、iMessage 里直接发三个可选时间让对方点一个",
+     "把 wenya.link/@you 放进邮件签名，让别人自助预约你能给的时段",
+     "对 Wendy 说「下周和 Priya 找 30 分钟」自动查空并发出邀请",
+     "组织跑团、饭局用一条链接收集大家的时间",
+     "跨时区会议自动换算成每个人自己的本地时间"
+    ],
+    "designIntent": "创始人认为开会最难的不是开会，而是定时间——一句「你什么时候有空」能滚成十几条消息加两个时区。她想让排期回到对话一开始的地方，而不是把人拉去另一个排期网站。",
+    "problemSolved": "消除多轮约时间的拉扯、时区换算错误和「要不要发日历邀请」的犹豫；对方不下载 App 也能确认，而你只分享可选时段、不暴露日历内容。",
+    "tags": [
+     "日程安排",
+     "AI 助手",
+     "即时通讯",
+     "时区换算",
+     "隐私"
+    ],
+    "score": 7,
+    "scoreReason": "三个入口（聊天键盘、预约链接、AI 助手 Wendy）覆盖了约时间的三种真实起点，「对方不用装 App」这个设计真正解决摩擦。但排期赛道极其拥挤，功能容易被 Calendly 一类产品复制，AI 在这里只是辅助而非壁垒。",
+    "competitors": [
+     {
+      "name": "Calendly",
+      "url": "https://calendly.com",
+      "comparison": "预约链接的行业标准，但流程要把人引出聊天去网页选时段，观感偏商务。"
+     },
+     {
+      "name": "Cal.com",
+      "url": "https://cal.com",
+      "comparison": "开源可自托管、灵活度高，配置成本也高，普通用户上手门槛大。"
+     },
+     {
+      "name": "Clockwise",
+      "url": "https://www.getclockwise.com",
+      "comparison": "擅长团队日历自动腾挪，面向企业统一管理，不适合私人对话里的随手约。"
+     }
+    ]
+   },
+   "cooldownExpiresAt": "2026-12-27T04:08:26.773216+00:00",
+   "metrics": {
+    "featuredInDaily": 1,
+    "featuredInWeekly": false,
+    "lastFeaturedDate": "2026-12-13"
+   }
   }
  ],
- "lastUpdated": "2026-12-12T04:18:27.447905+00:00",
- "totalProducts": 964
+ "lastUpdated": "2026-12-13T04:08:26.773216+00:00",
+ "totalProducts": 969
 }
