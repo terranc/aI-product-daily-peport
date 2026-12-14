@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T04:21:41.076962+00:00",
+  "productCount": 1,
+  "type": "weekly",
+  "sourceDailyReport": {
+    "date": "2026-11-27",
+    "detailHref": "products/scolast.html"
+  },
+  "products": [
+    {
+      "id": "scolast.com",
+      "name": "Scolast AI 导师",
+      "slug": "scolast",
+      "description": "一个按「掌握式学习」逻辑运作的 AI 一对一导师：先诊断你真实水平，再教到你真正答对才推进，可自定义任何学科主题。",
+      "url": "https://scolast.com",
+      "homepage": "https://scolast.com",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/scolast.com_1795752220.webp",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 教育",
+        "一对一辅导",
+        "掌握式学习",
+        "自学工具"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50661473",
+      "firstSeen": "2026-11-27T00:43:12Z",
+      "analysis": {
+        "targetAudience": "想系统自学硬技能（物理、编程、语言、备考）但苦于没有人盯着进度、看完就忘的自学者。",
+        "useCases": [
+          "用「先测后教」的方式学一门新语言，直到能读懂原文报纸",
+          "备考有机化学等考试，按错题缺口反复补练",
+          "从零学编译器/机器学习等硬核主题，写完后立即批改",
+          "在读文章时选中难句，侧栏弹出即时解释而不打断思路",
+          "随时生成针对当前弱点的练习卷并自动判分"
+        ],
+        "designIntent": "作者本人用 Claude 学物理时发现聊天机器人只会「给答案、给得快、很顺耳」，学完什么也没留下。于是他把教育学里 Bloom 的 2 sigma 问题（一对一辅导能让学生超越 98% 的同学）搬进产品：保留大模型的智力，但把交互改成必须自己动笔、必须答对才推进。",
+        "problemSolved": "解决在线学习「假学习」——看视频、问聊天机器人都觉得懂了，动手时一片空白。它用掌握式学习把「懂了的错觉」变成可验证的通过门槛，同时把一对一辅导的成本压到每小时不到 1 美元。",
+        "tags": [
+          "AI 教育",
+          "掌握式学习",
+          "自学",
+          "一对一辅导"
+        ],
+        "score": 9,
+        "scoreReason": "【深度调研亮点】① 把教育学文献当产品说明书：官网直接引用 Bloom 1984《The 2 sigma problem》与其博士生 Anania、Burke 的三组随机分配实验（30 人普通班 / 30 人掌握学习班 / 一对一家教）——掌握班领先 1 个标准差、家教领先 2 个，约九成家教学生达到普通班前 20% 的水平。② 教学法真的落到交互里：诊断题定级→逐题批改→只从错的哪一步继续。示例课（scolast.com/sample，31 节的相对论与量子力学大纲）里能看出它会揪出「两边同除 t 丢解」这类真实代数习惯问题，再顺势把伽利略斜坡、牛顿求瞬时速度、伯克利对无穷小的诘难串进同一节课，并明确拒绝直接给第一题答案。③ 侧边即时解释器是把 Claude 用成学习工具的体验补丁：划选任意一句就在页边出小抄，不打断主线——这正是作者做它的直接动因。④ 定价彻底反订阅：官网 /pricing 明码标 Claude Opus 5.5 原价 $4/$20 每百万 token + 10%、联网检索 $0.01/次，典型一小时 $0.70–$1.87、$3 起步额度、$10 起充，作者在 HN 承诺不静默换成更便宜模型。⑤ 作者可查：HN 账号 PavleMiha（2014 年注册、200 karma）此前做过 MLGarden（可视化训练神经网络的玩具）与 GraphsWithStraightLines.com，并在 substack 写数学与对齐话题，是「先自己学、再把自己的学习工具做出来」的独立开发者路径。⑥ 基础设施与隐私已补齐：12-09 更新的 privacy 页列明 Anthropic/Stripe/Resend/PostHog(EU)/Cloudflare/Railway，不卖数据、无广告、可一键删号；同页暴露出它已在 Reddit 投广告并回传转化。扣分在三点：HN 首发仅 1 分 0 评论、社区讨论近乎为零；界面英文单语；效果本身没有任何自测数据，2σ 是人类家教的结论，不能直接搬到 AI 上。",
+        "competitors": [
+          {
+            "name": "ChatGPT Study Mode",
+            "url": "https://chatgpt.com",
+            "comparison": "随订阅在 Free/Go/Plus 各档免费提供，会用提问和提示引导，但仍住在聊天流里、没有「不解对就不推进」的硬门槛，也不会把每道错题当作下一次教学起点。"
+          },
+          {
+            "name": "Khanmigo",
+            "url": "https://www.khanmigo.ai",
+            "comparison": "同样以掌握学习为底子，但内容绑定可汗学院既有 K-12 课程与练习（家长/教师后台、约 $4/月），不能自由开任意科目；Scolast 是无内容库、按量付费的纯家教。"
+          },
+          {
+            "name": "Bloom（bloomtutor.app）",
+            "url": "https://bloomtutor.app",
+            "comparison": "可按主题生成大纲逐课上课、也支持上传自有教材，风格接近；差异在 Scolast 把「批改—纠错—再测」的掌握门槛当硬约束，并把定价做成模型成本 +10% 的按量计费，而非额度+订阅。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2026-12-11T04:08:03.134629+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-14",
+        "featuredInWeekly": true
+      },
+      "sourceDailyReport": {
+        "date": "2026-11-27",
+        "detailHref": "products/scolast.html"
+      },
+      "weeklyDeepDive": {
+        "growthData": "1) 规模数据官方未披露：无用户量、营收或留存数字。2) 发布路径可核实：11-27 以 Show HN 首发（1 分、0 评论），当天起被 tolsai、gptonline、ai-today、gptzone、wiretensors、radyz、tokenfm 等七家以上 AI 工具目录/资讯站收录，属「发布即被聚合站抓取」而非自然扩散。3) 已开始付费获客：12-09 更新的 privacy 页写明在 Reddit 投广告并回传「广告点击→注册」的转化。4) 已有二次渠道：privacy 页提到存在 iPhone/iPad 客户端（App Store 按名检索暂无公开条目，判断为尚未上架或上架名不同）。5) 资金与定价：模型原价 +10%，$3 起步额度按作者原话「预算用完为止」，自筹、无融资披露。",
+        "communityActivity": "声量低但真实：HN 帖子 1 分 0 评论（11-27 至今）；Reddit 未检索到有效讨论；未见 Product Hunt 发布。可见反馈集中在官网三条证言（物理学者「45 分钟后真的累，学习本来就难」、微积分用户「它抓到我理解里的严重缺陷并从缺口重建」、法语学习者「像一位不怕被我烦死的家教」），以及 legit.show 的自动化生产就绪基准 76/100（其中 Privacy 因当时无隐私政策被记 0，官网 12-09 已补）。缺少任何独立的学习效果验证——ai-today 的评测也点明这一点。",
+        "updateFrequency": "单人高频小步迭代，无公开 changelog/版本号（/changelog、/updates 均 404）：发布两周内补了 /privacy（12-09）与 /pricing 明细页；首页示例科目从物理扩到机器学习、葡萄牙语、拖延、烹饪，并上线 31 节相对论与量子力学的完整示例课；作者在 HN 说仍在打磨导师语气（Feynman 式的「为什么」与背后实验）。",
+        "marketPosition": "夹在两端中间：一端是平台级免费能力（ChatGPT Study Mode 随订阅免费、Gemini Guided Learning、Claude for Education），另一端是课程绑定型产品（Khanmigo 约 $4/月、只覆盖可汗既有 K-12 内容）。Scolast 选的是「不绑课程、按量付费的纯家教」：任意主题都能开，价格锚在模型成本——官网 /pricing 明码标 Claude Opus 5.5 的 $4（输入）/$20（输出）每百万 token 加价 10%、联网检索 $0.01/次，典型一小时 $0.70–$1.87，比人类家教低一到两个量级，也比 $20/月订阅更贴合「集中突击一个科目」的用法。风险是大厂把 Study Mode 做进免费层后，可替代性会快速上升。",
+        "differentiation": "1) 掌握门槛是硬约束：不解对不推进；示例课里它拒绝直接给第一题答案，而是引导学生用第二题自己的推导反推出结论。\n2) 边注解释器专治「打断主线」：划选一句即出小抄，学习流不中断。\n3) 定价去订阅化：模型成本 +10% 明码标价、承诺不静默降级，对怕被套订阅的自学者是明确的信任设计。",
+        "risksAndChallenges": "1) 效果无测量：2σ 出自人类家教实验，作者未发布任何自有数据，一旦被追问会落到学术诚信上。\n2) 社区声量近乎为零，增长依赖付费投放与目录站流量。\n3) 单模型强绑定 Claude Opus 5.5，上游涨价或限流会直接传导到单价。\n4) PostHog 会话录制 + Reddit 广告转化回传，对「学习数据敏感」的用户是心理门槛。\n5) 界面英文单语，挡住华语与其它语种自学者。",
+        "outlook": "短期看两件事：iOS 端能否正式上架并带来复访留存；作者申请的 OpenAI 订阅互通计划是否获批——若能接进用户已有的 ChatGPT/Claude 订阅，按量付费最大的摩擦力（再充一笔钱）就消失，获客模型会变。中期看平台动作：ChatGPT Study Mode 一旦补齐「强制作答 + 掌握判定」，Scolast 的差异化就会退回到定价与交互细节，那时它需要靠效果数据来立住「真的学得会」这个唯一卖点。"
+      }
+    }
+  ]
+}

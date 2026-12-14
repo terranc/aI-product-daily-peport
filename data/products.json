@@ -55363,8 +55363,8 @@
       "cooldownExpiresAt": "2026-12-11T04:08:03.134629+00:00",
       "metrics": {
         "featuredInDaily": 1,
-        "lastFeaturedDate": "2026-11-27",
-        "featuredInWeekly": false
+        "lastFeaturedDate": "2026-12-14",
+        "featuredInWeekly": true
       }
     },
     {
@@ -61198,6 +61198,6 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-14T04:08:54.974359+00:00",
+  "lastUpdated": "2026-12-14T04:21:41.077490+00:00",
   "totalProducts": 974
 }
