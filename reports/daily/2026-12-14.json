@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T04:08:54.974359+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1348986",
+      "name": "LocalBrief 离线 AI 会议记录",
+      "slug": "localbrief",
+      "description": "把整条会议 AI 链路搬回自己设备的记录工作室：Mac 上原生双轨录音（麦克风与系统混音分开），不往 Zoom、Meet、Teams 里塞机器人；iPhone 可锁屏录音、用双麦克风做左右声道分离。SenseVoice 本地转写，llama.cpp 在 Metal GPU 上跑本地大模型出会议纪要、关键决策与行动项，还能跨所有历史会议提问并给出带时间戳的引用。0 字节上传、免账号、飞行模式可用，一次买断。",
+      "url": "https://localbrief.codecocoa.com/",
+      "homepage": "https://localbrief.codecocoa.com/",
+      "type": "app",
+      "appStoreName": "LocalBrief: Offline AI Notes",
+      "appStoreUrl": "https://apps.apple.com/us/app/localbrief-offline-ai-notes/id6843663380",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1348986_20261214120743.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "会议记录",
+        "本地离线",
+        "隐私保护",
+        "语音转写",
+        "效率工具"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/r/p/1348986?app_id=339",
+      "firstSeen": "2026-12-08T02:13:44+00:00",
+      "analysis": {
+        "targetAudience": "要处理保密会议、客户访谈与课程录音，却不愿把音频交给云端的职场人、顾问与自由职业者",
+        "useCases": [
+          "跨 Zoom / Meet / Teams 的会议自动记录并生成纪要",
+          "客户访谈、用户调研的转写与行动项提取",
+          "iPhone 锁屏记录线下面试、双人对话（双麦克风分轨）",
+          "跨全部历史会议提问，答案带时间戳引用",
+          "把录音一键导出成 A4 PDF 或 Markdown 发给同事"
+        ],
+        "designIntent": "作者做了十多年独立开发，痛点很具体：会议机器人硬闯会议、AI 订阅每月二十美元、录音非要上传云端。他想证明「录音这件事可以完全发生在自己的芯片上」，于是把转写、纪要生成、跨会检索全部压进 Apple Silicon 的本地算力。",
+        "problemSolved": "解决隐私敏感场景根本不敢用云端会议 AI 的问题——0 字节上传、无需账号、飞行模式也能跑；顺带解决会议机器人扰人和月费负担，改成一次性买断。",
+        "tags": [
+          "会议记录",
+          "本地离线",
+          "隐私保护",
+          "语音转写",
+          "效率工具"
+        ],
+        "score": 9,
+        "scoreReason": "少见的把会议 AI 做成本地全链路闭环：双轨录音 → 本地转写 → 本地大模型纪要 → 跨会离线检索 → PDF 导出，隐私叙事站得住，买断定价对个人用户友好。扣分在只覆盖 Apple 生态，且离线转写在嘈杂音频上的准确率仍取决于机型与模型选择。",
+        "competitors": [
+          {
+            "name": "Granola",
+            "url": "https://granola.ai",
+            "comparison": "同样擅长会议纪要与结构化笔记，体验成熟，但依赖云端处理与订阅制，保密场景不适用。"
+          },
+          {
+            "name": "Otter.ai",
+            "url": "https://otter.ai",
+            "comparison": "转写与说话人分离更成熟、支持团队协作，但以云端为主、免费额度有限，音频必须上传。"
+          },
+          {
+            "name": "Apple 语音备忘录",
+            "url": "https://www.apple.com",
+            "comparison": "免费且完全本地，但只给出原始转写，没有纪要模板、行动项和跨会议检索。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1357662",
+      "name": "LittlePost 语音明信片",
+      "slug": "littlepost",
+      "description": "对着手机说一句「把这张照片寄给我妈，就说周末回家」，AI 就把话写成卡片、把 4×6 照片明信片打印并 First-Class 寄出。背面印一个二维码，家人扫码就能听到你的语音留言或看你拍的视频，不需要装 App。每张 3 美元，无订阅；不知道地址可以让对方点链接自己填。",
+      "url": "https://littlepost.app/",
+      "homepage": "https://littlepost.app/",
+      "type": "app",
+      "appStoreName": "LittlePost: Photo Postcards",
+      "appStoreUrl": "https://apps.apple.com/us/app/littlepost-photo-postcards/id6826655538",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1357662_20261214120752.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "实体明信片",
+        "语音留言",
+        "家庭记录",
+        "AI 文案",
+        "照片打印"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/r/p/1357662?app_id=339",
+      "firstSeen": "2026-12-12T13:58:34+00:00",
+      "analysis": {
+        "targetAudience": "想给父母、长辈寄实体照片但嫌传统明信片 App 太笨重的年轻家庭，尤其是刚有孩子的父母",
+        "useCases": [
+          "把孩子的近照变成明信片寄给外地的爷爷奶奶",
+          "旅行途中寄一张带语音留言的实景卡片回家",
+          "节日问候：照片 + 二维码语音 + 手写感文案",
+          "给不会用智能手机的长辈寄「能听到声音」的照片",
+          "让对方扫码自己补地址，免去要地址的尴尬"
+        ],
+        "designIntent": "作者在数字照片行业做了十二年，当爸爸后想让家人收到能贴在冰箱上的实体照片，却发现旧明信片 App 早已荒废、臃肿难用。于是做了「只用说话就能寄出」的版本，并把 AI 限定在写文案这一环，明确不让任何聊天机器人接触用户照片。",
+        "problemSolved": "解决「照片都在手机里、家人看不到」的情感落差，把数字照片变成能拿在手上的邮件；二维码语音解决了实体卡片写不下、又想让长辈听见声音的问题。",
+        "tags": [
+          "实体明信片",
+          "语音留言",
+          "家庭记录",
+          "AI 文案",
+          "照片打印"
+        ],
+        "score": 8,
+        "scoreReason": "切口极窄但情感价值强：AI 只负责把你随口说的话变成得体文案，重活交给打印与邮政，产品逻辑干净。二维码语音留言是真正拉开差距的细节。扣分在单张 3 美元的定价偏高、且只能覆盖美国邮寄场景。",
+        "competitors": [
+          {
+            "name": "Touchnote",
+            "url": "https://www.touchnote.com",
+            "comparison": "老牌手机寄明信片服务，覆盖国家多、价格更低，但纯手动排版，没有语音层与 AI 代写。"
+          },
+          {
+            "name": "Postcard App 类工具",
+            "url": "https://www.producthunt.com/products/littlepost/alternatives",
+            "comparison": "HolidayPost、SmilePostcards 等同样能寄自拍明信片，但都停留在「选图填字」，缺少语音二维码与对话式下单。"
+          },
+          {
+            "name": "ChatGPT 代写 + 传统印刷",
+            "url": "https://chatgpt.com",
+            "comparison": "能免费生成祝福文案，但寄送、地址收集、语音链接全要自己另外搞定，不构成完整体验。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tryponter.com",
+      "name": "Ponter Mac 原生 AI 助手",
+      "slug": "ponter",
+      "description": "常驻在 macOS 所有窗口之上的 AI 助手浮层：按住 ⌘⌥ 点屏幕上的任何内容就能提问，它通过系统辅助功能 API 读懂你正在看的文档、代码、图表或设计稿，不用复制粘贴。它自己不带模型，直接接你已有的 Claude Code、Codex，或 Ollama、LM Studio 里的本地模型；还附带屏幕便签、划词聚焦、朗读文档和带终端的临时代码草稿本。一次买断 10 英镑起。",
+      "url": "https://tryponter.com/",
+      "homepage": "https://tryponter.com/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/tryponter.com_20261214120800.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "桌面助手",
+        "屏幕理解",
+        "本地模型",
+        "macOS",
+        "买断制"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50882383",
+      "firstSeen": "2026-12-13T22:41:12+00:00",
+      "analysis": {
+        "targetAudience": "手上已有 Claude Code、Codex 或本地模型，但苦于每次都要复制粘贴上下文的 Mac 重度用户",
+        "useCases": [
+          "看论文、报告时直接框选一段问「这句什么意思」",
+          "对着设计稿或图表问具体某一处的问题",
+          "让助手搜本机文档与网页并把来源列成链接",
+          "把随手便签升级成笔记本，让助手读你的笔记",
+          "开一个临时代码草稿本，让代理写代码并运行"
+        ],
+        "designIntent": "作者的判断是：真正的瓶颈不是模型不够强，而是模型看不到你屏幕上正在发生什么。所以 Ponter 不做新模型，只做「把上下文送对」这一层——常驻浮层 + 辅助功能读取 + 与你已有的代理对接。",
+        "problemSolved": "解决 AI 助手与工作现场割裂的问题：不用切换窗口、不用截图粘贴，问题天然带着上下文；也避免了再买一份模型订阅，直接复用用户已有的额度或本地模型。",
+        "tags": [
+          "桌面助手",
+          "屏幕理解",
+          "本地模型",
+          "macOS",
+          "买断制"
+        ],
+        "score": 8,
+        "scoreReason": "选对了层次——不卷模型而卷上下文供给，恰好是桌面 AI 助手最缺的一环；复用 Claude Code / Codex / 本地模型的方案省钱且灵活，买断定价也克制。扣分在只支持 Apple Silicon + macOS 15，且需要用户自己先把代理跑通，门槛不低。",
+        "competitors": [
+          {
+            "name": "Raycast AI",
+            "url": "https://www.raycast.com",
+            "comparison": "同为 Mac 上的快捷 AI 入口、生态成熟，但以启动器为中心，屏幕内容上下文能力弱，且需订阅。"
+          },
+          {
+            "name": "ChatGPT macOS 客户端",
+            "url": "https://chatgpt.com",
+            "comparison": "系统级快捷键读屏、免费用户也能用，但绑定 OpenAI 模型，无法接自己的代理或本地模型。"
+          },
+          {
+            "name": "Claude Desktop",
+            "url": "https://claude.ai",
+            "comparison": "写作与长文能力更强，但作为独立窗口运行，读不到其他 App 的实时上下文。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1346463",
+      "name": "Floodlight 本地语义文件搜索",
+      "slug": "floodlight",
+      "description": "挑一个文件夹，用「湖边的红色独木舟」「周三拍的白板」「那份押金条款」这样的描述找文件：照片、截图、PDF、文档、音频、视频都在本机建索引，PDF 直接打开到命中的那一页，音视频直接跳到对应时间点。模型与索引全在本地，不联网不上传，免费（非商业用途）。",
+      "url": "https://www.floodlight.pro/",
+      "homepage": "https://www.floodlight.pro/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1346463_20261214120808.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "本地搜索",
+        "语义检索",
+        "隐私保护",
+        "照片管理",
+        "离线"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/r/p/1346463?app_id=339",
+      "firstSeen": "2026-12-06T19:31:19+00:00",
+      "analysis": {
+        "targetAudience": "硬盘里堆着几万张照片、扫描件和录音，只记得内容记不住文件名的普通用户与内容工作者",
+        "useCases": [
+          "凭画面描述找几年前的照片（“红 canoe by the lake”）",
+          "在几百页扫描 PDF 里定位到含某句话的那一页",
+          "在访谈录音、播客里直接跳到提到某事的时间点",
+          "给本地 AI 代理提供个人文件的语义上下文（MCP）",
+          "整理下载目录里一堆 scan_0034.pdf 这类无语义文件名"
+        ],
+        "designIntent": "作者觉得 Spotlight 只能按文件名和元数据找东西，而现在的小模型足够在本地理解图像与文本语义。于是做一个只干一件事的搜索框：不启动应用、不做片段预览，就是「描述它，打开它」。",
+        "problemSolved": "解决「文件明明在本地，却因为想不起名字而搜不到」的老问题，把语义检索从云端搬到本机，同时避开把私人照片上传给第三方服务的隐私风险。",
+        "tags": [
+          "本地搜索",
+          "语义检索",
+          "隐私保护",
+          "照片管理",
+          "离线"
+        ],
+        "score": 7,
+        "scoreReason": "需求真实、定位干净（只做文件搜索，不抢 Spotlight 的启动器角色），本地索引 + 精确到页/时间点的定位是硬功能。扣分在仍是 Beta、文件夹变更需手动重建索引，非商业许可对自媒体和小团队使用有约束。",
+        "competitors": [
+          {
+            "name": "Spotlight",
+            "url": "https://support.apple.com",
+            "comparison": "系统自带、零配置、快，但只认文件名与元数据，无法按画面内容或语义描述检索。"
+          },
+          {
+            "name": "Raycast",
+            "url": "https://www.raycast.com",
+            "comparison": "作为启动器体验极佳、扩展多，但文件搜索仍基于名称与路径，缺少跨音视频的语义定位。"
+          },
+          {
+            "name": "Apple 照片「可视化查询」",
+            "url": "https://www.apple.com",
+            "comparison": "在照片 App 内可直接按内容搜图，但范围只限照片库，覆盖不到 PDF、文档与音视频。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1357136",
+      "name": "Free AI Mastering 浏览器母带",
+      "slug": "free-ai-mastering",
+      "description": "把混音拖进浏览器就能出母带：先测响度、真峰值、频谱与低频立体声，再自动做 EQ、胶合压缩、立体声整理与真峰值限幅，每一步都给出 dB 与 Hz 的数字，前后可以同音量 A/B。引擎跑在本地标签页里，音频不上传，首次加载后可离线使用；母带与试听不限次，注册后每天免费下载 2 首。",
+      "url": "https://www.freeaimastering.com/",
+      "homepage": "https://www.freeaimastering.com/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1357136_20261214120817.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "母带处理",
+        "音乐制作",
+        "浏览器本地",
+        "隐私保护",
+        "独立音乐人"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/r/p/1357136?app_id=339",
+      "firstSeen": "2026-12-12T06:51:14+00:00",
+      "analysis": {
+        "targetAudience": "预算有限又不愿把未发行作品上传到别人服务器的独立音乐人、卧室制作人和播客作者",
+        "useCases": [
+          "给未发行的单曲做一版能上架流媒体的母带",
+          "把播客音量规范到 −16 LUFS 的平台标准",
+          "整张 EP 批量处理，保持曲目间响度一致",
+          "上架前按 DistroKid / TuneCore / CD Baby 规格做文件检查",
+          "拿报告学母带：看清每个 EQ 与限幅决策的数值"
+        ],
+        "designIntent": "作者认为在线母带最大的问题不是效果，而是「上传一首没发行的歌，换回一个看不出做了什么的结果」。所以他反过来做：处理留在浏览器里，所有决策用数字摊开，引擎开源到可以逐位复核。",
+        "problemSolved": "解决独立音乐人「不敢上传未发行作品」与「不知道 AI 对自己的歌做了什么」的双重不信任，同时把母带成本从每次几美元压到免费两首/天。",
+        "tags": [
+          "母带处理",
+          "音乐制作",
+          "浏览器本地",
+          "隐私保护",
+          "独立音乐人"
+        ],
+        "score": 8,
+        "scoreReason": "在已经很拥挤的 AI 母带赛道里用「不上传 + 全透明 + 引擎开源」三件事做出差异化，实测数据（响度误差、真峰值、处理耗时）都公开可查，可信度远高于同类黑箱服务。扣分在本质是规则型专家系统而非学习型模型，对特殊风格的处理仍不如人耳工程师。",
+        "competitors": [
+          {
+            "name": "LANDR",
+            "url": "https://www.landr.com",
+            "comparison": "最知名的 AI 母带服务，风格选项与成品质感成熟，但需上传音频、按曲付费或订阅。"
+          },
+          {
+            "name": "eMastered",
+            "url": "https://emastered.com",
+            "comparison": "界面友好、带参考曲目匹配，同样以云端处理为主，免费额度只给试听。"
+          },
+          {
+            "name": "Matchering 2.0",
+            "url": "https://github.com/sergree/matchering",
+            "comparison": "开源免费的参考曲匹配母带，可本地跑，但需要命令行环境，且缺少报告与上架规格检查。"
+          }
+        ]
+      }
+    }
+  ]
+}
