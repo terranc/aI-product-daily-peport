@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T04:09:32.258323+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1343047",
+      "name": "own.page 2.0",
+      "slug": "ownpage-2",
+      "description": "粘贴一条社交媒体、Linktree 或现有主页链接，AI 就会读你的内容与视觉风格，一分钟内生成一组 Bento 网格风格的 Link-in-bio 个人主页并给出三套个性化设计；之后还能把页面接到 ChatGPT / Claude，用对话添加组件、换主题、看流量数据。",
+      "url": "https://own.page/",
+      "homepage": "https://own.page/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1343047_20261215_120457.webp",
+      "appStoreScreenshots": [],
+      "tags": [
+        "个人主页",
+        "Link-in-bio",
+        "MCP",
+        "创作者工具",
+        "无代码"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/own-page",
+      "firstSeen": "2026-12-04T08:28:11+00:00",
+      "analysis": {
+        "targetAudience": "想要一张「比 Linktree 更像个人网站」的创作者、独立开发者、自由职业者和小商家",
+        "useCases": [
+          "把社交媒体主页或旧 Linktree 一键变成可接单的个人落地页",
+          "用 Bento 网格同时展示作品集、服务报价、预约与邮件订阅",
+          "在 ChatGPT / Claude 里直接说「把那个视频移到最上面」完成改版",
+          "绑定自定义域名并查看各渠道链接的点击与转化数据"
+        ],
+        "designIntent": "团队发现大量新用户注册后面对空白编辑器就流失了，于是把「从空白开始设计」倒过来改成「从你已有的链接开始生成」，先给一个属于自己的成品页面，再让人慢慢调。",
+        "problemSolved": "解决 Link-in-bio 工具要么模板千篇一律、要么上手成本过高的问题；同时把改版动作从拖拽编辑器搬进 AI 对话，降低维护频率。",
+        "tags": [
+          "个人主页",
+          "Link-in-bio",
+          "MCP",
+          "创作者工具",
+          "无代码"
+        ],
+        "score": 8,
+        "scoreReason": "在生成式建站里少见的「输入即产出」体验，Bento 网格加可交互组件让页面更像个人网站而非按钮列表，MCP 通道也给了它清晰的二次入口。不足是生成质量强依赖公开资料丰富度，信息少的用户拿到的页面会比较平庸。",
+        "competitors": [
+          {
+            "name": "Linktree",
+            "url": "https://linktr.ee",
+            "comparison": "行业标准链接聚合页，模板多、生态成熟，但版式基本是按钮列表，不提供 AI 生成整页的能力。"
+          },
+          {
+            "name": "Carrd",
+            "url": "https://carrd.co",
+            "comparison": "便宜灵活的单页建站工具，可做落地页，但需要自己从模板改，没有粘贴链接自动生成和对话式编辑。"
+          },
+          {
+            "name": "Bento.me",
+            "url": "https://bento.me",
+            "comparison": "Bento 网格风格的开创者，已于 2026 年初关停并把链接导向 Linktree，留下了一批想念这种版式的用户。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1356085",
+      "name": "Instinct",
+      "slug": "instinct-app",
+      "description": "把要办的事直接用短信或电话丢给一个 AI 私人助理：它接管你已连接的邮箱、日历、支付方式和应用，替你订餐厅、订机票、排多人行程、比价下单、改约，并在花钱前先向你确认；原本寄生在 WhatsApp / iMessage 里，如今有了自己的 iOS / Android App，记忆与已连接账号可随平台迁移。",
+      "url": "https://instinct.com/",
+      "homepage": "https://instinct.com/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1356085_20261215_120504.webp",
+      "appStoreScreenshots": [],
+      "tags": [
+        "个人助理",
+        "AI Agent",
+        "消息优先",
+        "日程管理",
+        "代办"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/instinct-3",
+      "firstSeen": "2026-12-11T13:47:06+00:00",
+      "analysis": {
+        "targetAudience": "事务繁杂、经常出行、愿意把生活琐事委托给 AI 处理的都市上班族和家庭组织者",
+        "useCases": [
+          "一句话让助理订好周五的餐厅并顺手改掉原来的预约",
+          "航班延误时自动重排接送机与后续行程",
+          "整理本月账单并在授权后代缴、代买日用品",
+          "和亲友的助理互通，一起敲定多人旅行的时间与住宿",
+          "清理收件箱、盯跟进事项、提醒该做的事"
+        ],
+        "designIntent": "团队认为「助理」不该是又一个需要打开的新界面，而是你本来就在用的聊天窗口——所以最初只做短信/WhatsApp 形态，后来因平台收紧第三方助手才自建 App，并坚持记忆与任务跨渠道迁移。",
+        "problemSolved": "解决「AI 很会聊天却办不了事」的落差：把订餐、订票、付款这些需要登录和多步操作的任务交给有权限的助理，并在敏感动作前保留人工确认。",
+        "tags": [
+          "个人助理",
+          "AI Agent",
+          "消息优先",
+          "日程管理",
+          "代办"
+        ],
+        "score": 9,
+        "scoreReason": "目前少见的真正端到端代办的消费者 Agent，有实在的用户声量和融资背书，且「先问再花钱」的护栏默认开启。扣分在权限与隐私争议、被 WhatsApp 限制通道暴露的平台风险，以及它仍偏美国生活方式场景。",
+        "competitors": [
+          {
+            "name": "ChatGPT",
+            "url": "https://chatgpt.com",
+            "comparison": "通用助手已能连日历和任务，但没有自己的支付与执行通道，很多「代办」仍停在给建议。"
+          },
+          {
+            "name": "Perplexity 助理",
+            "url": "https://www.perplexity.ai",
+            "comparison": "强在检索与安排提醒，缺少接管电话、邮箱与付款的完整执行链。"
+          },
+          {
+            "name": "Apple Siri",
+            "url": "https://www.apple.com/siri/",
+            "comparison": "系统级入口无需安装，但跨应用办事能力仍受生态与权限限制，第三方服务覆盖窄。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1357294",
+      "name": "Doc2Doodle",
+      "slug": "doc2doodle",
+      "description": "上传 PDF、Word、PPT、Notion 页面或一段脚本，AI 先读懂内容拆成分镜，再用白板手绘、动效字卡、产品界面走查或数据动画四种风格，生成带旁白的解说视频；支持 7 种语言配音，可以像改文档一样逐句改词，导出 1080p/4K。",
+      "url": "https://doc2doodle.com/",
+      "homepage": "https://doc2doodle.com/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1357294_20261215_120513.webp",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 视频",
+        "解说视频",
+        "文档转视频",
+        "知识讲解",
+        "内容创作"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/doc2doodle",
+      "firstSeen": "2026-12-12T09:11:08+00:00",
+      "analysis": {
+        "targetAudience": "手里已有文档却要讲给客户、学生或团队听的产品运营、教师、SaaS 创始人和知识博主",
+        "useCases": [
+          "把产品更新日志变成 60 秒发布解说视频",
+          "把课程讲义或学习笔记做成分镜串讲",
+          "把十几页白皮书的要点压成 3 分钟动画摘要",
+          "把 SOP、制度文档做成新人培训视频",
+          "通过 MCP 在 Claude / ChatGPT 里直接要一条视频"
+        ],
+        "designIntent": "作者觉得传统解说视频要么外包工作室、要么在时间线里熬夜，而真正要讲清楚的内容其实早就写好了——于是让 AI 直接从已有文档出发做分镜和旁白，而不是逼人从空白时间线开始。",
+        "problemSolved": "把「将已经写好的内容讲给人听」的门槛从剪辑技能降到一次上传；同时绕开真人数字人头像路线，用图示与动画把流程本身讲明白。",
+        "tags": [
+          "AI 视频",
+          "解说视频",
+          "文档转视频",
+          "知识讲解",
+          "内容创作"
+        ],
+        "score": 8,
+        "scoreReason": "顺着「文档已经存在」这条现成供给切入，四种风格、七语言配音和文本化修改都很贴合真实生产流程，MCP 接入也很顺手。风险是 Gamma、HeyGen、Canva 等巨头均有同类功能，且当前没有免费档，冷启动转化靠订阅。",
+        "competitors": [
+          {
+            "name": "Gamma",
+            "url": "https://gamma.app",
+            "comparison": "从大纲生成演示文稿，顺带可导出成带旁白的视频，但视觉重心在幻灯片而非解说动画。"
+          },
+          {
+            "name": "HeyGen",
+            "url": "https://www.heygen.com",
+            "comparison": "以真人数字人出镜和口型同步见长，适合做讲师型视频，不走白板与图表动画路线。"
+          },
+          {
+            "name": "Synthesia",
+            "url": "https://www.synthesia.io",
+            "comparison": "企业级培训视频平台，数字人与模板成熟，价格与流程偏重，缺少「从文档分镜」这种轻量入口。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1358487",
+      "name": "Oey!（VoiceTaking 出品）",
+      "slug": "oey-voicetaking",
+      "description": "把 iPhone 放在会议桌上就能录线下会议：每位发言人在屏幕里变成围桌而坐的小人，实时转写出「谁说了什么」，结束后给出摘要、决议与待办；还附带「每天写一句话」的日记，Idea Lab 会从长期记录里找模式、把想法变成点子。",
+      "url": "https://voicetaking.com/oey",
+      "homepage": "https://voicetaking.com/oey",
+      "type": "app",
+      "appStoreName": "Oey! Meeting Notes & Journal",
+      "appStoreUrl": "https://apps.apple.com/us/app/oey-meeting-notes-journal/id6845545048?uo=4",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1358487_20261215_120523.webp",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/18/52/23185210-f73f-d909-1543-5159dc249eaa/1-live.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/f1/e0/26f1e0f1-8618-66f0-d2f7-57c4a3c6f2f7/2-summary.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/bc/b6/a3bcb640-0c89-717e-b661-a6d7c1c33e0e/3-home.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/27/3e/73273ed0-9b8b-9346-fbe8-670ce90d9abc/4-journal.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/90/ac/9890acb2-fd41-55bb-8728-d13ebd19f706/5-ideas.jpg/320x480bb.jpg"
+      ],
+      "tags": [
+        "会议记录",
+        "语音转写",
+        "iPhone",
+        "效率工具",
+        "日记"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/voicetaking",
+      "firstSeen": "2026-12-13T03:45:22+00:00",
+      "analysis": {
+        "targetAudience": "经常开线下小会的团队、需要一对一沟通的管理者，以及想随手记点东西的个人用户",
+        "useCases": [
+          "咖啡桌旁的一对一沟通自动生成纪要与待办",
+          "站会把每个人认成桌边小人，结束后直接看谁认领了什么",
+          "课后或讲座录音转成带说话人标注的文字稿",
+          "每天说一句话当日记，月底让 Idea Lab 提炼想法",
+          "锁屏小组件或 Siri 一键开录，没网也能离线记录"
+        ],
+        "designIntent": "VoiceTaking 起初是网页端「不往通话里塞机器人」的会议记录工具，但用户反馈最重要的对话发生在会议室和饭桌，于是做了一款专为线下房间设计的 iPhone 应用，用桌边小人缓解「被录音」的尴尬。",
+        "problemSolved": "填补线下会议没法邀请会议机器人的空白，也解决了多人插话时谁说的分不清、待办对不上人的问题；一句话日记把写日记的门槛压到每天一个动作。",
+        "tags": [
+          "会议记录",
+          "语音转写",
+          "iPhone",
+          "效率工具",
+          "日记"
+        ],
+        "score": 8,
+        "scoreReason": "桌边小人、实时区分说话人和离线可用这套产品化设计很讨喜，把转录做出了一点仪式感；但强绑定 iOS，中文摘要质量与每月 30 小时的额度还需要实测，AI 会议记录赛道本身也已是红海。",
+        "competitors": [
+          {
+            "name": "Otter.ai",
+            "url": "https://otter.ai",
+            "comparison": "老牌会议转录平台，支持线上会议机器人与搜索，但线下多人对话的现场感和区分体验弱。"
+          },
+          {
+            "name": "Granola",
+            "url": "https://www.granola.ai",
+            "comparison": "Mac 端会议笔记口碑很好，从你的笔记补充上下文，但侧重线上通话而非把手机放桌上录房间。"
+          },
+          {
+            "name": "飞书妙记",
+            "url": "https://www.feishu.cn/product/minutes",
+            "comparison": "中文转写与纪要能力强、团队协作完整，但需要进入飞书生态，且偏向线上会议录音。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1302201",
+      "name": "Knowmad",
+      "slug": "knowmad",
+      "description": "把维基百科变成「只写给你看」的个性化百科：每个词条围绕你关注的话题与解释偏好重新生成，读完可打分或追问让它重写，并标注引用来源（论文、arXiv、维基）；任何页面都能一键变成两个 AI 主持的对谈播客，网页、iPhone、Android 均可使用。",
+      "url": "https://tryknowmad.com/",
+      "homepage": "https://tryknowmad.com/",
+      "type": "app",
+      "appStoreName": "Knowmad: Wiki and Podcast",
+      "appStoreUrl": "https://apps.apple.com/us/app/knowmad-wiki-and-podcast/id6820745435?uo=4",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1302201_20261215_120802.webp",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/42/54/824254be-086c-6567-cffa-cca2f9413d6f/01_Follow_any_topic_down_the_rabbit_hole.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/ae/b3/a2aeb3b1-5842-2a1d-00ac-cd5e54435fb6/02_A_podcast_about_anything.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/46/46/824646a9-5530-d02a-155d-7fae171ddcb5/03_A_wiki_that_U2019s_all_yours.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/73/62/7173621d-a41b-9119-3c2a-27c142ae4c32/04_Start_with_what_you_love.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/21/53/77215303-12dd-48b0-c690-a8b83fd3a86d/05_Watch_your_map_fill_in.png/320x480bb.jpg"
+      ],
+      "tags": [
+        "个性化学习",
+        "知识百科",
+        "AI 播客",
+        "阅读",
+        "教育"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/knowmad",
+      "firstSeen": "2026-11-02T22:22:06+00:00",
+      "analysis": {
+        "targetAudience": "爱刨根问底的自学者、通勤路上用耳朵学习的人，以及想按孩子理解水平讲知识的家长",
+        "useCases": [
+          "通勤时把「黑洞」这类词条变成 20 分钟的对谈播客",
+          "同一话题按「初学者」与「学过物理」两种身份看两版解释",
+          "读到不懂的段落直接说「从零讲起」让它改写",
+          "用主题地图把零散的好奇串成一条探索路线",
+          "把课件内容配一集播客版方便复习"
+        ],
+        "designIntent": "作者是边走边听播客、又在厨房里冒出各种好奇心的人，市面上的播客无法点题，于是做了「想听什么就生成一集」的工具，再顺着追问把词条长成一张属于自己的维基。",
+        "problemSolved": "解决百科条目面向所有人、所以对谁都不够贴切的问题，以及想学一个话题却找不到从自己水平出发的长内容；通过评分与追问逐步校准解释方式。",
+        "tags": [
+          "个性化学习",
+          "知识百科",
+          "AI 播客",
+          "阅读",
+          "教育"
+        ],
+        "score": 8,
+        "scoreReason": "「个性化词条 + 自动对谈播客」的组合在 AI 学习类产品里辨识度很高，来源标注和按程度改写是实打实的差异点。不足是页面目前只显示来源数量而非逐句链接，Pro 20 美元/月偏贵，内容准确性仍需用户自行甄别。",
+        "competitors": [
+          {
+            "name": "NotebookLM",
+            "url": "https://notebooklm.google.com",
+            "comparison": "Google 的笔记与双人播客生成能力很强，但要先自己喂语料，不像 Knowmad 直接围绕任意话题生成百科页。"
+          },
+          {
+            "name": "Perplexity",
+            "url": "https://www.perplexity.ai",
+            "comparison": "问答检索快、引用清晰，但输出是一次性回答，没有从小到大生长的个人词条地图。"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://www.wikipedia.org",
+            "comparison": "权威、免费、覆盖广，但每个词条写给所有人看，无法按你的知识基础与偏好改写，也没有播客形态。"
+          }
+        ]
+      }
+    }
+  ]
+}
