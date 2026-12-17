@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T04:07:31.304610+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1361311",
+      "name": "Loosn（AI 物理治疗师 Kai）",
+      "slug": "loosn",
+      "description": "每天 13 分钟的 AI 物理治疗：处方由持证物理治疗师审核并发布，AI 教练 Kai 根据你当天的疼痛、睡眠和精力自动调整训练强度，用 iPhone 摄像头实时给动作打分并语音纠正姿势。",
+      "url": "https://loosn.ai/",
+      "homepage": "https://loosn.ai/",
+      "type": "app",
+      "appStoreName": "Loosn: Back Pain & Mobility",
+      "appStoreUrl": "https://apps.apple.com/us/app/loosn-back-pain-mobility/id6762624829",
+      "screenshotUrl": "assets/screenshots/producthunt_com_r_p_1361311_1797480260.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "健康",
+        "物理治疗",
+        "运动康复",
+        "AI 教练",
+        "iPhone App"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/loosn",
+      "firstSeen": "2026-12-14T07:34:57-08:00",
+      "analysis": {
+        "targetAudience": "有腰背疼痛、久坐劳损或术后康复需求，但排不上号、看不起或没时间频繁跑线下物理治疗的人",
+        "useCases": [
+          "久坐上班族每天花 13 分钟跟着 Kai 做一套缓解下背痛的居家训练",
+          "早晨用 30 秒签到疼痛/睡眠/精力，让当天的训练自动变轻或加量",
+          "打开摄像头做动作，画面实时给出姿势纠正与语音提示（100+ 条口播提示）",
+          "在两次线下复诊之间保持训练依从性，把治疗师的处方变成每天能执行的课表",
+          "出现红旗症状时被 Kai 拦下并转介给真人物理治疗师"
+        ],
+        "designIntent": "创始人原本学医，发现物理治疗效果明确但供给极度稀缺，大部分人回家只拿到一张打印纸动作表。于是他们和物理治疗师团队一起把康复方案结构化，让 AI 教练按每天的身体状态重新编排，并把「何时该看医生」的临床判断写进产品。",
+        "problemSolved": "解决居家康复「没人管、坚持不下去、动作做错也不知道」的问题：把评估、每日调整、实时动作反馈、疼痛趋势追踪收进一个 App，且不需要预约、转诊或保险。",
+        "tags": [
+          "健康",
+          "物理治疗",
+          "运动康复",
+          "AI 教练",
+          "iPhone App"
+        ],
+        "score": 9,
+        "scoreReason": "把相机姿态识别、每日症状自评和持证治疗师方案组合成闭环，切中康复领域供给稀缺的真实痛点，且明确不越界诊断、必要时转介真人。发布即有 App Store 上架、治疗师分成机制与清晰的订阅模式，落地度在同批候选里最高。",
+        "competitors": [
+          {
+            "name": "Hinge Health",
+            "url": "https://www.hingehealth.com",
+            "comparison": "面向企业保险客户的数字康复方案，配硬件与真人教练，效果好但需要雇主/保险买单，个人无法直接订阅。"
+          },
+          {
+            "name": "Sword Health",
+            "url": "https://www.swordhealth.com",
+            "comparison": "同样走企业渠道的虚拟 MSK 治疗，结合可穿戴传感器，价格与门槛高，C 端用户很难自助开始。"
+          },
+          {
+            "name": "Kaia Health",
+            "url": "https://www.kaiahealth.com",
+            "comparison": "较早的 AI 动作识别康复 App，偏欧洲与保险渠道，复盘与每日自适应编排的颗粒度不如 Loosn。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1351244",
+      "name": "Sunflower（向日葵邮箱）",
+      "slug": "sunflower-mail",
+      "description": "一款把 AI 做进界面底层的 iPhone 邮件客户端：Home 页只展示真正需要你处理的事，内置助手 Sunny 能跨邮件查找信息、总结长线程、按你的口吻代写回复，邮件正文不落厂商服务器。",
+      "url": "https://sunflower.me/",
+      "homepage": "https://sunflower.me/",
+      "type": "app",
+      "appStoreName": "Sunflower Mail",
+      "appStoreUrl": "https://apps.apple.com/us/app/sunflower-mail/id6738125610",
+      "screenshotUrl": "assets/screenshots/producthunt_com_r_p_1351244_1797480260.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "邮件",
+        "效率工具",
+        "AI 助理",
+        "隐私保护",
+        "iPhone App"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/sunflower-3",
+      "firstSeen": "2026-12-08T19:01:02-08:00",
+      "analysis": {
+        "targetAudience": "工作离不开邮件但不想被邮件支配的设计师、产品经理、创始人和自由职业者",
+        "useCases": [
+          "用 Home 页的 Signal 层只看今天真正需要处理的那几封，其余延后",
+          "直接问 Sunny「这趟行程的酒店离机场多远」，不必翻预订确认信",
+          "对长邮件线程一键总结，再让 Magic Reply 按你的语气写出回复",
+          "把订阅的 Newsletters 汇总成一份每日精编版阅读",
+          "一键退订营销邮件、整理收据与促销邮件"
+        ],
+        "designIntent": "团队反感「收件箱清零」这种把注意力外包给流程的伪工作，也不愿意把邮箱整个交给一个乱翻信件的代理，于是做了第三条路：用 AI 把噪音和信号分开，让界面安静下来，同时把邮件内容留在设备上。",
+        "problemSolved": "解决邮箱噪音大、需要不停分类决策的问题——不用手动归档，也不必信任云端代理，AI 只处理所需的正文并在本地保留数据。",
+        "tags": [
+          "邮件",
+          "效率工具",
+          "AI 助理",
+          "隐私保护",
+          "iPhone App"
+        ],
+        "score": 8,
+        "scoreReason": "用「少即是多」的交互思路重构邮件客户端，Magic Reply 与 Signal 层是明确可感知的 AI 价值而非加一个聊天侧栏；隐私架构（邮件不入库）又切中用户顾虑。已获 420 万美元融资、App Store 正式上线，但门槛是仅支持 Gmail 与 iOS 26，且首版通知可靠性有用户吐槽。",
+        "competitors": [
+          {
+            "name": "Superhuman",
+            "url": "https://superhuman.com",
+            "comparison": "主打速度与键盘流的邮件客户端，AI 以摘要辅助为主，界面仍是传统收件箱，且价格更高。"
+          },
+          {
+            "name": "Shortwave",
+            "url": "https://www.shortwave.com",
+            "comparison": "重度 AI 邮箱（助手可代你执行操作），能力更多但把控制权交给代理，与 Sunflower 的克制路线相反。"
+          },
+          {
+            "name": "Notion Mail",
+            "url": "https://www.notion.com/product/mail",
+            "comparison": "与 Notion 生态绑定的 AI 邮箱，偏规则与工作流自动化，不强调安静化的阅读体验。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1350453",
+      "name": "Yoob（Mac 上的语音伴侣 Astrid）",
+      "slug": "yoob",
+      "description": "住在 Mac 上的语音助手与桌面伴侣：Astrid 有实时绘制的形象和带情绪的语音，脑、耳、口、脸都可完全在本地离线运行；能无机器人加入地记会议纪要、在任意 App 里按住语音输入，并按语音指令操作电脑。",
+      "url": "https://yoob.com/",
+      "homepage": "https://yoob.com/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt_com_r_p_1350453_1797480260.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "语音助手",
+        "Mac",
+        "本地 AI",
+        "会议记录",
+        "桌面伴侣"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/yoob",
+      "firstSeen": "2026-12-08T08:10:47-08:00",
+      "analysis": {
+        "targetAudience": "整天泡在 Mac 上、嫌 Siri 听不懂人话又在意隐私的创始人与管理者",
+        "useCases": [
+          "开会时不用拉机器人进会，Astrid 自动把「我」和「对方」两路声音写成逐字稿并出摘要与待办",
+          "按住 Fn 直接在邮件、Slack 或任意输入框里语音打字，自动去掉「嗯」「那个」",
+          "用一句话让它安排日程、记一条备忘、打开某个应用并执行",
+          "下班后和角色聊聊天、玩 20 问或模拟面试",
+          "关掉 Wi‑Fi 后仍用端侧模型与本地语音完成对话（Pro/Max 支持接入 Ollama 等自有模型）"
+        ],
+        "designIntent": "创始人认为下一代电脑不是更好的聊天框，而是一个能说话、记得你一天的人。他先解决「AI 只听见字、听不见人」的问题——把语音识别做到排行榜第一，再把情感语音、形象与记忆放在同一台 Mac 上。",
+        "problemSolved": "解决 Siri 迟迟做不好的「语音输入即纠正 + 会议纪要 + 用声音操作电脑」，同时把语音与形象计算放在端侧，避免隐私外泄与网络延迟。",
+        "tags": [
+          "语音助手",
+          "Mac",
+          "本地 AI",
+          "会议记录",
+          "桌面伴侣"
+        ],
+        "score": 8,
+        "scoreReason": "端侧跑完语音识别、语音合成与形象渲染在同类产品里少见，语音识别在公开 ASR 榜单排名靠前，会议纪要与任意 App 语音输入都是高频刚需；免费档可长期用、还支持接入自己的本地模型。扣分项是仅支持 Apple Silicon 的 Mac，伴侣式角色定位会让部分工具型用户犹豫。",
+        "competitors": [
+          {
+            "name": "Apple Siri",
+            "url": "https://www.apple.com/siri/",
+            "comparison": "系统级语音助手，免装但语义理解与记忆长期被诟病，无法把会议纪要、任意 App 输入做到同等深度。"
+          },
+          {
+            "name": "Wispr Flow",
+            "url": "https://wisprflow.ai",
+            "comparison": "擅长的只是语音转文字输入这一块，没有桌面角色、语音对话与端侧全离线的路线。"
+          },
+          {
+            "name": "Raycast AI",
+            "url": "https://www.raycast.com",
+            "comparison": "以键盘启动器和云端模型为核心的 Mac 效率入口，靠唤出窗口而非语音交互，本地离线能力有限。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wisdomtable.ai",
+      "name": "Wisdom Table（智慧圆桌）",
+      "slug": "wisdom-table",
+      "description": "一位 80 岁、不会编程的老人用 AI 做出的人生问题对话游乐场：带一个真问题来，从 79 位角色（佛陀、马可·奥勒留、汉娜·阿伦特、弗洛伊德、临终关怀护士乃至「你的祖母」）里最多挑 10 位同桌，听他们各自作答。",
+      "url": "https://wisdomtable.ai/",
+      "homepage": "https://wisdomtable.ai/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/wisdomtable_ai_1797480260.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "对话",
+        "哲学思考",
+        "情感陪伴",
+        "教育",
+        "网页应用"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50927560",
+      "firstSeen": "2026-12-16T23:02:25Z",
+      "analysis": {
+        "targetAudience": "正在面对人生难题、想听不同视角而非单一结论的人，以及对哲学与人文对话感兴趣的普通用户",
+        "useCases": [
+          "遇到现实困惑时提问，选 3-10 位不同背景的思想家各给一段回应",
+          "把「佛陀」与「临终关怀护士」放在同一桌，听两种截然不同的安慰方式",
+          "用作人文课程或读书会的讨论引子，让学生看同一问题如何被不同传统回答",
+          "深夜无人可聊时，和某个角色单独对话",
+          "让「你的祖母」这样的私人化角色参与回应（站内预设了这类非名人声音）"
+        ],
+        "designIntent": "作者当过裁缝、参与创办田纳西的 The Farm 社区和 Book Publishing Company，并习禅六十年。他不把自己当作程序员，只是把一生对「人该如何面对大问题」的兴趣做成了一个可以与人同坐的桌子。",
+        "problemSolved": "解决通用 AI 回答人生问题时只有一个「理性助手」口吻的问题——用有限、有立场的角色名单替代无限开放的人设，让答案的多样性本身成为价值。",
+        "tags": [
+          "对话",
+          "哲学思考",
+          "情感陪伴",
+          "教育",
+          "网页应用"
+        ],
+        "score": 7,
+        "scoreReason": "在满屏效率型 AI 里提供了罕见的、以人文视角为核心的使用场景，「选 10 个声音同桌」的交互有记忆点，80 岁非程序员的作者故事也极具传播力。产品很早期（页面极简、无商业模式披露），更偏情感与教育体验而非高频工具。",
+        "competitors": [
+          {
+            "name": "Character.AI",
+            "url": "https://character.ai",
+            "comparison": "角色对话平台，角色数量与社交玩法远多，但以娱乐和陪伴为主，少有面向严肃人生问题的结构化对话。"
+          },
+          {
+            "name": "Pi",
+            "url": "https://pi.ai",
+            "comparison": "单一且温和的对话助手，擅长共情陪聊，但只有一个声音与人格，不提供多视角对撞。"
+          },
+          {
+            "name": "Replika",
+            "url": "https://replika.com",
+            "comparison": "长期陪伴型 AI 伙伴，关系是演化出来的，而 Wisdom Table 的设定是围桌取智，关系一次一换。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trippyapp.xyz",
+      "name": "Trippy（照片一键变行程）",
+      "slug": "trippy",
+      "description": "把度假照片通过 iMessage 发给机器人 Bode 或在网页直接上传，60 秒内自动生成按天排列的地图、时间线与照片拼贴，一个链接就能分享给同行朋友。",
+      "url": "https://www.trippyapp.xyz/",
+      "homepage": "https://www.trippyapp.xyz/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/trippyapp_xyz_1797480260.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "旅行",
+        "照片整理",
+        "iMessage",
+        "行程分享",
+        "AI 助手"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50927243",
+      "firstSeen": "2026-12-16T22:30:45Z",
+      "analysis": {
+        "targetAudience": "刚旅行完、相册里堆着几百张照片却懒得整理想分享，或要带家人朋友出行做行程回顾的人",
+        "useCases": [
+          "旅行结束后把照片批量发到 iMessage 给 Bode，立刻拿到一条可分享的行程链接",
+          "把一次多城旅行的照片自动按天和地点归到地图与时间线上",
+          "给没同行的朋友发一个链接代替 20 条零散的消息",
+          "把每次旅行累积成个人的「旅行护照」，记录去过哪些国家和常去的点",
+          "出发前用示例行程参考别人怎么按天安排路线"
+        ],
+        "designIntent": "作者认为旅行照片的问题不在存储而在「没有一个能讲清这趟旅程的形状的东西」。做法是把入口放在最省事的地方——iMessage 里发照片——把输出收敛成一个能分享的链接。",
+        "problemSolved": "解决相册里的旅行照片只能靠人工翻、说不清去过哪和什么顺序的问题，用照片里的元数据与视觉理解自动还原地点与时间线。",
+        "tags": [
+          "旅行",
+          "照片整理",
+          "iMessage",
+          "行程分享",
+          "AI 助手"
+        ],
+        "score": 7,
+        "scoreReason": "「发张照片就给一份可分享行程」的交互极轻，iMessage 入口降低了上传门槛，行程护照的长期留存想法也聪明。不过相较 Google Photos 等大厂，自动成图的差异化容易被复制，产品目前偏演示态、依赖 iOS 生态。",
+        "competitors": [
+          {
+            "name": "Google Photos",
+            "url": "https://photos.google.com",
+            "comparison": "免费且自动按地点和人物聚类，能生成回忆影集，但输出是相册而非可分享的行程地图与时间线。"
+          },
+          {
+            "name": "Polarsteps",
+            "url": "https://www.polarsteps.com",
+            "comparison": "专门的旅行追踪 App，需要手动或授权后台记录路线，重在实时记录而非事后把照片变成行程。"
+          },
+          {
+            "name": "Journi",
+            "url": "https://journiapp.com",
+            "comparison": "把旅行照片做成可分享的旅行日记，模板化美观但需要用户逐步编辑排版，不如 Trippy 一次性自动产出。"
+          }
+        ]
+      }
+    }
+  ]
+}
