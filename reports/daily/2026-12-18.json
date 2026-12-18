@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T04:13:41.068297+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1365450",
+      "name": "Clueso AI 对话式视频编辑器",
+      "slug": "clueso-ai",
+      "description": "在编辑器里用聊天下达修改指令的 AI 视频创作平台：从一句需求就能生成视频初稿，之后可像给剪辑师发消息一样改文案、换配音、调节奏、加动画，同时随时能回到时间线上手动精修。",
+      "url": "https://www.clueso.io/",
+      "homepage": "https://www.clueso.io/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1365450_20261218_120428.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 视频编辑",
+        "对话式剪辑",
+        "营销视频",
+        "企业内容",
+        "Agent"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/clueso",
+      "firstSeen": "2026-12-16T06:23:43-08:00",
+      "analysis": {
+        "targetAudience": "需要批量做产品演示、营销短片与内部培训视频，但不想养一支剪辑团队的企业市场与增长团队",
+        "useCases": [
+          "用一句需求生成产品演示视频初稿，再逐段微调",
+          "让 AI 按同事在时间线上的批注自动逐条修改并回复改了什么",
+          "把一段录屏快速包装成带配音、字幕与动画的发布短片",
+          "对已有视频批量做统一风格的小改动（换文案、调配色、加转场）",
+          "把视频交给 Claude、ChatGPT 或 Cursor 通过 MCP 直接创建和修改"
+        ],
+        "designIntent": "团队认为 AI 视频工具真正的瓶颈不是「生成」而是「修改」：重新生成一版会丢掉所有已经满意的部分。所以他们把 agent 做成真正操作项目时间线的编辑，只改被点名的那一段，且每次改动可回退。",
+        "problemSolved": "解决 AI 生成视频「一改就得从头再来」、以及手工剪辑要逐条处理反馈的问题，让非专业剪辑者也能用自然语言把视频改到满意。",
+        "tags": [
+          "AI 视频编辑",
+          "对话式剪辑",
+          "营销视频",
+          "企业内容",
+          "Agent"
+        ],
+        "score": 8,
+        "scoreReason": "切中 AI 视频工具「不可精修」的痛点，agent 直接操作真实时间线、改动可逆而非重新生成，工作流设计成熟；同时支持团队协作与 MCP 接入，覆盖了从个人到企业的使用场景。",
+        "competitors": [
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com",
+            "comparison": "以文本编辑视频著称，也有 AI 辅助，但更偏向转录剪辑与播客场景，对企业级多动画、多角色协作的支持不如 Clueso。"
+          },
+          {
+            "name": "Synthesia",
+            "url": "https://www.synthesia.io",
+            "comparison": "主打数字人出镜的口播视频生成，模板化程度高，但难以对已有视频做细粒度的逐帧剪辑修改。"
+          },
+          {
+            "name": "VEED",
+            "url": "https://www.veed.io",
+            "comparison": "在线视频编辑与字幕工具，模板与自动化功能多，但 AI 编辑偏功能按钮式，缺少「对话驱动改时间线」的体验。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1365673",
+      "name": "Mailspring 2.0（会自己长视图的邮件客户端）",
+      "slug": "mailspring-2",
+      "description": "老牌桌面邮件客户端的大版本更新：新增「Views」，用一句话描述想要的邮件视图（如快递追踪、消费图表、HubSpot 侧栏），AI 现场搭建，成品在本机用 Qwen 或 Apple Intelligence 运行，邮件本身不出电脑；同时补齐日历与联系人。",
+      "url": "https://www.getmailspring.com/mailspring-2.0",
+      "homepage": "https://www.getmailspring.com/mailspring-2.0",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1365673_20261218_120440.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "邮件客户端",
+        "本地 AI",
+        "自定义视图",
+        "隐私",
+        "桌面应用"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/mailspring",
+      "firstSeen": "2026-12-16T08:40:35-08:00",
+      "analysis": {
+        "targetAudience": "每天被大量邮件淹没、想把收件箱改造成自己工作台，同时在意邮件隐私的职场用户",
+        "useCases": [
+          "用一句话生成「每日简报」视图，先看谁在等我回复",
+          "生成快递追踪面板，自动汇总下单、在途与已送达的包裹",
+          "生成消费图表，按月份统计打车、外卖与发票花费",
+          "在每封邮件旁挂一个 CRM 侧栏，直接看发件人的客户记录",
+          "把自建视图生成链接分享给同事，对方在自己的邮件上安装使用"
+        ],
+        "designIntent": "团队认为邮件客户端的功能形态应该由用户自己的收件箱决定，与其等开发者做插件，不如让用户说一句话就长出一个视图；同时坚持视图在本机运行，以守住「邮件不经过我们服务器」的长期承诺。",
+        "problemSolved": "解决传统邮件客户端只有固定文件夹和过滤规则、无法适配个人化工作流的问题，并且把云端生成与本地推理拆开，避免把私人邮件交给大模型。",
+        "tags": [
+          "邮件客户端",
+          "本地 AI",
+          "自定义视图",
+          "隐私",
+          "桌面应用"
+        ],
+        "score": 8,
+        "scoreReason": "「用一句话造出专属邮件视图、并在本机运行」是有辨识度的差异化，既有 80 万用户的成熟客户端做底座，又把隐私顾虑处理得很清楚（沙箱权限、默认不发送邮件）。目前自定义视图属 Pro 功能，玩法普及仍需时间。",
+        "competitors": [
+          {
+            "name": "Superhuman",
+            "url": "https://superhuman.com",
+            "comparison": "主打极速操作与 AI 写作辅助，价格高、偏销售团队，缺少按用户需求生成自定义视图的能力。"
+          },
+          {
+            "name": "Spark",
+            "url": "https://sparkmailapp.com",
+            "comparison": "跨平台智能收件箱，会自动分类重要邮件，但分类逻辑由产品定义，用户无法用一句话改造成自己的工具。"
+          },
+          {
+            "name": "Thunderbird",
+            "url": "https://www.thunderbird.net",
+            "comparison": "开源免费的经典客户端，扩展生态丰富，但配置复杂、缺少本地 AI 驱动的视图生成。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1362430",
+      "name": "Kea（会开会的 AI 队友）",
+      "slug": "kea-by-heard-labs",
+      "description": "让 AI 智能体以「队友」身份加入 Google Meet 通话：能边听边说、在共享画面上画图解释、当场查资料，并会后把约定好的计划更新到 Slack、GitHub 或邮件里；每个 agent 可配置岗位、声音与可使用的团队工具。",
+      "url": "https://joinkea.com/",
+      "homepage": "https://joinkea.com/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1362430_20261218_121112.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "会议助手",
+        "语音 Agent",
+        "实时协作",
+        "Google Meet",
+        "团队协作"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "firstSeen": "2026-12-14T22:21:12-08:00",
+      "analysis": {
+        "targetAudience": "会议密集、会后还要追进度的产品、运营与销售小团队",
+        "useCases": [
+          "让 AI 队友参加 Google Meet，随叫随到地查数据并口头汇报",
+          "在通话中边讲边在共享画布上画对比图或流程草图",
+          "会中实时记录约定，散会前生成计划并发给所有参会人",
+          "会后自动去 Slack、GitHub 和邮件里跟进待办",
+          "让人直接打断它、改主意，它当场调整行动方向"
+        ],
+        "designIntent": "创始人认为 AI 一直被困在文本框里，真正的队友应该能出现在会议里、听到讨论、在需要时插话，并在会后把活干完。为此他们做了能同时听说、共享画布的全双工交互形态，以及跨会议的长期记忆。",
+        "problemSolved": "解决会议信息散落、行动项无人跟进的问题：从「会记笔记的工具」升级为能查资料、出方案、追执行的会议参与者。",
+        "tags": [
+          "会议助手",
+          "语音 Agent",
+          "实时协作",
+          "Google Meet",
+          "团队协作"
+        ],
+        "score": 8,
+        "scoreReason": "把实时语音 agent 从「转写记录」推进到「能插话、能画图、能干活」的队友形态，产品完成度与社区反响都不错，定位清晰。目前仅支持 Google Meet 与英文，Zoom 等场景与多语言仍需补齐。",
+        "competitors": [
+          {
+            "name": "Otter.ai",
+            "url": "https://otter.ai",
+            "comparison": "以会议转写和自动纪要为核心，擅长事后整理，但不会在会中主动发言、画图或代你执行操作。"
+          },
+          {
+            "name": "Fireflies.ai",
+            "url": "https://fireflies.ai",
+            "comparison": "会议录制、转写与 CRM 同步能力强，输出偏记录与摘要，不参与实时讨论与决策。"
+          },
+          {
+            "name": "Granola",
+            "url": "https://www.granola.ai",
+            "comparison": "同属 AI 会议笔记，体验轻、结合个人笔记效果好，但定位是会后整理，不是通话中的实时队友。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1354874",
+      "name": "Blip AI for Linux（Linux 桌面语音输入）",
+      "slug": "blip-ai-linux",
+      "description": "把按住说话、松手出字的 AI 语音输入带到 Linux：一个 AppImage 同时支持 Wayland 与 X11（GNOME/KDE/Hyprland/Sway），可在 VS Code、Slack、浏览器、终端等任意输入框口述，支持云端识别或本地 Whisper 离线模型，并自动删掉口头语、整理成干净文字。",
+      "url": "https://www.blipai.app/linux",
+      "homepage": "https://www.blipai.app/linux",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1354874_20261218_121147.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "语音输入",
+        "Linux",
+        "语音转文字",
+        "效率工具",
+        "离线转写"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "firstSeen": "2026-12-10T13:19:35-08:00",
+      "analysis": {
+        "targetAudience": "使用 Linux 桌面办公或写代码、但发现主流 AI 语音输入工具都不支持 Linux 的用户",
+        "useCases": [
+          "在 VS Code、Cursor 里用语音写提交信息与注释",
+          "在 Slack、邮件或浏览器输入框里口述回复，松手即插入整理后的文字",
+          "对隐私敏感时下载 Whisper 模型离线转写，音频不出本机",
+          "用「Hey Blip」口述指令让它直接帮写一条消息草稿",
+          "在 Hyprland、Sway 等 Wayland 合成器下用快捷键在任意窗口听写"
+        ],
+        "designIntent": "作者发现主流语音输入产品几乎都跳过 Linux，Linux 用户只能手打。于是用单个 AppImage 降低安装门槛，并把 Wayland 下的输入权限与粘贴流程做成一步步引导，让非资深用户也能装上用起来。",
+        "problemSolved": "解决 Linux 桌面缺少系统级 AI 语音输入的问题，兼顾跨发行版安装便利与离线转写的隐私需求。",
+        "tags": [
+          "语音输入",
+          "Linux",
+          "语音转文字",
+          "效率工具",
+          "离线转写"
+        ],
+        "score": 7,
+        "scoreReason": "精准填补 Linux 生态缺口，Wayland/X11 与主流桌面环境覆盖率是同批产品里少见的扎实，且提供离线 Whisper 选项。不过语音输入赛道竞争对手已占据先发优势，Linux 用户基数有限，免费额度按字数计费对高频用户仍有约束。",
+        "competitors": [
+          {
+            "name": "Wispr Flow",
+            "url": "https://wisprflow.ai",
+            "comparison": "AI 语音输入的头部产品，体验流畅，但至今没有官方 Linux 客户端，Linux 用户只能另寻方案。"
+          },
+          {
+            "name": "Superwhisper",
+            "url": "https://superwhisper.com",
+            "comparison": "主打本地 Whisper 转写的 macOS 工具，隐私性强，但同样只支持 Mac，且缺少云端快速模式。"
+          },
+          {
+            "name": "FUTO Voice Input",
+            "url": "https://voiceinput.futo.org",
+            "comparison": "开源的语音输入方案，免费且注重隐私，但界面与配置偏技术向，跨桌面环境的集成不如 Blip 顺滑。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1355196",
+      "name": "Madiroom Studio（AI 多轨 MIDI 作曲台）",
+      "slug": "madiroom-studio",
+      "description": "把一句歌名想法或自己的歌词变成可在 DAW 中继续编辑的多轨 MIDI：自动生成钢琴、贝斯、弦乐、鼓、人声主旋律与吉他 6 条独立轨道，附带和弦标记与内嵌歌词，可一键导出 WAV 或 Synthesizer V 工程，也能丢进 Suno 做 AI 翻唱。",
+      "url": "https://www.madiroom.com/",
+      "homepage": "https://www.madiroom.com/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1355196_20261218_121153.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 作曲",
+        "MIDI",
+        "音乐制作",
+        "DAW",
+        "Suno"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/madiroom-studio",
+      "firstSeen": "2026-12-10T19:48:42-08:00",
+      "analysis": {
+        "targetAudience": "使用 Logic、Ableton、Cubase 编曲，或玩 Suno 翻唱，却苦于 AI 音乐只能导出不可编辑 MP3 的音乐人与创作爱好者",
+        "useCases": [
+          "用一句想法或一段歌词生成可直接进 DAW 的 6 轨 MIDI 编曲",
+          "在可视化歌曲设计里调整段落能量、乐器进出、吉他独奏与转调",
+          "用聊天修改编曲（如「副歌只留底鼓和军鼓」）并即时 A/B 试听",
+          "把旋律导出到 Suno Cover 做 AI 翻唱，同时保留自己的旋律",
+          "导出 Synthesizer V 工程，换虚拟歌手重新演唱"
+        ],
+        "designIntent": "作者被 AI 音乐生成器「好点子锁死在一条立体声 MP3 里」反复卡住，改不动一个鼓点、加不进一段吉他；于是改做可编辑的分轨 MIDI，并用乐理规则校验减少声部冲突，让 AI 产出成为能继续加工的半成品。",
+        "problemSolved": "解决 AI 生成音乐不可编辑、无法融入现有制作流程的问题，把「只能听的成品」变成「能改的编曲素材」。",
+        "tags": [
+          "AI 作曲",
+          "MIDI",
+          "音乐制作",
+          "DAW",
+          "Suno"
+        ],
+        "score": 7,
+        "scoreReason": "精准击中 AI 音乐工具「不可编辑」的短板，MIDI/WAV/Synthesizer V 多格式导出让它能真正嵌入现有音乐制作工作流，产品细节完整。但面向的是有 DAW 基础的小众人群，「零冲突和声」等效果仍属厂商自述，需要更多作品验证。",
+        "competitors": [
+          {
+            "name": "Suno",
+            "url": "https://suno.com",
+            "comparison": "生成完整歌曲的体验极强、传播度高，但输出是唱好的成品音频，无法拆轨或精细改和弦与鼓点。"
+          },
+          {
+            "name": "Udio",
+            "url": "https://www.udio.com",
+            "comparison": "同样以文字生成整首歌，音质好，但产出依旧是不可编辑的音频，不适合当作编曲草稿。"
+          },
+          {
+            "name": "ACE Studio",
+            "url": "https://www.acestudio.ai",
+            "comparison": "AI 虚拟歌手与歌声合成工具，能与 MIDI 配合使用，但本身不负责自动作曲与编曲生成。"
+          }
+        ]
+      }
+    }
+  ]
+}
