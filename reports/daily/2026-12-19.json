@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T04:18:35.987305+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1368689",
+      "name": "Ichi Go — 一句话生成 3D 住宅和报建图纸的 AI 家装设计 App",
+      "slug": "ichi-go",
+      "description": "描述一段文字或上传一张房子照片，Ichi Go 就能在你家真实地块上建出 3D 模型，生成平面图、立面图与草案报建图纸，并按所在城市的建筑规范逐条核对（引用具体条款）。支持 iPhone、iPad 和 Mac。",
+      "url": "https://ichigoapp.com/",
+      "homepage": "https://ichigoapp.com/",
+      "type": "app",
+      "appStoreName": "Ichi Go: AI Home Designer",
+      "appStoreUrl": "https://apps.apple.com/us/app/ichi-go-ai-home-designer/id6836877192",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1368689_20261219_120459.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 设计",
+        "家装改造",
+        "3D 建模",
+        "建筑规范",
+        "移动应用"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/ichi-go",
+      "firstSeen": "2026-12-18T04:14:56+00:00",
+      "analysis": {
+        "targetAudience": "想改造自住房、加建 ADU 或自建小房子，又不想一开始就花大钱请设计师的北美房主",
+        "useCases": [
+          "把 Pinterest 上喜欢的房子照片变成自家地块上的 3D 模型",
+          "换外墙颜色、材料、灯光，直接看同一视角的效果",
+          "问「后院能不能建 ADU、退界多少」，拿到引用规范条款的答案",
+          "生成 25 页草案图纸和 CAD/Revit 文件，给承包商和工程师报价",
+          "上传城市的审图意见信，逐条起草回复"
+        ],
+        "designIntent": "团队原本做给城市住建部门和审图顾问用的 AI 审图平台，反过来想到：既然 AI 懂规范怎么审，是不是也能帮房主先把设计做对，再去见建筑师和承包商。于是把同一套规范理解能力搬进了面向普通人的设计 App。",
+        "problemSolved": "生成一张好看的效果图已经很容易，判断「到底能不能建」依然很难。Ichi Go 把 3D 设计、规范核对和报建图纸放进一个对话里，让房主在动工前就知道边界，也更容易和设计师、承包商沟通。",
+        "tags": [
+          "AI 设计",
+          "家装改造",
+          "3D 建模",
+          "建筑规范",
+          "移动应用"
+        ],
+        "score": 8,
+        "scoreReason": "把 AI 从「出图」推进到「可施工性」，规范引用加 CAD/Revit 输出是很硬的差异化，背后还有真实的审图行业积累。扣分在于只覆盖美国规范，3D、图纸和视频都要消耗积分，专业结果仍需持牌人员复核。",
+        "competitors": [
+          {
+            "name": "Homestyler",
+            "url": "https://www.homestyler.com",
+            "comparison": "家装 3D 设计工具，偏效果图与家具摆放，不做规范核对和报建图纸"
+          },
+          {
+            "name": "Planner 5D",
+            "url": "https://planner5d.com",
+            "comparison": "上手简单的室内设计 App，没有地块与建筑规范能力"
+          },
+          {
+            "name": "传统建筑师/设计师",
+            "url": "https://www.aia.org",
+            "comparison": "专业可靠，但前期沟通成本和费用高，房主往往还没想清楚就放弃了"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1341255",
+      "name": "Hintora — 能看见你屏幕的语音 AI 桌面助手",
+      "slug": "hintora",
+      "description": "按住一个键说话，Hintora 看着你的屏幕作答：用箭头指出该点哪个按钮、在白板上边讲边画、把口述整理成文字填进任何应用，也能帮你操作 Gmail、Slack、Notion 等 3200+ 个应用。Mac 与 Windows 双平台，可免费试用。",
+      "url": "https://hintora.ai/",
+      "homepage": "https://hintora.ai/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1341255_20261219_120443.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 助手",
+        "语音交互",
+        "屏幕理解",
+        "桌面助手",
+        "效率工具"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/hintora",
+      "firstSeen": "2026-12-03T05:42:35+00:00",
+      "analysis": {
+        "targetAudience": "不想学写提示词、希望 AI 直接看着屏幕教自己操作电脑的普通用户和职场人",
+        "useCases": [
+          "某个软件不会用，直接开口问，它指着按钮一步步教你",
+          "让它「在白板上解释这个概念」，边画边讲",
+          "按住组合键口述，把整理好的文字填进任意应用",
+          "看网页或 PDF 时直接问屏幕上是什么内容",
+          "让它接管 Gmail、Slack、Notion 里的重复操作"
+        ],
+        "designIntent": "作者认为和前沿模型打交道不该是「截图、粘贴、读一大段文字」，于是把交互改成语音进、画面出：按住一个键说话，AI 看到屏幕后用视觉方式回应，像坐在旁边的人。",
+        "problemSolved": "AI 能力很强，但要用好它得会写提示词、会截图上传。Hintora 把门槛降到「开口说话」，并给出看得见的引导（指按钮、画白板），替代长教程和大段文字说明。",
+        "tags": [
+          "AI 助手",
+          "语音交互",
+          "屏幕理解",
+          "桌面助手",
+          "效率工具"
+        ],
+        "score": 8,
+        "scoreReason": "「语音进、视觉出」的交互切中了普通用户不会用 AI 的痛点，屏幕指引和白板讲解有明显差异化，Mac/Windows 双端且可免费试用。风险在于需要屏幕录制、麦克风、辅助功能三项权限，对隐私敏感的国内用户接受度是变数。",
+        "competitors": [
+          {
+            "name": "Skydive (OpenAI)",
+            "url": "https://openai.com",
+            "comparison": "同类的语音电脑操作代理，绑定 ChatGPT 生态与订阅"
+          },
+          {
+            "name": "Tandem for Mac",
+            "url": "https://github.com/Piyusinha/open-skydive-alternative",
+            "comparison": "开源语音电脑代理，可自选模型，但需要自己编译、仅支持 Apple Silicon"
+          },
+          {
+            "name": "Microsoft Copilot Vision",
+            "url": "https://copilot.microsoft.com",
+            "comparison": "能看屏幕的助手，集成在 Edge/Windows 里，依赖微软账号"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1364268",
+      "name": "Nabbra — 用手机和耳机当助听器的 AI 听力增强应用",
+      "slug": "nabbra",
+      "description": "上传自己的听力图、连上蓝牙耳机，Nabbra 用 AI 做降噪并按听力曲线放大对应频段，让轻度到中度听损的人在手机和 Chrome 浏览器里听得更清楚。不替代助听器，提供 7 天免费试用。",
+      "url": "https://nabbra.org/en",
+      "homepage": "https://nabbra.org/en",
+      "type": "app",
+      "appStoreName": "Nabbra: Hearing Aid App",
+      "appStoreUrl": "https://apps.apple.com/us/app/nabbra-hearing-aid-app/id6751199524",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1364268_20261219_120452.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "听力辅助",
+        "无障碍",
+        "AI 降噪",
+        "音频处理",
+        "手机应用"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/nabbra",
+      "firstSeen": "2026-12-16T01:09:55+00:00",
+      "analysis": {
+        "targetAudience": "轻度到中度听力下降、还不想配昂贵助听器的中老年人，以及帮父母找方案的家庭",
+        "useCases": [
+          "看视频、听播客时按自己的听力曲线放大对白",
+          "会议或面对面交谈时用耳机降噪、突出人声",
+          "在 Chrome 里给网页视频调音（浏览器扩展）",
+          "给家里听不清的老人装一个先试试效果",
+          "作为助听器之外的日常补充方案"
+        ],
+        "designIntent": "团队近距离看到家人因助听器昂贵、维护麻烦而听不清，于是反问：为什么不能用大家已经有的手机和耳机？Nabbra 因此从「按个人听力调音」出发，把硬件门槛换成了软件。",
+        "problemSolved": "助听器价格高、验配麻烦，很多人不愿意戴。Nabbra 用手机 + 现有蓝牙耳机 + 听力图做个性化降噪与放大，把尝试成本降到一次免费试用。",
+        "tags": [
+          "听力辅助",
+          "无障碍",
+          "AI 降噪",
+          "音频处理",
+          "手机应用"
+        ],
+        "score": 8,
+        "scoreReason": "需求真实、方案克制（复用现有设备）、iOS/Android/Chrome 三端齐全，还有自研的 NABILA 模型和 7 天免费试用。扣分点是属于医疗相邻品类、效果因听损类型差异大，订阅价（月 $12.99）对老年用户并不便宜。",
+        "competitors": [
+          {
+            "name": "Apple 耳机辅助功能",
+            "url": "https://www.apple.com",
+            "comparison": "iPhone 自带听力图与耳机调节，免费但只绑定苹果设备"
+          },
+          {
+            "name": "Phonak",
+            "url": "https://www.phonak.com",
+            "comparison": "专业验配的助听器硬件，效果可靠但价格和门槛高"
+          },
+          {
+            "name": "Eargo",
+            "url": "https://www.eargo.com",
+            "comparison": "隐形助听器品牌，仍是硬件订阅路线"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1367536",
+      "name": "ulpaso — 可以逐轨编辑的 AI 音乐工作室",
+      "slug": "ulpaso-music-studio",
+      "description": "用歌词或风格描述生成整首歌，也能上传自己的录音做翻唱；生成之后可以在浏览器里按轨编辑——单独听贝斯、把某两小节的鼓调低、用键盘补一段钢琴，还带 8 声部合唱与人声合成。",
+      "url": "https://ulpaso.app/en",
+      "homepage": "https://ulpaso.app/en",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1367536_20261219_121500.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 音乐",
+        "音乐创作",
+        "分轨编辑",
+        "浏览器应用",
+        "创作工具"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/ulpaso-2",
+      "firstSeen": "2026-12-17T14:27:12+00:00",
+      "analysis": {
+        "targetAudience": "想用 AI 写歌、但不满于「一次成片」的业余音乐人、翻唱爱好者和小型内容创作者",
+        "useCases": [
+          "写歌词、选风格，生成带人声的歌或纯器乐",
+          "上传自己有权使用的录音或乐谱做翻唱改编",
+          "分轨后对某 3–30 秒片段下指令重做副歌",
+          "用屏幕键盘或 MIDI 键盘补一段乐器，或写八声部合唱",
+          "导出 MP3/WAV/FLAC 发布"
+        ],
+        "designIntent": "作者认为现有 AI 音乐工具把第一次渲染当终点，而真正做歌是反复修改出来的，于是把 DAW 式的逐轨编辑直接搬进浏览器，和 AI 生成放在同一个界面里。",
+        "problemSolved": "AI 音乐生成器只给整首成品、改不了局部。ulpaso 允许对任意片段下指令重做、或直接编辑音符和音量，把「生成」变成可以迭代的制作过程。",
+        "tags": [
+          "AI 音乐",
+          "音乐创作",
+          "分轨编辑",
+          "浏览器应用",
+          "创作工具"
+        ],
+        "score": 7,
+        "scoreReason": "分轨、局部重做和钢琴卷帘这套组合在消费级 AI 音乐里不常见，免费额度（每天 15 积分）也够试。但赛道拥挤（Suno/Udio），底层模型依赖第三方（ulpaso 1 / ACE Music），而且下载成品卡在 Pro 订阅后。",
+        "competitors": [
+          {
+            "name": "Suno",
+            "url": "https://suno.com",
+            "comparison": "最流行的 AI 歌曲生成器，出歌快但编辑粒度粗"
+          },
+          {
+            "name": "Udio",
+            "url": "https://www.udio.com",
+            "comparison": "生成质量高、支持局部重绘，但仍以整段为主"
+          },
+          {
+            "name": "ACE Studio",
+            "url": "https://acestudio.ai",
+            "comparison": "AI 歌声合成工具，偏人声制作，不是整首歌的生成与编辑"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1366969",
+      "name": "Murshid Browser — 内置 WebBrain 智能体的开源 Arc 替代浏览器",
+      "slug": "murshid-browser",
+      "description": "开源的 Chromium 浏览器，把 Arc 的侧边栏空间、固定文件夹和 Peek 预览带到 macOS、Windows、Linux；⌘T 就能让 WebBrain 读当前页面或直接替你操作，可接自己的 ChatGPT/Claude/Gemini 订阅或本地模型。",
+      "url": "https://murshid.one/",
+      "homepage": "https://murshid.one/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1366969_20261219_121500.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 浏览器",
+        "开源",
+        "浏览器代理",
+        "Arc 替代",
+        "隐私"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/murshid-browser",
+      "firstSeen": "2026-12-17T08:47:04+00:00",
+      "analysis": {
+        "targetAudience": "怀念 Arc 桌面版、又想把 AI 代理直接放进浏览器里的效率用户和开发者",
+        "useCases": [
+          "在 ⌘T 里问当前页面或 PDF 的内容，答案显示在页面旁边",
+          "用 /act 让它在真实标签页里筛选、排序、填表，随时可停",
+          "接自己的 ChatGPT/Claude/Gemini 订阅，或跑本地模型",
+          "用 Spaces 和 24 小时自动归档整理标签页，Shift+点击 Peek 预览",
+          "让 Claude Code / Cursor 通过本地 MCP 读取和操作页面"
+        ],
+        "designIntent": "作者喜欢 Arc「第二个文件夹就是我的工作空间」那种空间感，想在开源浏览器里复刻它，并顺手把 AI 代理放到一个快捷键之外——⌘T 既能找标签，也能把页面交给 AI。",
+        "problemSolved": "Arc 转向别处、桌面版停更，用户想要一个工作流相似的开源替代；同时浏览器里的 AI 往往要另装插件，Murshid 把 WebBrain 做进了原生命令栏，还能复用你已经付费的 AI 订阅。",
+        "tags": [
+          "AI 浏览器",
+          "开源",
+          "浏览器代理",
+          "Arc 替代",
+          "隐私"
+        ],
+        "score": 7,
+        "scoreReason": "开源、跨三平台、能复用已有 AI 订阅，对 Arc 流失用户有明确吸引力，WebBrain 本身也已有积累。但目前是 0.1.x 开发预览，安装包未签名，Widevine 加密视频可能播不了，日常主力使用风险偏高。",
+        "competitors": [
+          {
+            "name": "Arc",
+            "url": "https://arc.net",
+            "comparison": "垂直侧边栏工作流的标杆，但已不再重点投入桌面端"
+          },
+          {
+            "name": "Comet (Perplexity)",
+            "url": "https://www.perplexity.ai/comet",
+            "comparison": "商业 AI 浏览器，绑定 Perplexity 订阅，闭源"
+          },
+          {
+            "name": "WebBrain 插件",
+            "url": "https://github.com/webbrain-one/webbrain",
+            "comparison": "同一团队的浏览器扩展形态，不用换浏览器但没有 Arc 式空间管理"
+          }
+        ]
+      }
+    }
+  ]
+}
