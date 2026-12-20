@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:06:33.847249+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "patientcompanionnu.vercel.app",
+      "name": "Patient Companion — 用大白话读懂医疗账单的免费 AI 工具",
+      "slug": "patient-companion",
+      "description": "一个免费、免注册的医疗账单解读工具：拍照、上传 PDF 或粘贴账单文本，约一分钟后 AI 会逐行解释每项费用的含义、检查常见计费错误，并给出需要追问的红旗项、就诊准备清单和打电话沟通的话术。官方称不保存用户提交的任何内容。",
+      "url": "https://patient-companion-nu.vercel.app/",
+      "homepage": "https://patient-companion-nu.vercel.app/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/patientcompanionnu.vercel.app_20261220_120500.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "医疗账单",
+        "AI 解释",
+        "消费者工具",
+        "隐私保护"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50971048",
+      "firstSeen": "2026-12-19T22:40:26Z",
+      "analysis": {
+        "targetAudience": "收到美国医疗账单看不懂、怀疑被多收费，又不想先花钱请专业顾问的普通患者和家属",
+        "useCases": [
+          "拍下账单照片，逐行看懂每项收费是什么",
+          "让 AI 检查是否有重复计费、编码错误等常见问题",
+          "生成打电话给医院或保险公司时要问的问题和话术",
+          "整理下次就诊需要向医生确认的清单",
+          "核对保险已付金额和自付余额是否对得上"
+        ],
+        "designIntent": "医疗账单本身用编码和术语写成，患者通常只能照付。作者把大模型「读文档并解释」的能力做成一个不用账号、不存数据的免费工具，让求助的第一步足够轻。",
+        "problemSolved": "账单难读、计费错误难发现、和医院沟通时没有底气。Patient Companion 把账单翻译成大白话，并直接给出可执行的追问清单和沟通话术。",
+        "tags": [
+          "医疗账单",
+          "AI 解释",
+          "消费者工具",
+          "隐私保护"
+        ],
+        "score": 7,
+        "scoreReason": "痛点真实，输出（逐行解释、红旗项、清单、电话话术）非常具体，「免注册 + 不保存内容」也降低了隐私顾虑。扣分在仅面向美国医疗体系，解释准确性依赖模型，不能替代专业账单审查，且发布首日热度很低，仍是早期小项目。",
+        "competitors": [
+          {
+            "name": "Goodbill",
+            "url": "https://www.goodbill.com/",
+            "comparison": "人工加算法帮患者审查账单并谈判减免，但按节省金额抽成；Patient Companion 免费自助，不代办谈判"
+          },
+          {
+            "name": "ChatGPT / Claude 等通用 AI",
+            "url": "https://chatgpt.com/",
+            "comparison": "也能上传账单让它解释，但没有针对计费错误、追问清单和电话话术的固定流程"
+          },
+          {
+            "name": "医院账单部门与患者导航员",
+            "url": "https://www.healthcare.gov/",
+            "comparison": "官方渠道权威，但通常站在机构一侧，患者需要自己先弄懂账单才能有效提问"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1368029",
+      "name": "stepinside — 把房产挂牌链接变成可走进去的 3D 虚拟看房",
+      "slug": "stepinside",
+      "description": "粘贴 Zillow、Redfin、Airbnb 等公开房源链接或直接输入街道地址，stepinside 的 AI agent 会检索房屋信息、编写 Three.js 场景并测试，生成可在浏览器里漫游的 3D 看房页面，支持房间跳转和户型图视图。布局是基于挂牌信息的近似还原，生成通常需要几分钟，未登录用户需通过邮件链接确认。",
+      "url": "https://stepinside.app/",
+      "homepage": "https://stepinside.app/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1368029_20261220_120500.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "房产",
+        "3D 看房",
+        "AI Agent",
+        "空间生成"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/stepinside",
+      "firstSeen": "2026-12-17T11:22:40-08:00",
+      "analysis": {
+        "targetAudience": "异地找房、租房或远程初步筛选房源的购房者和租客，以及想给房源做可分享看房体验的中介与房东",
+        "useCases": [
+          "把 Redfin、Zillow 或 Airbnb 房源链接直接变成可走动的 3D 空间",
+          "在实地看房前先感受房间如何连通、动线是否合理",
+          "给不同房源切换户型图视图做对比",
+          "生成公开分享链接发给家人或客户一起看",
+          "把街道地址快速变成可预览的 3D 模型"
+        ],
+        "designIntent": "挂牌页通常是一组平铺照片，很难建立真实的空间感。团队让一个 agent 自行调研房屋、生成 Three.js 场景并测试，把「读房源信息」变成「走进去看看」。",
+        "problemSolved": "照片和二维户型图无法传达房间之间的连接关系，异地看房成本又高。stepinside 用 AI 生成可漫游的近似 3D 模型，帮用户在实地看房前快速判断哪些房子值得跑一趟。",
+        "tags": [
+          "房产",
+          "3D 看房",
+          "AI Agent",
+          "空间生成"
+        ],
+        "score": 8,
+        "scoreReason": "把 agent 的代码生成能力用在普通消费者的看房场景，链接即生成、可分享的形态很轻，几分钟出结果。扣分在布局和家具都是 AI 推测，官方也明确说不能当测量依据，生成还需邮箱登录确认。",
+        "competitors": [
+          {
+            "name": "Matterport",
+            "url": "https://matterport.com/",
+            "comparison": "真实空间扫描效果精确，但需要专用相机或到现场拍摄，普通房源链接无法直接生成"
+          },
+          {
+            "name": "Zillow 3D Home",
+            "url": "https://www.zillow.com/3d-home/",
+            "comparison": "平台内嵌的看房功能，依赖卖家或经纪人现场拍摄，只覆盖挂了 3D Home 的房源"
+          },
+          {
+            "name": "RoomGPT",
+            "url": "https://www.roomgpt.io/",
+            "comparison": "同样用 AI 处理房间图，但偏单张图的室内重新设计，不做整屋可漫游的 3D 场景"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1368592",
+      "name": "FindMeProfit — 逛车库拍卖时的 AI 淘货副驾",
+      "slug": "findmeprofit",
+      "description": "一款 iPhone 应用（目前通过 TestFlight 内测），逛车库拍卖或跳蚤市场时对着桌子拍一段视频，AI 助手 Pip 会圈出值得回头的物品并说明理由，同时给出转售估价、最高出价建议，以及扣除运费、油费和打包时间后的潜在利润。",
+      "url": "https://findmeprofit.com/",
+      "homepage": "https://findmeprofit.com/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1368592_20261220_120500.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "二手淘货",
+        "转售",
+        "AI 视觉",
+        "iPhone 应用"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/findmeprofit",
+      "firstSeen": "2026-12-17T19:03:11-08:00",
+      "analysis": {
+        "targetAudience": "周末逛车库拍卖、跳蚤市场的美国二手淘货爱好者和小型转售卖家",
+        "useCases": [
+          "边逛边扫桌面，让 AI 提示哪些不起眼的物件值得回头看",
+          "查看银器、餐具、老物件等的近期成交价参考",
+          "按目标利润倒算每件物品最高能出多少钱",
+          "用地图标记记住物品在摊位上的位置",
+          "结算一整趟的进价、售价和隐藏成本，看实际赚了多少"
+        ],
+        "designIntent": "有经验的老手能一眼识货，新手往往不知道哪些东西值钱。团队做了 Pip 当「第二双眼睛」，让你用 iPhone 摄像头边走边拍，替你留意可能被错过的尖货。",
+        "problemSolved": "二手淘货信息严重不对称，现场没时间逐件查价，常常事后才发现错过了值钱货或出价过高。FindMeProfit 把识别、估价和利润计算放进逛摊的过程里。",
+        "tags": [
+          "二手淘货",
+          "转售",
+          "AI 视觉",
+          "iPhone 应用"
+        ],
+        "score": 7,
+        "scoreReason": "场景具体且少见，把视觉识别、离线价格库和利润计算串成一条完整动线，还计算了运费、油费等隐藏成本，很接地气。扣分在 App 尚未公开发布，价格库仍在建设，识别和估价会有偏差，需要用户自己核对品相与成交记录。",
+        "competitors": [
+          {
+            "name": "eBay",
+            "url": "https://www.ebay.com/",
+            "comparison": "有已售记录和图片搜索，但需要现场逐件手动查，没有实时录屏识别与利润计算"
+          },
+          {
+            "name": "Google Lens",
+            "url": "https://lens.google/",
+            "comparison": "能识别物件是什么，但不提供转售价格、出价上限和利润估算"
+          },
+          {
+            "name": "PriceCharting",
+            "url": "https://www.pricecharting.com/",
+            "comparison": "专注游戏卡带、手办等收藏品价格，品类窄，也没有边走边扫的实时体验"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1368474",
+      "name": "Suzu Transcribe — 把一首歌转成多乐器总谱的 AI 听写工具",
+      "slug": "suzu-transcribe",
+      "description": "粘贴 YouTube 链接或上传不超过 10 分钟的音频，GPT-6.3 Astra 会反复聆听并写出每个乐器声部的乐谱。生成的乐谱可在浏览器中逐小节跟随播放，提供五线谱和乐团舞台两种视图，支持导出 PDF、MuseScore、MusicXML 和 MIDI；首次可免费生成一首。",
+      "url": "https://transcribe.usesuzu.com/",
+      "homepage": "https://transcribe.usesuzu.com/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1368474_20261220_120500.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "音乐",
+        "扒谱",
+        "AI 音频",
+        "乐谱"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/suzu-transcribe",
+      "firstSeen": "2026-12-17T17:10:03-08:00",
+      "analysis": {
+        "targetAudience": "想给管弦乐、游戏配乐或冷门曲目扒谱的音乐爱好者、学生、编曲人和乐队成员",
+        "useCases": [
+          "把喜欢的影视或游戏配乐变成多乐器分谱",
+          "导出 MIDI 或 MusicXML 进 DAW 继续编曲",
+          "用乐团舞台视图逐件乐器对照播放效果",
+          "音乐课堂或社团排练时快速拿到参考谱",
+          "为找不到现成乐谱的冷门曲目做一版可修改的底稿"
+        ],
+        "designIntent": "人工扒谱耗时且需要专业听音能力。作者想验证新一代大模型能否直接「听」完整编曲并写出各乐器声部，于是做成一个公开、可免费试一首的实验性服务。",
+        "problemSolved": "冷门曲目往往找不到现成乐谱，人工扒谱成本又高。Suzu Transcribe 把音频直接变成可播放、可导出的分谱，并标出 AI 不确定的小节方便人工复核。",
+        "tags": [
+          "音乐",
+          "扒谱",
+          "AI 音频",
+          "乐谱"
+        ],
+        "score": 8,
+        "scoreReason": "把大模型的音频理解能力做成普通音乐人直接可用的服务，多乐器分谱、逐小节回放和多格式导出完成度很高。扣分在生成一首要 1 到 2.5 小时、共享额度有限、AI 会听错，而且所有乐谱公开，商业可持续性还不清晰。",
+        "competitors": [
+          {
+            "name": "AnthemScore",
+            "url": "https://www.lunaverus.com/",
+            "comparison": "把音频转成 MIDI 或钢琴谱，偏单声部，不提供完整的多乐器分谱"
+          },
+          {
+            "name": "MuseScore",
+            "url": "https://musescore.com/",
+            "comparison": "海量人工扒谱社区，品质高但依赖有人愿意扒，冷门曲目常常没有"
+          },
+          {
+            "name": "Klangio",
+            "url": "https://klang.io/",
+            "comparison": "AI 转谱工具，主打单乐器或旋律转写，不做整首编曲的乐团级分谱"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1369847",
+      "name": "HeyGen Identity Vault — 用同意视频给你的脸加上防 AI 克隆锁",
+      "slug": "heygen-identity-vault",
+      "description": "HeyGen 推出的身份保护功能：创建真人视频头像时录一段朗读验证码的同意视频完成身份核验，之后上传到 HeyGen 的人脸照片或视频都会与已验证身份比对，未经本人或授权账号同意的克隆请求会被自动拦截，并通过邮件通知本人。",
+      "url": "https://www.heygen.com/identity-vault",
+      "homepage": "https://www.heygen.com/identity-vault",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1369847_20261220_120500.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "深度伪造防护",
+        "数字身份",
+        "AI 头像",
+        "隐私安全"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/heygen",
+      "firstSeen": "2026-12-18T06:53:02-08:00",
+      "analysis": {
+        "targetAudience": "在 HeyGen 上使用真人数字人头像的创作者与企业团队，以及担心自己被做成 AI 分身的公众人物和普通用户",
+        "useCases": [
+          "创建个人视频头像时录制同意视频完成身份绑定",
+          "阻止别人上传你的脸生成 HeyGen 头像",
+          "给同事、经纪人或客户临时授权使用你的数字人分身",
+          "收到可疑克隆提醒后一键否认并触发平台核查",
+          "企业培训或营销视频里保护出镜员工的肖像"
+        ],
+        "designIntent": "团队认为头像越逼真，保护真人本身的机制就越重要，并希望把这种保护变成行业默认。于是把同意核验直接内嵌进 Personal Avatar 的创建流程，同时对同行公开这套做法。",
+        "problemSolved": "AI 数字人让盗用他人肖像做视频或实施诈骗的门槛越来越低，本人却很难知道自己是否被冒充。Identity Vault 把「谁同意过」变成可核验的凭证，在平台侧拦截未授权使用并通知本人。",
+        "tags": [
+          "深度伪造防护",
+          "数字身份",
+          "AI 头像",
+          "隐私安全"
+        ],
+        "score": 8,
+        "scoreReason": "由头像平台自己承担 likeness 保护责任，比事后检测更靠前；同意视频 + 上传比对 + 自动拦截 + 通知本人的闭环清晰，且对普通用户几乎无额外操作。扣分在只保护 HeyGen 站内、不覆盖声音和站外内容，照片头像和卡通头像也不在保护范围内。",
+        "competitors": [
+          {
+            "name": "Truepic",
+            "url": "https://truepic.com/",
+            "comparison": "做内容凭证与真实性验证，偏采集端防伪，不负责平台内头像授权的实时拦截"
+          },
+          {
+            "name": "Reality Defender",
+            "url": "https://www.realitydefender.com/",
+            "comparison": "深伪检测服务，事后判断内容真假，无法阻止未授权头像在源头被创建"
+          },
+          {
+            "name": "其他 AI 头像平台（如 Synthesia）",
+            "url": "https://www.synthesia.io/",
+            "comparison": "同样要求授权，但尚未推出平台级、跨账号的已验证身份自动比对与拦截机制"
+          }
+        ]
+      }
+    }
+  ]
+}
