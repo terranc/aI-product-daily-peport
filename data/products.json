@@ -61887,8 +61887,10 @@
       "cooldownExpiresAt": "2026-12-31T04:07:31.304610+00:00",
       "metrics": {
         "featuredInDaily": true,
-        "lastFeaturedDate": "2026-12-17"
-      }
+        "lastFeaturedDate": "2026-12-21",
+        "featuredInWeekly": true
+      },
+      "lastUpdated": "2026-12-21T04:17:06.728834+00:00"
     },
     {
       "id": "producthunt.com/r/p/1351244",
@@ -63499,6 +63501,6 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-21T04:05:47.306486+00:00",
+  "lastUpdated": "2026-12-21T04:17:06.728834+00:00",
   "totalProducts": 1003
 }

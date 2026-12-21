@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T04:17:06.728834+00:00",
+  "productCount": 1,
+  "type": "weekly",
+  "sourceDailyReport": {
+    "date": "2026-12-17",
+    "detailHref": "products/loosn.html"
+  },
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1361311",
+      "name": "Loosn（AI 物理治疗师 Kai）",
+      "slug": "loosn",
+      "description": "每天 13 分钟的 AI 物理治疗：处方由持证物理治疗师审核并发布，AI 教练 Kai 根据你当天的疼痛、睡眠和精力自动调整训练强度，用 iPhone 摄像头实时给动作打分并语音纠正姿势。",
+      "url": "https://loosn.ai/",
+      "homepage": "https://loosn.ai/",
+      "type": "app",
+      "appStoreName": "Loosn: Back Pain & Mobility",
+      "appStoreUrl": "https://apps.apple.com/us/app/loosn-back-pain-mobility/id6762624829",
+      "screenshotUrl": "assets/screenshots/producthunt_com_r_p_1361311_1797480260.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "健康",
+        "物理治疗",
+        "运动康复",
+        "AI 教练",
+        "iPhone App"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/loosn",
+      "firstSeen": "2026-12-14T07:34:57-08:00",
+      "analysis": {
+        "targetAudience": "有腰背疼痛、久坐劳损或术后康复需求，但排不上号、看不起或没时间频繁跑线下物理治疗的人",
+        "useCases": [
+          "久坐上班族每天花 13 分钟跟着 Kai 做一套缓解下背痛的居家训练",
+          "早晨用 30 秒签到疼痛/睡眠/精力，让当天的训练自动变轻或加量",
+          "打开摄像头做动作，画面实时给出姿势纠正与语音提示（100+ 条口播提示）",
+          "在两次线下复诊之间保持训练依从性，把治疗师的处方变成每天能执行的课表",
+          "出现红旗症状时被 Kai 拦下并转介给真人物理治疗师"
+        ],
+        "designIntent": "创始人原本学医，发现物理治疗效果明确但供给极度稀缺，大部分人回家只拿到一张打印纸动作表。于是他们和物理治疗师团队一起把康复方案结构化，让 AI 教练按每天的身体状态重新编排，并把「何时该看医生」的临床判断写进产品。",
+        "problemSolved": "解决居家康复「没人管、坚持不下去、动作做错也不知道」的问题：把评估、每日调整、实时动作反馈、疼痛趋势追踪收进一个 App，且不需要预约、转诊或保险。",
+        "tags": [
+          "健康",
+          "物理治疗",
+          "运动康复",
+          "AI 教练",
+          "iPhone App"
+        ],
+        "score": 9,
+        "scoreReason": "【深度调研亮点】① 临床闭环写进产品而非 PPT：60 秒评估把用户分进 9 种 Movement Profile（官网样本占比：Desk Warrior 62%、Weekend Warrior 18%、Recovery Seeker 12%、Long Hauler 5%、Movement Starter 3%），每天 30 秒疼痛/睡眠/精力打卡驱动 Kai 重排当天训练；摄像头在设备端做动作评分（官网称 100+ 条语音纠正提示，视频不出手机）；疼痛加重时走 SOS 流程，先做红旗症状筛查，必要时转给真人物理治疗师。② 供给侧设计才是真差异化：PT Studio 让持证物理治疗师发布康复方案，PT 拿订阅收入 70%、可自定价 $2.99–$14.99/月，平台 24–48 小时临床审核；官网宣称头部 PT 月入 $40k+、单一方案服务 3.1 万用户，另有 3 万+ 用户在候补名单，300 个创始名额目前只占了 10 个。③ 创始人可查：Dr. Jossy Onwude 医生出身，2018–2024 年在伦敦 GI 数字疗法公司 Bold Health 任联合创始人兼首席产品与医学官，2025 年起在英国 NHS 做产品，2026-04-23 在 Wyoming 注册公司 Open Prognosis, Inc.（注册与通讯地址在英国 Hemel Hempstead），自筹、未披露融资。④ 合规话术克制得少见：官网与 App 明确「不是医疗器械、不诊断」，还专门发了一篇自曝短板的证据综述——引用 2022 年 JMIR 56 项 RCT 汇总（疼痛 SMD 0.19）、2026 年 AI 低背痛 meta 分析（5 项试验 1939 人，合并 3 项 594 人，疼痛仅降 0.7/10，确定性低），并直说「没有 Kai 本身的已发表试验」。⑤ 发布与迭代节奏落地：App Store 版本 1.5.3（11-29）→1.5.6（12-19 前后）两周四个版本；3 天免费试用后 $19.99/月或 $99.99/年；Android 候补中，仅英文。扣分：App Store 尚无评分与评论，PH 首发 63 票仅当日第 26 名，循证基础薄弱，且纯 C 端自费 $20/月对上「员工 $0 用」的 Hinge/Sword 处于价格劣势。",
+        "competitors": [
+          {
+            "name": "Hinge Health",
+            "url": "https://www.hingehealth.com",
+            "comparison": "2025-05 在 NYSE 上市（HNGE），2025 营收 $587.9M（+51%）、78.3 万活跃会员、2460 万覆盖人群，App Store 4.9 星/12.2 万评；强在雇主与保险渠道、硬件+真人教练+AI 的组合，个人无法自助订阅。"
+          },
+          {
+            "name": "Sword Health",
+            "url": "https://www.swordhealth.com",
+            "comparison": "2026 年初估值约 $4.15B、ARR 约 $240M，2026-01 以 $285M 收购 Kaia Health 并把其计算机视觉并入 Phoenix 平台，走「AI 自主治疗」路线；同样只卖雇主/保险，App Store 4.7 星/4 万评。"
+          },
+          {
+            "name": "Kaia Health",
+            "url": "https://www.kaiahealth.com",
+            "comparison": "较早做 AI 动作识别的 MSK 数字疗法，主战场欧洲与德国医保报销（覆盖 7000 万人），2026 年 1 月被 Sword 收购；C 端无法像 Loosn 一样直接付费开始。"
+          },
+          {
+            "name": "线下物理治疗 + 打印动作表",
+            "url": "https://www.aia.org",
+            "comparison": "效果最确定，但受费用、排队与地域限制；治疗师给的居家动作表缺乏反馈、依从性差（Loosn 引用数据称最高 70% 的人坚持不下来），Loosn 抢的正是两次复诊之间的空档。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": null,
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-21",
+        "featuredInWeekly": true
+      },
+      "sourceDailyReport": {
+        "date": "2026-12-17",
+        "detailHref": "products/loosn.html"
+      },
+      "weeklyDeepDive": {
+        "growthData": "1) 规模数据未披露：官方没有公开用户数、营收或留存；官网只给了营销口径的数字——「头部 PT 月入 $40k+」「单一方案 3.1 万用户」「3 万+ 用户在候补」，以及 PT Studio 的 300 个创始名额只被占了 10 个。2) 可核实的时间线：Open Prognosis, Inc. 于 2026-04-23 在 Wyoming 注册（注册与通讯地址在英国 Hemel Hempstead）；App Store 版本 1.5.3（11-29）→1.5.4（12-01）→1.5.5（12-12）→1.5.6（约 12-19）；12-10 上 Science of Apps Launchpad，12-14 被 LaunchFree、Ignlab 收录，12-16 登 Product Hunt（63 票、当日第 26 名），12-17 发 GlobeNewswire 通稿并被 thenewsfront、forpressrelease 转载，同日被 healthcarter《12 Best Physical Therapy Apps for Lower Back Pain》列为第 1 名。3) 融资：Crunchbase 与 The HealthTech Signal 均显示金额未披露（bootstrapped / seed undisclosed），无公开轮次。4) 商业化：C 端 3 天试用后 $19.99/月或 $99.99/年；B 端为 PT Studio 的 70/30 分成（PT 自定价 $2.99–$14.99/月）。",
+        "communityActivity": "声量处于「刚发布、真实但很小」：PH 63 票 1 条评论（创始人自述贴：引用「最高 70% 的人坚持不下居家训练」，并抛出三个求反馈的问题），未进当日前 20；HN 未检索到讨论帖；Reddit 无有效帖子。可见用户信号只有官网三条证言（疼痛 7→2/6 周、form score +19、依从率 86%）和 Science of Apps 上 1 条 vouch；第三方评测是 completeaitraining（12-17，点出 iOS 独占、摄像头评分受机位与光线影响、不适合复杂多关节问题）与 healthcarter 榜单，均为按官方口径描述，未见独立实测。唯一的一手叙事来自创始人：医生转数字健康、给娃换尿布时闪了腰，发现现有 App 对新手父母都没用。",
+        "updateFrequency": "iOS 高频小步迭代：1.5.3（11-29）→1.5.6（约 12-19）两周四个版本，更新说明统一为「bug 修复与体验改进」；最新一版补上 Kai 的语音带练（报数、倒计时、丢框提醒）与呼吸练习语音。官网内容侧同步扩张：/how-it-works、/conditions/lower-back-pain、/answers/*、/built-for/new-parents、/blog 证据综述均在 12 月内更新（证据文标注 LAST UPDATED Dec 17, 2026）。Android 仅有候补名单，无时间表。",
+        "marketPosition": "赛道大且已被验证，但 Loosn 站的位置不同。全球数字 MSK 市场 2024 年 $4.4B，2025–26 约 $5.1–6.0B，CAGR 约 17.7%，2030 年预计 $11.6B；其中 AI 慢性疼痛教练子赛道 2025 年 $1.68B→2026 年 $2.06B→2030 年 $4.61B（CAGR 22.7%）。企业/保险渠道被两巨头把持：Hinge Health（2025-05 IPO，2025 营收 $587.9M、+51%，78.3 万活跃会员，2026 指引 $856–860M，市值约 $4.3B）与 Sword Health（2026 年初估值 $4.15B、ARR 约 $240M，收购 Kaia 后主推 Phoenix 自主 AI 治疗）。Loosn 走第三条路：不接保险、不要转诊、个人自费、直面患者，用 PT 分成做供给侧冷启动——在「没有雇主福利又排不上号」的人群里有位置，但 $19.99/月对上员工常是 $0 的 Hinge/Sword，价格战打不赢。",
+        "differentiation": "1) 供给侧网络而非内容库：PT Studio 把持证治疗师的方案变成 Kai 可执行的临床逻辑（分期、进阶规则、高痛日降级、禁忌症标记），PT 拿 70%、自定价、24–48 小时临床审核——竞品是雇治疗师或买内容，Loosn 想做治疗师的长尾变现渠道。\n2) 每日自适应而非固定课表：30 秒打卡（疼痛/睡眠/精力）加动作评分回灌次日排课，官网强调「第 6 周的计划来自你自己的 6 周数据」。\n3) 端侧视觉加语音带练：动作评分在设备端完成、视频不出手机，100+ 条口播提示，默认 13 分钟、最低 3 分钟 reset——为「带娃/上班只有一刻钟」的人刻意设计的时长。\n4) 边界感：主动筛查红旗症状并转真人，公开自曝循证短板（无自身 RCT、AI 低背痛 meta 分析效应量未达临床意义阈值），这在同类小团队数字健康产品里少见。",
+        "risksAndChallenges": "1) 疗效未被验证：自有证据综述承认没有 Kai 的已发表试验，AI 低背痛 meta 分析合并效应量 0.7/10 未达临床意义阈值、确定性低；一旦被监管或媒体按「AI 物理治疗」追责，话术空间有限。\n2) 无口碑数据：App Store 尚无评分评论，PH 63 票，冷启动几乎全靠创始人网络与目录站。\n3) iOS 单平台、英文单语、$19.99/月纯自费，对上企业渠道竞品的 $0 价格劣势明显。\n4) 摄像头评分受机位与光线影响，复杂多关节问题不适用。\n5) 供给侧仍在冷启动（300 个创始名额只占 10 个），「3 万+ 候补」与「3.1 万用户」目前无法核实。\n6) 一人主导（医生创始人 + PT 团队 + 1 名 AI 工程师），无披露融资，抗大厂复制能力弱。",
+        "outlook": "短期看两件事：Android 版上线与 App Store 首批真实评分，以及 PT Studio 的 300 个创始名额能否填满——后者决定「治疗师分成网络」是真护城河还是营销话术。中期看商业模型：个人自费 $19.99/月要对抗企业福利里 $0 的 Hinge/Sword，更可能活下来的路径是当「诊所与居家之间的依从性工具」（服务已有 PT 的用户做间期训练），或反过来向诊所/雇主卖 PT Studio 的 SaaS。若 Hinge/Sword 把同类端侧视觉与自适应排课下放到消费者自助版，Loosn 的差异化会迅速收窄到「70% 分成」的供给侧故事。"
+      }
+    }
+  ]
+}
