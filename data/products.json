@@ -63166,8 +63166,339 @@
       },
       "cooldownExpiresAt": "2027-01-03T04:06:33.847249+00:00",
       "lastUpdated": "2026-12-20T04:06:33.847249+00:00"
+    },
+    {
+      "id": "producthunt.com/r/p/1372290",
+      "name": "Tarry（泰瑞）",
+      "slug": "tarry",
+      "description": "把 AI 跑在自己电脑上的个人助理：在手机上聊天，家里的电脑用 Claude Code / Codex 执行，结果直接落成待办、书签、日历和笔记。",
+      "url": "https://tarry.here",
+      "homepage": "https://tarry.here",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1372290_1797825778.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "个人助理",
+        "本地AI",
+        "待办",
+        "日历"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/r/p/1372290?app_id=339",
+      "firstSeen": "2026-12-19T22:19:19-08:00",
+      "analysis": {
+        "targetAudience": "希望数据与算力留在自己电脑、已在使用 Claude Code 或 Codex 的个人效率用户",
+        "useCases": [
+          "聊天记待办并自动带截止时间与提醒",
+          "把链接丢进对话自动存成带标题和分类的书签",
+          "一句话创建 Google 日历日程并双向同步",
+          "让 AI 翻 Gmail、起草回复，确认后才发送",
+          "在手机上查看家里电脑跑完的任务结果"
+        ],
+        "designIntent": "作者认为多数 AI 助理只回一句「已保存」，用户无法确认结果是否真的落地，因此 Tarry 把执行过程与结果以待办、书签、日历、笔记四个可见标签摊在屏幕上。同时让 AI 跑在自己的电脑上，用自己已有的 API Key，而不是再付一份订阅费。",
+        "problemSolved": "解决 AI 助理黑箱执行、结果不可核对的问题；并把个人记忆与数据保存在本机，电脑关机时请求排队、开机后继续处理。",
+        "tags": [
+          "个人助理",
+          "本地AI",
+          "待办",
+          "日历",
+          "开源"
+        ],
+        "score": 8,
+        "scoreReason": "「结果可见、可核对」切中了 AI 助理普遍痛点，手机发起+自家电脑执行的架构既省订阅又护数据；免费开源、跨 macOS/Windows。扣分点是依赖用户自备 Claude Code/Codex 与 API Key，上手门槛偏高，手机端 App 尚在准备中。",
+        "competitors": [
+          {
+            "name": "Rewind",
+            "url": "https://www.rewind.ai",
+            "comparison": "同样强调本地记忆，但只做记录与回溯，不替你执行待办/日历写入"
+          },
+          {
+            "name": "Motion",
+            "url": "https://www.usemotion.com",
+            "comparison": "AI 自动排程更强，但纯云端、需订阅，且不提供手机对自家电脑的执行架构"
+          },
+          {
+            "name": "Apple 提醒事项 + Siri",
+            "url": "https://www.apple.com/reminders/",
+            "comparison": "零成本、系统级，但跨 App 执行与结果核对能力弱，无法调用 Claude Code/Codex"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-04T04:05:47.306486+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-21"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1367776",
+      "name": "Wring 2.0",
+      "slug": "wring-2-0",
+      "description": "Mac 菜单栏里的 13 个离线小工具，2.0 新增 Safe Context Prep：把日志、cURL 里的密钥先打码，再粘给 AI。",
+      "url": "https://getwring.app",
+      "homepage": "https://getwring.app",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1367776_1797825804.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "隐私",
+        "离线",
+        "Mac",
+        "密钥脱敏"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/r/p/1367776?app_id=339",
+      "firstSeen": "2026-12-17T08:52:37-08:00",
+      "analysis": {
+        "targetAudience": "经常把日志、配置、cURL 命令粘给 ChatGPT / Claude 求助的 Mac 用户",
+        "useCases": [
+          "粘贴日志前扫描并替换 API Key、Token、Cookie",
+          "校验 JWT、格式化与对比 JSON",
+          "逐行检查 JSONL 报错、预览补丁",
+          "在 Keychain 里管理 .env 并导出 .env.example",
+          "用正则、哈希等小工具做临时调试"
+        ],
+        "designIntent": "作者原本为调试时的小任务做了菜单栏工具箱，2.0 想解决一个两难：让 AI 帮忙必须贴日志，但日志里往往带着密钥和密码。于是做了本地脱敏——只替换敏感值、保留请求与报错的结构。",
+        "problemSolved": "降低把 API Key、连接串密码、Cookie 贴进云端 AI 造成的泄露风险；应用沙盒且无网络权限，数据不出本机。",
+        "tags": [
+          "隐私",
+          "离线",
+          "Mac",
+          "开发者工具",
+          "密钥脱敏"
+        ],
+        "score": 8,
+        "scoreReason": "「用 AI 之前先脱敏」是随着 AI 办公普及而变得刚需的一步，本地处理 + 无网络权限的设计有说服力，4.99 美元买断无订阅。局限是仅 macOS 26+、基于规则匹配会漏判，且偏开发者场景。",
+        "competitors": [
+          {
+            "name": "CyberChef",
+            "url": "https://gchq.github.io/CyberChef/",
+            "comparison": "浏览器端功能更强，但需手动拼流程，没有面向 AI 粘贴场景的一键脱敏"
+          },
+          {
+            "name": "DevUtils",
+            "url": "https://devutils.com",
+            "comparison": "同为 Mac 菜单栏开发者工具箱，但没有针对 AI 上下文的密钥脱敏流程"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-04T04:05:47.306486+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-21"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1367462",
+      "name": "Inflow AI",
+      "slug": "inflow-ai",
+      "description": "在 Mac / Windows 上本地记录你的工作上下文，在任意输入框按一个键，就用你的口吻写出带人名、日期和细节的回复。",
+      "url": "https://stayinflowai.com",
+      "homepage": "https://stayinflowai.com",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1367462_1797825823.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "写作助手",
+        "本地记忆",
+        "桌面应用",
+        "会议"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/r/p/1367462?app_id=339",
+      "firstSeen": "2026-12-17T05:48:13-08:00",
+      "analysis": {
+        "targetAudience": "每天在邮件、Slack 里反复补充背景信息的职场用户",
+        "useCases": [
+          "任意应用输入框里一键起草邮件或回复",
+          "从屏幕内容自动记住人名、项目与承诺",
+          "会前简报，可选开启会议记录（无机器人入会）",
+          "通过 MCP 把自己的工作上下文交给 Claude / ChatGPT",
+          "屏幕顶部提醒「欠别人什么、在等谁」"
+        ],
+        "designIntent": "作者认为每写一封回复都要先「翻找上下文」是最大的浪费，而 AI 工具只知道你告诉它的东西。于是把工作记忆建在本地，并随时带到光标所在的位置，像语音输入一样只按一个键。",
+        "problemSolved": "解决 AI 写作工具缺少个人工作上下文、需要反复粘贴背景的问题；记忆留在本机，只有对模型的请求离开设备。",
+        "tags": [
+          "写作助手",
+          "本地记忆",
+          "桌面应用",
+          "会议",
+          "隐私"
+        ],
+        "score": 9,
+        "scoreReason": "把「上下文」做成常驻本地的工作记忆，是 AI 写作工具真正缺的一环，一键在任意输入框触发、无需切换工具，公测 30 天内写入键被按了两万多次说明需求真实。扣分点是订阅付费、仅 Mac/Windows 11，且需要授权读取屏幕文本。",
+        "competitors": [
+          {
+            "name": "Wispr Flow",
+            "url": "https://wisprflow.ai",
+            "comparison": "解决语音转文字，不解决「写什么」的上下文问题"
+          },
+          {
+            "name": "Notion AI",
+            "url": "https://www.notion.so/product/ai",
+            "comparison": "能力限于 Notion 内，无法在任意应用输入框里写"
+          },
+          {
+            "name": "Microsoft Copilot",
+            "url": "https://copilot.microsoft.com",
+            "comparison": "绑定 Office 生态、云端记忆，不跟踪你在任意屏幕上的工作上下文"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-04T04:05:47.306486+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-21"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1368384",
+      "name": "Neural Canvas",
+      "slug": "neural-canvas",
+      "description": "会边讲边画的 AI 画布：把抽象机制画成可动手改参数的 3D 场景，改完还能接着追问。",
+      "url": "https://worklayer-neural-canvas.web.app",
+      "homepage": "https://worklayer-neural-canvas.web.app",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1368384_1797825844.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "可视化",
+        "教学",
+        "3D",
+        "交互画布"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/r/p/1368384?app_id=339",
+      "firstSeen": "2026-12-17T15:41:09-08:00",
+      "analysis": {
+        "targetAudience": "需要把抽象机制讲清楚的教师、科普创作者与技术型尝鲜者",
+        "useCases": [
+          "地理与天文演示（转动地球看城市灯光）",
+          "机械原理演示（改曲柄长度看活塞行程）",
+          "几何、物理课堂的互动讲解",
+          "边听语音讲解边拖拽调整场景",
+          "接入自己的 OpenRouter Key 问任意问题"
+        ],
+        "designIntent": "灵感来自沙画「一挥手换一个场景」，作者希望对话状态与画面状态是同一个对象：你改了场景，下一个回答就基于改过的场景继续推理，而不是回到纯文本聊天。",
+        "problemSolved": "解决用文字解释空间关系与因果关系低效的问题，把「口头描述 + 事后手绘示意图」变成可交互、可追问的实时场景。",
+        "tags": [
+          "可视化",
+          "教学",
+          "3D",
+          "交互画布",
+          "语音讲解"
+        ],
+        "score": 7,
+        "scoreReason": "「随讲随画、改完场景继续追问」是有辨识度的交互范式，七个示例免注册可试。但需要自备 OpenRouter Key，Key 仅存当前标签页、刷新需重连，且缺少导出与协作，仍属个人实验项目阶段。",
+        "competitors": [
+          {
+            "name": "GeoGebra",
+            "url": "https://www.geogebra.org",
+            "comparison": "交互数学工具成熟稳定，但场景需手工搭建，不会边讲边生成"
+          },
+          {
+            "name": "Desmos",
+            "url": "https://www.desmos.com",
+            "comparison": "函数绘图强，限于二维图像，无 AI 对话与 3D 场景"
+          },
+          {
+            "name": "Manim",
+            "url": "https://www.manim.community",
+            "comparison": "能做出精美动画，但需要写代码、无法实时交互与追问"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-04T04:05:47.306486+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-21"
+      }
+    },
+    {
+      "id": "v2ex.com/t/1266258",
+      "name": "Hikabase",
+      "slug": "hikabase",
+      "description": "本地优先的知识管理软件：无限白板、PDF / EPUB 阅读、RSS 订阅与 AI 原生笔记，刚发布 v1.0.0。",
+      "url": "https://hikabase.hika.fyi",
+      "homepage": "https://hikabase.hika.fyi",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1266258_1797825863.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "知识管理",
+        "本地优先",
+        "白板",
+        "PDF",
+        "RSS"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1266258",
+      "firstSeen": "2026-12-21T03:34:22+00:00",
+      "analysis": {
+        "targetAudience": "希望知识库留在本地、把笔记/PDF/RSS/AI 对话放在一处的知识工作者",
+        "useCases": [
+          "无限白板 + 卡片笔记做专题研究",
+          "PDF / EPUB 阅读、批注并直接生成卡片",
+          "RSS 订阅、翻译与相似文章合并",
+          "选中文字让 AI 解释、举例，或对比多张卡片",
+          "用 Markdown 导出 / 备份自己的知识库"
+        ],
+        "designIntent": "作者自己的知识散落在 RSS、PDF 高亮、Obsidian/Notion 笔记和 ChatGPT 对话里，真正要用时联系不起来，于是把阅读、思考、整理和 AI 探索放进同一个工具。",
+        "problemSolved": "解决知识分散在多个云服务、数据不在自己手里的问题；桌面端用 SQLite 本地存储、无需注册账号，AI 可用自己的 API Key 或本机 Codex / Claude Code。",
+        "tags": [
+          "知识管理",
+          "本地优先",
+          "白板",
+          "PDF",
+          "RSS"
+        ],
+        "score": 7,
+        "scoreReason": "白板 + 阅读台 + AI 原生三合一，且明确本地优先、可导出 Markdown，还承诺停止运营后发布离线最终版，对长期笔记库很加分。扣分点是个人开发项目、仅支持 macOS Apple Silicon 与 Windows x64，生态与插件尚早期。",
+        "competitors": [
+          {
+            "name": "Obsidian",
+            "url": "https://obsidian.md",
+            "comparison": "本地 Markdown 生态成熟，但白板与 PDF/RSS 阅读整合弱，AI 依赖第三方插件"
+          },
+          {
+            "name": "Notion",
+            "url": "https://www.notion.so",
+            "comparison": "协作与数据库强，但数据在云端、离线体验差"
+          },
+          {
+            "name": "Logseq",
+            "url": "https://logseq.com",
+            "comparison": "大纲式本地笔记，缺少统一阅读台与 AI 原生工作流"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-04T04:05:47.306486+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-21"
+      }
     }
   ],
-  "lastUpdated": "2026-12-20T04:06:33.847249+00:00",
+  "lastUpdated": "2026-12-21T04:05:47.306486+00:00",
   "totalProducts": 1003
 }
