@@ -63499,8 +63499,359 @@
         "featuredInDaily": true,
         "lastFeaturedDate": "2026-12-21"
       }
+    },
+    {
+      "id": "v2ex.com/t/1266524",
+      "name": "书童 Pagekin",
+      "slug": "pagekin",
+      "description": "本地优先的 AI 长篇小说写作桌面软件：人物资料、章节大纲和正文放在同一本书里，可随时切换 AI 模型，改稿支持改前改后并排对照。",
+      "url": "https://www.orz.md/ai-novel-writer/",
+      "homepage": "https://www.orz.md/ai-novel-writer/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1266524_1797912225.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "写作",
+        "长篇小说",
+        "本地优先",
+        "开源",
+        "AI 助手"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1266524",
+      "firstSeen": "2026-12-22T03:37:25+00:00",
+      "analysis": {
+        "targetAudience": "用 AI 辅助写长篇小说、希望书稿留在自己电脑上的作者与网文创作者",
+        "useCases": [
+          "按章节大纲续写或扩写长篇小说",
+          "给角色建立人物资料库并在写作时随时引用",
+          "让 AI 把一段文字改得更克制，逐段决定是否采用",
+          "写到中途换成另一家 AI 模型继续写",
+          "用 Ollama 在本地离线跑模型写作"
+        ],
+        "designIntent": "作者把 AI 写作当成长期工程：书稿、人物和大纲要沉淀在自己手里，而不是散落在聊天记录里；同时希望不被单一模型绑定，随时能换更强的模型。",
+        "problemSolved": "解决 AI 写作工具把稿件锁在云端、换个模型就要重开一个对话的问题；书稿存在本地，修改以左右对照方式呈现，可分段采纳，保留原稿最后一句这类细节。",
+        "tags": [
+          "写作",
+          "长篇小说",
+          "本地优先",
+          "开源",
+          "AI 助手"
+        ],
+        "score": 8,
+        "scoreReason": "面向长篇小说这一具体场景做了人物、大纲、章节的结构化组织，改稿左右对照可逐段采纳很实用，且开源免费、支持 DeepSeek/OpenAI 与 Ollama 本地模型。扣分点是个人项目，界面与生态尚早期，移动端与协作缺失。",
+        "competitors": [
+          {
+            "name": "Sudowrite",
+            "url": "https://www.sudowrite.com",
+            "comparison": "AI 写作功能最全，但订阅贵、书稿在云端，不能自由换模型"
+          },
+          {
+            "name": "NovelCrafter",
+            "url": "https://www.novelcrafter.com",
+            "comparison": "同样支持大纲与人物库，但绑定自家 BYOK 体系，桌面本地化程度不如 Pagekin"
+          },
+          {
+            "name": "NovelAI",
+            "url": "https://novelai.net",
+            "comparison": "擅长续写与风格模仿，但缺少章节级书稿管理与改稿对照"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-05T04:08:04.262374+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-22"
+      }
+    },
+    {
+      "id": "v2ex.com/t/1266581",
+      "name": "SolidCanvas",
+      "slug": "solidcanvas",
+      "description": "浏览器里的 AI 参数化 CAD 工具：用自然语言描述外壳长宽高、壁厚、孔距，即可生成可编辑、可导出水密 STL 直接 3D 打印的模型。",
+      "url": "https://solidcanvas.app/",
+      "homepage": "https://solidcanvas.app/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1266581_1797912225.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "3D 打印",
+        "CAD",
+        "参数化建模",
+        "硬件原型",
+        "自然语言"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1266581",
+      "firstSeen": "2026-12-22T03:37:25+00:00",
+      "analysis": {
+        "targetAudience": "做硬件原型和 3D 打印、只需要画简单外壳与支架的创客和工程师",
+        "useCases": [
+          "用一句话生成带 PCB 铜柱的电子外壳",
+          "拖动滑块实时调整长宽高、壁厚与孔距",
+          "用自然语言对话修改已有模型",
+          "导出水密 STL 直接切片打印",
+          "导出 GLB 做模型评审或 2K PNG 做展示图"
+        ],
+        "designIntent": "作者做硬件原型时发现 Fusion 360 / FreeCAD 太重，而文生 3D 模型出来的网格往往不水密、尺寸也无法精确到毫米，于是把「AI 生成参数化代码 + 浏览器本地几何内核」结合起来。",
+        "problemSolved": "解决轻量建模需求下专业 CAD 门槛高、AI 文生 3D 不可制造的问题：模型由参数化代码驱动，拖动滑块在浏览器本地实时更新几何、不消耗 AI 额度，导出即可打印。",
+        "tags": [
+          "3D 打印",
+          "CAD",
+          "参数化建模",
+          "硬件原型",
+          "自然语言"
+        ],
+        "score": 8,
+        "scoreReason": "切中 3D 打印爱好者的真实痛点——小外壳、小支架这类需求用专业 CAD 太重、文生 3D 又不可制造；参数化代码 + 本地几何内核的设计既保证毫米精度又不烧额度。扣分点是仅覆盖简单机械件，复杂曲面能力有限，且依赖浏览器内算力。",
+        "competitors": [
+          {
+            "name": "Fusion 360",
+            "url": "https://www.autodesk.com/products/fusion-360",
+            "comparison": "功能完整但学习曲线陡、订阅贵，轻量需求显得过重"
+          },
+          {
+            "name": "Zoo Text-to-CAD",
+            "url": "https://zoo.dev/text-to-cad",
+            "comparison": "同样用文本生成 CAD，但偏工程团队与 API，导出与调参交互不如 SolidCanvas 直接"
+          },
+          {
+            "name": "FreeCAD",
+            "url": "https://www.freecad.org",
+            "comparison": "免费开源，但参数化建模需要手工建草图，没有自然语言入口"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-05T04:08:04.262374+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-22"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1366624",
+      "name": "Lake Browser",
+      "slug": "lake-browser",
+      "description": "把浏览数据与 AI 都留在 iPhone 本机的隐私浏览器：无账号、本地标签与历史、拦截广告与追踪器，书签整理和智能下载用端侧 Apple Intelligence 完成。",
+      "url": "https://zenhix.com/lake",
+      "homepage": "https://zenhix.com/lake",
+      "type": "app",
+      "appStoreName": "Lake Browser",
+      "appStoreUrl": "https://apps.apple.com/us/app/lake-browser/id6833694926",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1366624_1797912225.png",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/18/11/6c1811c6-28f3-aba8-f5ee-09e1d505c489/01-promise.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/0a/fc/810afc78-e103-3405-7d27-da4acbcd1133/02-block.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/0d/fe/aa0dfeb2-82c1-d168-b7f4-a462cd964e9a/03-organize.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/46/7e/6c467e39-b036-e063-0799-9fd345f68274/04-downloads.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/bd/b8/d4bdb878-03af-da19-96c2-b7bda821a34d/05-video.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/34/d4/a934d42b-ed8f-3779-1fc3-22493d099605/06-search.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/e4/0b/a0e40b03-0cb4-e7f3-26c7-f19344bd86ea/07-incognito.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/a5/45/18a54561-4f89-3446-c043-8618e7ac8566/08-looks.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/b8/c6/33b8c647-ba85-21d7-b701-cca06cc261c1/09-reader.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/c7/96/c3c7969e-1dca-7c0e-7703-8f4098526b7f/10-saved.png/320x480bb.jpg"
+      ],
+      "tags": [
+        "隐私",
+        "浏览器",
+        "iOS",
+        "端侧 AI",
+        "广告拦截"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/posts/lake-browser",
+      "firstSeen": "2026-12-17T05:21:22+00:00",
+      "analysis": {
+        "targetAudience": "在意隐私、不想把浏览记录交给云端的 iPhone 用户",
+        "useCases": [
+          "用无痕方式浏览并把标签、书签、历史全部留在本机",
+          "让端侧 AI 自动整理书签文件夹",
+          "按规则智能保存下载文件稍后阅读",
+          "用 Reader 模式去除广告和杂乱排版阅读长文",
+          "用 Face ID 锁住浏览器并自定义历史保留时长"
+        ],
+        "designIntent": "主流 AI 浏览器把页面内容和历史送往云端模型，Lake 反过来让 AI 走到数据旁边：所有理解与整理都在 iPhone 上完成，且不需要注册账号。",
+        "problemSolved": "解决 AI 浏览器把个人浏览数据上传云端、与账号绑定的隐私顾虑；App Store 隐私标签为「不收集数据」，广告与追踪器拦截、阅读模式、翻译都在本地完成。",
+        "tags": [
+          "隐私",
+          "浏览器",
+          "iOS",
+          "端侧 AI",
+          "广告拦截"
+        ],
+        "score": 7,
+        "scoreReason": "「AI 本地化 + 无账号」的定位在 AI 浏览器扎堆的当下有清晰差异，隐私标签干净、免费无内购。扣分点是 AI 功能（书签整理、智能下载）依赖 Apple Intelligence 机型，功能面还比较薄，与 Safari 的差异化主要在隐私叙事。",
+        "competitors": [
+          {
+            "name": "Arc Search",
+            "url": "https://arc.net",
+            "comparison": "AI 摘要体验强，但数据走云端且需要账号，仅 iOS 版功能受限"
+          },
+          {
+            "name": "DuckDuckGo Browser",
+            "url": "https://duckduckgo.com/app",
+            "comparison": "隐私拦截成熟，但几乎没有端侧 AI 整理能力"
+          },
+          {
+            "name": "Safari",
+            "url": "https://www.apple.com/safari/",
+            "comparison": "系统级整合与性能最好，但缺少独立的历史保留策略与书签 AI 整理"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-05T04:08:04.262374+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-22"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1373401",
+      "name": "Lomra",
+      "slug": "lomra",
+      "description": "本地优先的开源桌面画布，把图像、视频与 3D 模型放进同一个工作区：用悬浮对话驱动本地模型或自带 Key 的云模型，还能把参考图直接转成 GLB 模型并检查骨骼与动画。",
+      "url": "https://github.com/Nxdus/lomra-app",
+      "homepage": "https://github.com/Nxdus/lomra-app",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1373401_1797912225.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "本地优先",
+        "图像生成",
+        "3D 建模",
+        "视频",
+        "开源"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/posts/lomra",
+      "firstSeen": "2026-12-20T19:49:21+00:00",
+      "analysis": {
+        "targetAudience": "做游戏美术、概念设计与短视频的独立创作者和小团队",
+        "useCases": [
+          "把参考图用本地 Hunyuan3D/TripoSR 转成 GLB 模型",
+          "在同一块画布上管理图像、视频与 3D 素材并分层排布",
+          "用 @角色名 复用已保存的角色设定",
+          "把一段故事拆成分镜脚本并生成对应画面",
+          "在 3D 检查器里环绕模型、查看骨骼与动画并导出 2048px PNG"
+        ],
+        "designIntent": "创作者做一套素材要在四五个网站之间来回切换，Lomra 想把这些环节收进一个本地画布：素材、对话和模型都在自己电脑上，不注册账号、不被云平台锁定。",
+        "problemSolved": "解决图像、视频、3D 创作工具割裂、素材散落云端的问题；画布、对话历史与媒体都保存在本机文件夹，可接本地 Ollama 或自带 API Key，也支持切换本地 CLI agent。",
+        "tags": [
+          "本地优先",
+          "图像生成",
+          "3D 建模",
+          "视频",
+          "开源"
+        ],
+        "score": 8,
+        "scoreReason": "把文生图、图生 3D、视频分镜和 3D 检查器整合到一个本地画布，对独立创作者很省事，开源且无账号锁定。扣分点是仍处 v0.0.x 早期、不少能力依赖 Fal.AI 等云模型，本地图生 3D 还要求 Windows + NVIDIA 显卡。",
+        "competitors": [
+          {
+            "name": "ComfyUI",
+            "url": "https://www.comfy.org",
+            "comparison": "节点式工作流能力最强，但学习成本高，缺少 3D 检查器与画布式素材管理"
+          },
+          {
+            "name": "Meshy",
+            "url": "https://www.meshy.ai",
+            "comparison": "图生 3D 效果成熟，但完全云端、订阅制，没有本地优先选项"
+          },
+          {
+            "name": "Leonardo.Ai",
+            "url": "https://leonardo.ai",
+            "comparison": "图像与视频生成齐全，但不支持本地模型，也没有 3D 模型检查能力"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-05T04:08:04.262374+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-22"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1373419",
+      "name": "WhatsUp",
+      "slug": "whatsup",
+      "description": "macOS 菜单栏上的 AI agent 活动监视器：把 CPU、内存、磁盘 I/O 和监听端口追溯到具体是哪个 agent、哪个模型启动的，还能一键冻结或清理孤儿进程。",
+      "url": "https://www.satyx.dev/apps/whats-up",
+      "homepage": "https://www.satyx.dev/apps/whats-up",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1373419_1797912225.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "macOS",
+        "资源监控",
+        "AI Agent",
+        "菜单栏",
+        "开源"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/posts/whatsup",
+      "firstSeen": "2026-12-20T20:03:32+00:00",
+      "analysis": {
+        "targetAudience": "同时在 Mac 上跑多个 AI 编程 agent 的开发者",
+        "useCases": [
+          "找出风扇狂转时是哪个 agent 在占用 CPU 与内存",
+          "把十几个 node 进程归到对应的 Claude Code / Codex 会话与模型",
+          "用 SIGSTOP 冻结正在跑的构建或本地模型，事后再恢复",
+          "发现 agent 退出后遗留的孤儿 dev server 并一键清理",
+          "按项目或端口查看 AI 活动并导出 Markdown 诊断报告"
+        ],
+        "designIntent": "作者整天同时跑 Claude Code、Codex、Cursor 和 Ollama，活动监视器只显示一堆匿名 node 进程；他想知道每个进程是谁启动的、能不能先冻住而不是直接杀掉。",
+        "problemSolved": "解决 AI agent 在 Mac 上留下大量匿名子进程、难以判断哪个可以安全停止的问题；通过遍历进程树把资源占用归因到具体 harness、agent 与模型，并支持冻结、停止与孤儿清理。",
+        "tags": [
+          "macOS",
+          "资源监控",
+          "AI Agent",
+          "菜单栏",
+          "开源"
+        ],
+        "score": 7,
+        "scoreReason": "精准戳中多 agent 并行的开发者痛点——归因到 agent 与模型、可冻结不丢会话，纯原生 Swift 无 Electron，内存占用小。扣分点是要求 macOS 26+ 限制受众，功能偏开发者工具，对普通用户价值有限。",
+        "competitors": [
+          {
+            "name": "Activity Monitor",
+            "url": "https://support.apple.com/guide/activity-monitor",
+            "comparison": "系统自带，但只能看到匿名进程，无法归因到 agent 与模型"
+          },
+          {
+            "name": "btop / htop",
+            "url": "https://github.com/aristocratos/btop",
+            "comparison": "终端监控信息丰富，但缺少 AI agent 识别与孤儿进程清理"
+          },
+          {
+            "name": "Stats",
+            "url": "https://github.com/exelban/stats",
+            "comparison": "菜单栏系统监控老牌工具，但不区分 AI 工作负载来源"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-05T04:08:04.262374+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-22"
+      }
     }
   ],
-  "lastUpdated": "2026-12-21T04:17:06.728834+00:00",
-  "totalProducts": 1003
+  "lastUpdated": "2026-12-22T04:08:04.262374+00:00",
+  "totalProducts": 1013
 }
