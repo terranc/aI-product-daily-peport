@@ -63850,8 +63850,348 @@
         "featuredInDaily": true,
         "lastFeaturedDate": "2026-12-22"
       }
+    },
+    {
+      "id": "producthunt.com/r/p/1374112",
+      "name": "Pointy（Mac 屏幕指哪问哪）",
+      "slug": "pointy",
+      "description": "Mac 上按住快捷键指向屏幕任意内容（一句话、单元格、报错）就能向 Claude 或 ChatGPT 提问，答案直接显示在光标旁，不用截图粘贴、不切窗口。",
+      "url": "https://trypointy.online/",
+      "homepage": "https://trypointy.online/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1374112_1797998625.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "Mac 应用",
+        "屏幕问答",
+        "AI 助手",
+        "效率工具",
+        "隐私优先"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/pointy-3",
+      "firstSeen": "2026-12-21T07:15:09+00:00",
+      "analysis": {
+        "targetAudience": "每天在 Mac 上用 AI 处理文档、邮件、表格的普通办公用户",
+        "useCases": [
+          "读合同、PDF、政策条款时指向看不懂的段落直接问",
+          "邮件或 Slack 长线程里让对方的意思变清楚并起草回复",
+          "发送前核对表格里的某个数字或图表含义",
+          "遇到报错信息、设置项直接问怎么点",
+          "按 ⇧↵ 把大问题丢到后台研究，写完通知你"
+        ],
+        "designIntent": "创始人发现几乎每次用 AI 问的都是屏幕上已有的东西，却要先截图、切窗口、再描述一遍。Pointy 把「问」这个动作压缩成按住快捷键指向目标，让回答出现在指针旁，用完退出不留痕。",
+        "problemSolved": "解决「想对屏幕上某个具体东西问一句，但截图+切窗口+描述」这套流程太重、导致人干脆懒得问的问题；同时不用再买第二份 AI 订阅。",
+        "tags": [
+          "Mac 应用",
+          "屏幕问答",
+          "AI 助手",
+          "效率工具",
+          "隐私优先"
+        ],
+        "score": 8,
+        "scoreReason": "切中的是高频但被忽略的屏幕取词提问场景，交互设计克制（按住才出现、松手即复原）。直接用你已有的 Claude/ChatGPT 订阅、屏幕内容不经过第三方服务器，付费模式清晰。属个人开发者早期产品，稳定性待观察。",
+        "competitors": [
+          {
+            "name": "ChatGPT / Claude 桌面版",
+            "url": "https://chatgpt.com/",
+            "comparison": "需要手动截图粘贴并切到聊天窗口，指代具体内容要靠文字描述。"
+          },
+          {
+            "name": "Raycast AI",
+            "url": "https://www.raycast.com/",
+            "comparison": "命令面板形态，擅长启动与自动化，不针对你屏幕上正指着的那一行。"
+          },
+          {
+            "name": "macOS 系统视觉智能",
+            "url": "https://support.apple.com/",
+            "comparison": "系统级截图理解能力有限，且只能绑定苹果自带的 AI。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-06T04:06:21.762924+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-23"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1366741",
+      "name": "翻译键盘 Utsumana",
+      "slug": "utsumana",
+      "description": "一款边聊天边学语言的 iOS/Android 翻译键盘：输入母语后译文显示在键盘上方，一键替换；点过的词自动进生词卡，发出去的句子第二天变成小测验。",
+      "url": "https://apps.apple.com/us/app/translator-keyboard-utsumana/id6843873837",
+      "homepage": "https://apps.apple.com/us/app/translator-keyboard-utsumana/id6843873837",
+      "type": "app",
+      "appStoreName": "Translator Keyboard: Utsumana",
+      "appStoreUrl": "https://apps.apple.com/us/app/translator-keyboard-utsumana/id6843873837",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1366741_1797998633.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "翻译键盘",
+        "语言学习",
+        "iOS",
+        "输入法",
+        "AI 解释"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/utsumana",
+      "firstSeen": "2026-12-17T06:31:37+00:00",
+      "analysis": {
+        "targetAudience": "用外语聊天、同时想把聊天变成学习素材的语言学习者与跨境社交用户",
+        "useCases": [
+          "在 WhatsApp/LINE 等任意聊天 App 里边打字边看译文，一键替换发送",
+          "点译文里的生词看释义与读音，自动存进生词表",
+          "第二天收到前一天发过的句子的复习测验，首页组件显示今日句子与连续打卡",
+          "用 AI fix 把不地道的外语句子改自然并解释修改点",
+          "从收到的外语消息复制过来做翻译与短语笔记"
+        ],
+        "designIntent": "在聊天和翻译器之间来回切换很累，而且翻译过的句子发出去就消失了。Utsumana 把翻译放回键盘上方，并把「查过的词、发过的句子」沉淀成第二天的复习材料。",
+        "problemSolved": "解决外语聊天时切 App 翻译的割裂感，以及聊天里学到的表达转眼就忘、无法复习的问题。",
+        "tags": [
+          "翻译键盘",
+          "语言学习",
+          "iOS",
+          "输入法",
+          "AI 解释"
+        ],
+        "score": 7,
+        "scoreReason": "把翻译工具和间隔复习揉进输入法，场景贴合「边用边学」，且默认本机处理、iPhone 上无需完全访问权限，隐私考虑到位。20 种语言覆盖不错，但同类键盘竞争激烈，AI 解释依赖付费订阅。",
+        "competitors": [
+          {
+            "name": "Gboard 翻译",
+            "url": "https://gboard.app/",
+            "comparison": "内置翻译输入但只给译文，不保存词汇、不生成复习测验。"
+          },
+          {
+            "name": "Papago / 百度翻译键盘",
+            "url": "https://papago.naver.com/",
+            "comparison": "翻译能力强，但没有学习闭环。"
+          },
+          {
+            "name": "Anki / 生词本类应用",
+            "url": "https://apps.ankiweb.net/",
+            "comparison": "复习体系成熟，但需要手动录入，脱离了聊天场景。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-06T04:06:21.762924+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-23"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1363286",
+      "name": "Boski 私人购物助手",
+      "slug": "boski",
+      "description": "发消息告诉 Boski 要买什么（例如「120 美元以内的跑鞋」），它比价、经你确认后下单、跟踪物流，不合适还会帮你退货；支持 WhatsApp、iMessage、Telegram 与 iOS/Android/Mac/网页。",
+      "url": "https://www.boski.com/",
+      "homepage": "https://www.boski.com/",
+      "type": "app",
+      "appStoreName": "Boski: Personal Shopper",
+      "appStoreUrl": "https://apps.apple.com/us/app/boski-personal-shopper/id6823654947",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1363286_1797998641.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 购物助手",
+        "自动下单",
+        "比价",
+        "退货处理",
+        "聊天机器人"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/boski",
+      "firstSeen": "2026-12-15T14:00:11+00:00",
+      "analysis": {
+        "targetAudience": "不想在十几个标签页之间比价、又懒得处理下单与退货的普通网购用户",
+        "useCases": [
+          "说一句需求让它找最合适的价格，确认后由它完成结账",
+          "上传购物清单或截图，让它盯价格下跌并提醒",
+          "订单跟踪与物流消息自动跟进",
+          "尺码/颜色不对时由它提交退货并与客服沟通",
+          "顺便找出沉睡订阅、帮你退掉"
+        ],
+        "designIntent": "多数购物应用只是给你更多信息去比较，Boski 直接把整个购买链路接过来：找货、比总价、走结账表单、追踪、售后。每一步花钱前都要你点头。",
+        "problemSolved": "解决网购时反复比价、填表单、盯物流、和客服扯皮的重复消耗；并明确承诺帮它下错单时最多赔付 200 美元。",
+        "tags": [
+          "AI 购物助手",
+          "自动下单",
+          "比价",
+          "退货处理",
+          "聊天机器人"
+        ],
+        "score": 8,
+        "scoreReason": "属于真正替用户干完整件事的 agent 型产品，覆盖下单—物流—退货这条长链路，且「先确认再付钱」+ 200 美元赔付机制降低了信任门槛。风险在于需绑定支付与邮箱，站点风控与结账验证会限制成功率，公司仍处早期。",
+        "competitors": [
+          {
+            "name": "Shopify 的购物助手类产品",
+            "url": "https://www.shopify.com/",
+            "comparison": "停留在导购推荐，不能替你完成结账与退货。"
+          },
+          {
+            "name": "Amazon Rufus",
+            "url": "https://www.amazon.com/",
+            "comparison": "只在亚马逊生态内问答，跨店比较与售后代办能力弱。"
+          },
+          {
+            "name": "浏览器自动购物插件（如通用 agent）",
+            "url": "https://www.boski.com/",
+            "comparison": "需要自己搭流程，缺少凭证管理与赔付承诺。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-06T04:06:21.762924+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-23"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1351325",
+      "name": "Shop Honestly（购物页上的真实社交评价）",
+      "slug": "shop-honestly",
+      "description": "免费的 Chrome 扩展：在任意商品页一键汇集 Reddit、TikTok、YouTube、Instagram 上关于这件商品的真实讨论与视频口播摘录，并标出广告、赠品、联盟链接与疑似 AI 生成内容。",
+      "url": "https://shop.usehonestly.com/",
+      "homepage": "https://shop.usehonestly.com/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1351325_1797998653.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "购物评价",
+        "Chrome 扩展",
+        "水军识别",
+        "AI 摘要",
+        "电商"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/honestly",
+      "firstSeen": "2026-12-09T04:21:44+00:00",
+      "analysis": {
+        "targetAudience": "下单前习惯去 Reddit、TikTok 翻真实评价，又怕被软广和水军带节奏的网购用户",
+        "useCases": [
+          "打开商品页即看到跨平台真实讨论，按优缺点分类",
+          "把 YouTube/TikTok 视频里的口播转成可读引用",
+          "一眼分辨哪些帖子是广告、赠品或联盟带货",
+          "用提问方式让扩展从帖子里逐字找答案",
+          "按 19 种语言查看评价摘录"
+        ],
+        "designIntent": "人们在购买前会花一小时翻 Reddit 和短视频，却很难判断哪些是真的；平台星级又看不出谁在背后说话。Shop Honestly 把这些讨论搬回商品页，并把推广内容显式标注出来。",
+        "problemSolved": "解决「真实评价散落在社交平台、真假难辨」的问题，尤其针对 AI 生成评论与未披露软广越来越多的现状。",
+        "tags": [
+          "购物评价",
+          "Chrome 扩展",
+          "水军识别",
+          "AI 摘要",
+          "电商"
+        ],
+        "score": 7,
+        "scoreReason": "痛点真实且切入位置精准（商品页），标注推广与 AI 生成内容是其差异化；免费且不靠联盟返佣，商业模式设计克制。不足是仅限 Chrome 桌面端、冷门商品提及少时价值有限，且已是该团队第三次发布迭代。",
+        "competitors": [
+          {
+            "name": "Perplexity / ChatGPT 购物问答",
+            "url": "https://www.perplexity.ai/",
+            "comparison": "生成式总结不标来源真伪，看不到原始讨论与推广标记。"
+          },
+          {
+            "name": "Amazon 站内评论插件",
+            "url": "https://www.amazon.com/",
+            "comparison": "只在亚马逊内生效，无法覆盖跨平台社交讨论。"
+          },
+          {
+            "name": "Glimpse",
+            "url": "https://www.meetglimpse.com/",
+            "comparison": "偏趋势发现，不是下单前的真伪判断。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-06T04:06:21.762924+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-23"
+      }
+    },
+    {
+      "id": "v2ex.com/t/1266896",
+      "name": "有迹 CuePhoto",
+      "slug": "cuephoto",
+      "description": "iOS 相册里的 AI 打标应用：模型在手机本地看照片后，把关键词与一句说明写进系统「照片」的 IPTC/XMP 元数据，之后在系统相册里就能按这些词离线搜索，导出时标签也跟着走。",
+      "url": "https://cuephoto.terryso.dev/",
+      "homepage": "https://cuephoto.terryso.dev/",
+      "type": "app",
+      "appStoreName": "CuePhoto - AI Photo Tags",
+      "appStoreUrl": "https://apps.apple.com/app/cuephoto-ai-photo-tags/id6849714029",
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1266896_1797998662.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "照片管理",
+        "离线 AI",
+        "隐私",
+        "iOS",
+        "自动打标"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1266896",
+      "firstSeen": "2026-12-23T00:44:07+00:00",
+      "analysis": {
+        "targetAudience": "相册里堆了几万张照片、想用关键词找到它们但不愿把照片上传云端的 iPhone 用户",
+        "useCases": [
+          "批量选择照片自动生成说明、关键词与分类并一键写入系统相册",
+          "用词云浏览所有标签，点一个词就看到它的全部照片",
+          "在系统「照片」里直接按标签搜索，导出/换设备时标签跟着文件走",
+          "智能清理：标出疑似截图、模糊照片与大视频，确认后才进最近删除",
+          "可选接入自己的 OpenAI 兼容端点做云端识别"
+        ],
+        "designIntent": "作者认为照片 AI 的关键不在生成，而在「标签能不能留下来」：写进系统元数据，任何相册工具都能读；模型跑在本机（Qwen3-VL-2B），不需要账号和服务器。",
+        "problemSolved": "解决系统相册搜索只能靠语义猜、第三方 AI 相册又把照片搬走、标签锁在自家服务器里的问题。",
+        "tags": [
+          "照片管理",
+          "离线 AI",
+          "隐私",
+          "iOS",
+          "自动打标"
+        ],
+        "score": 7,
+        "scoreReason": "本地推理 + 写入标准 IPTC/XMP 标签，是隐私与可迁移性都很扎实的做法，离线搜索很实用，定价（3.99 美元/年或 9.99 美元买断）也诚实。局限是需要 iOS 27 且未上架大陆区，本地模型处理大图库较慢（作者回复三万张需数十小时）。",
+        "competitors": [
+          {
+            "name": "Apple 照片语义搜索",
+            "url": "https://www.apple.com/photos/",
+            "comparison": "能按内容搜索，但不写元数据、不可导出，也不能自定义分类。"
+          },
+          {
+            "name": "Google 相册",
+            "url": "https://photos.google.com/",
+            "comparison": "识别与搜索强，但依赖云端上传。"
+          },
+          {
+            "name": "HashPhotos",
+            "url": "https://www.hashphotos.app/",
+            "comparison": "可管理系统标签，但没有 AI 自动打标与批量生成。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-06T04:06:21.762924+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-23"
+      }
     }
   ],
-  "lastUpdated": "2026-12-22T04:08:04.262374+00:00",
+  "lastUpdated": "2026-12-23T04:06:21.762924+00:00",
   "totalProducts": 1013
 }
