@@ -64190,8 +64190,348 @@
         "featuredInDaily": 1,
         "lastFeaturedDate": "2026-12-23"
       }
+    },
+    {
+      "id": "producthunt.com/r/p/1368467",
+      "name": "YoLearn Live Tutor",
+      "slug": "yolearn-live-tutor",
+      "description": "面向印度 CBSE 6-12 年级学生的 AI 语音家教：选老师和科目后开口提问，AI 老师边讲边在画板上手绘示意，答案紧扣 NCERT 教材，支持 22 种印度语言，并会记住学生的学习偏好。",
+      "url": "https://www.yolearn.ai/",
+      "homepage": "https://www.yolearn.ai/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1368467_1798085052.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 教育",
+        "语音家教",
+        "K12 学习",
+        "多语言",
+        "手绘讲解"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "firstSeen": "2026-12-18T01:03:13+00:00",
+      "analysis": {
+        "targetAudience": "印度 CBSE 6-12 年级需要课后一对一答疑的中小学生及其家长",
+        "useCases": [
+          "对着课本上的数理难题开口提问，AI 老师用语音讲解并在画板上同步画图推导",
+          "按年级和科目选择专属 AI 老师，切换 22 种印度语言理解难点",
+          "考试前按章节刷题、生成笔记/闪卡/测验并追踪薄弱知识点",
+          "拍下错题照片提问，让老师一步步拆解到听懂为止",
+          "跨会话持续学习：老师记住学生的兴趣和薄弱点，不必每次重新交代"
+        ],
+        "designIntent": "团队想做的是「会听、会画、会追问」的私人老师，而不是直接吐答案的聊天机器人——把教材内容转成可对话的课程，并让语音与画板同时工作，接近真人上课的节奏。",
+        "problemSolved": "解决农村与中小城市学生缺乏可负担的个性化辅导、通用聊天机器人答案不对标教材且无法用母语讲解的问题。",
+        "tags": [
+          "AI 教育",
+          "语音家教",
+          "K12 学习",
+          "多语言",
+          "手绘讲解"
+        ],
+        "score": 9,
+        "scoreReason": "把语音、白板手绘和教材检索真正组合进「上课」场景，已有 25 万学生使用，22 种语言对印度市场是硬需求；扣分点在仅在印度教材体系内通用，其他地区适用性有限。",
+        "competitors": [
+          {
+            "name": "Khanmigo",
+            "url": "https://www.khanmigo.ai/",
+            "comparison": "苏格拉底式引导，但以英文文本交互为主，不支持手绘画板与 22 种印度语言。"
+          },
+          {
+            "name": "Photomath",
+            "url": "https://photomath.com/",
+            "comparison": "擅长拍题给解题步骤，但只覆盖数学，缺少连续对话和真人化语音讲解。"
+          },
+          {
+            "name": "Doubtnut",
+            "url": "https://www.doubtnut.com/",
+            "comparison": "印度本地拍题答疑，靠视频/文本答案，没有一对一的语音 AI 老师与记忆式辅导。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-07T04:09:14.988657+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-24"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1369390",
+      "name": "edie",
+      "slug": "edie",
+      "description": "一句描述就能剪片的智能视频剪辑器：导入手机或 Mac 里拍好的素材，用自然语言说出想要的剪辑，edie 在真实时间线上完成去废话、字幕、配乐、构图与特效，所有改动都能手动微调或撤销。",
+      "url": "https://edie.video/",
+      "homepage": "https://edie.video/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1369390_1798085052.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "视频剪辑",
+        "AI 剪辑",
+        "口播视频",
+        "MCP",
+        "移动端"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/edie",
+      "firstSeen": "2026-12-18T10:21:38+00:00",
+      "analysis": {
+        "targetAudience": "做短视频、口播与日常 Vlog 的创作者，以及想用 AI 代劳剪辑的普通用户",
+        "useCases": [
+          "导入多段手机素材，说一句「去掉停顿、加字幕和轻音乐」直接得到成片",
+          "口播视频自动剪掉废话、按语句加动态字幕，再手动拖时间线精修",
+          "用文字生成片头标题/logo 动画并当作一个普通片段调整",
+          "多机位素材自动切到正在说话的人，手机远程指挥 Mac 上的渲染",
+          "接入 Claude/ChatGPT 等 AI 代理，通过 MCP 用对话完成剪辑和导出"
+        ],
+        "designIntent": "作者希望把「对话式剪辑」落在真正的时间线上：AI 做的每一步都是普通可编辑的剪辑动作，而不是黑盒生成的视频；同时把转写和素材留在设备上，强调隐私。",
+        "problemSolved": "解决剪辑软件学习成本高、创作者的重复劳动（剪停顿、上字幕、配乐、裁切竖屏）耗时，以及生成式视频无法基于已有素材做精确修改的问题。",
+        "tags": [
+          "视频剪辑",
+          "AI 剪辑",
+          "口播视频",
+          "MCP",
+          "移动端"
+        ],
+        "score": 8,
+        "scoreReason": "落在真实时间线、可撤销、不加水印，且手机端可远程驱动 Mac 上渲染，产品思路清晰；免费额度 50 次/月，高阶 AI 需订阅，手机端算力仍依赖较新硬件。",
+        "competitors": [
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com/",
+            "comparison": "文本化剪辑的先驱，但主要跑在桌面端，移动端与多机位远程控制弱于 edie。"
+          },
+          {
+            "name": "CapCut",
+            "url": "https://www.capcut.com/",
+            "comparison": "功能全面且免费，但 AI 多为模板化功能，缺少自然的语言指令式剪辑与 MCP 生态。"
+          },
+          {
+            "name": "OpusClip",
+            "url": "https://www.opus.pro/",
+            "comparison": "专长是把长视频切成短视频，偏云端批处理，不能对用户自有素材做精细对话式剪辑。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-07T04:09:14.988657+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-24"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1376114",
+      "name": "Playyy",
+      "slug": "playyy",
+      "description": "面向营销与运营的 AI 设计画布：一次描述就能生成成套海报、产品图、PPT、文档和网页，图层全部可编辑；粘贴官网即可自动套用品牌色与字体，支持把 PDF/Word/PPT 导入为可改设计。",
+      "url": "https://playyy.ai/",
+      "homepage": "https://playyy.ai/",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1376114_1798085052.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 设计",
+        "品牌一致性",
+        "演示文稿",
+        "网站生成",
+        "可编辑图层"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/playyy",
+      "firstSeen": "2026-12-22T07:01:36+00:00",
+      "analysis": {
+        "targetAudience": "没有设计师的中小团队市场/运营人员，以及需要快速出图与提案的独立创作者",
+        "useCases": [
+          "给一份产品卖点，一次生成风格统一的一组社媒图片、横幅和落地页",
+          "生成整套 PPT 并导出为可编辑的 PowerPoint/PDF",
+          "上传已有 PDF/Word/PPT，拆成可编辑的文字与图片图层再改文案",
+          "粘贴官网链接自动提取 logo、主色与字体，批量套用到所有物料",
+          "在画布上点选任意元素，用文字指令局部重做而不影响其他部分"
+        ],
+        "designIntent": "产品核心是把「生成」和「可编辑」绑定：AI 输出不是一张死图，而是带图层的设计文件，让非设计师可以像改 PPT 一样微调。",
+        "problemSolved": "解决 AI 生成设计好看但改不动、品牌风格难统一、PDF/PPT 无法直接二次编辑的痛点。",
+        "tags": [
+          "AI 设计",
+          "品牌一致性",
+          "演示文稿",
+          "网站生成",
+          "可编辑图层"
+        ],
+        "score": 8,
+        "scoreReason": "以「可编辑图层 + 品牌套用」切入，比纯生图工具更贴近真实营销工作流，还覆盖 PPT/网页等格式；但复杂 PDF/幻灯片导入仍可能排版走样，免费额度有限。",
+        "competitors": [
+          {
+            "name": "Canva Magic Studio",
+            "url": "https://www.canva.com/magic-studio/",
+            "comparison": "模板与协作生态成熟，AI 多为单点功能，图层的可编辑性和对话式整套生成不如 Playyy 一体。"
+          },
+          {
+            "name": "Gamma",
+            "url": "https://gamma.app/",
+            "comparison": "擅长 AI 生成演示文稿与网页，但不覆盖海报/产品图等平面设计，也不支持拆解导入 PDF 为图层。"
+          },
+          {
+            "name": "Adobe Express",
+            "url": "https://www.adobe.com/express/",
+            "comparison": "素材库和品牌工具完善，但批量生成与局部指令式编辑的连贯性较弱。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-07T04:09:14.988657+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-24"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1369050",
+      "name": "Call.md",
+      "slug": "call-md",
+      "description": "不出席会议也能用的 AI 会议助手：在电脑本地录下音视频并实时转写，一边开会一边给出话术提醒（说太久、冷淡、语速过快），会中可随时向 Claude/ChatGPT 提问当前进度，会后生成可分享回顾。",
+      "url": "https://videodb.io/apps/call-md",
+      "homepage": "https://videodb.io/apps/call-md",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1369050_1798085052.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "会议助手",
+        "实时转写",
+        "AI 教练",
+        "Claude 集成",
+        "本地录音"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/call-md",
+      "firstSeen": "2026-12-18T07:16:33+00:00",
+      "analysis": {
+        "targetAudience": "每天开大量线上会议的销售、创始人、项目经理和远程协作者",
+        "useCases": [
+          "Zoom/Meet/Teams 会议中实时显示转写，并在你连续独白 45 秒时提醒让对方发言",
+          "开会中途一键向 Claude/ChatGPT 提问「刚才对方要什么价」「我漏问了什么」",
+          "会后自动生成可分享的会议页，含标题、逐字稿与决策要点",
+          "把录好的会议接入 Claude/ChatGPT 或 MCP 应用，继续做跟进邮件和待办",
+          "会中回答提问建议、标记未答问题，避免漏掉客户关键诉求"
+        ],
+        "designIntent": "作者把重点放在「会议进行中」而不是事后总结：双声道区分你和对方，按真实对话节奏给出建议，同时不派机器人加入会议，降低社交尴尬。",
+        "problemSolved": "解决传统会议 AI 只做事后纪要、无法在当下帮你想下一句话，以及会议机器人加入会议打扰他人、数据被第三方托管的问题。",
+        "tags": [
+          "会议助手",
+          "实时转写",
+          "AI 教练",
+          "Claude 集成",
+          "本地录音"
+        ],
+        "score": 8,
+        "scoreReason": "「会中教练 + 双向提问」是会议助手赛道里少见的实时切入，且不派 bot 入会、录音存在自有 VideoDB 账户；但目前深度依赖 Claude/ChatGPT 连接配置，AI 教练仍需付费额度。",
+        "competitors": [
+          {
+            "name": "Granola",
+            "url": "https://www.granola.ai/",
+            "comparison": "以智能笔记见长，偏会后整理，缺少会中的实时话术教练与即时提问。"
+          },
+          {
+            "name": "Otter.ai",
+            "url": "https://otter.ai/",
+            "comparison": "转写准确、生态成熟，但以事后摘要为主，且通常需要机器人参会。"
+          },
+          {
+            "name": "Fireflies.ai",
+            "url": "https://fireflies.ai/",
+            "comparison": "会议记录与 CRM 集成强，但实时性与对话中主动提醒能力弱于 Call.md。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-07T04:09:14.988657+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-24"
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1361846",
+      "name": "Tabfall",
+      "slug": "tabfall",
+      "description": "让吉他真的「弹进」谱子里的跟练 App：六线谱像音符一样从屏幕上落下，手机麦克风实时识别你弹的音；支持导入 Guitar Pro/MusicXML/MIDI，并把听到的音高可视化出来，看得见哪一拍没弹对。",
+      "url": "https://tabfall.app/",
+      "homepage": "https://tabfall.app/",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1361846_1798085300.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "吉他练习",
+        "实时音频识别",
+        "跟谱演奏",
+        "音乐学习",
+        "买断制"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/tabfall",
+      "firstSeen": "2026-12-14T21:11:41+00:00",
+      "analysis": {
+        "targetAudience": "在家练吉他的初学者到中级玩家，尤其是想用真实吉他跟谱练习、不愿订阅的人",
+        "useCases": [
+          "把手机架在面前，跟随下落的六线谱弹奏真实吉他，无需连接线",
+          "导入自己的 Guitar Pro/MusicXML/MIDI 文件，只练某一轨或放慢某个小节",
+          "用「等待模式」在弹错时自动停住，指出出错的小节并一键循环",
+          "通过实时音频读数看到 mic 听到了什么，排查是没弹对还是环境太吵",
+          "内置 225 首古典/民谣/布鲁斯与摇滚 riff，离线练习"
+        ],
+        "designIntent": "作者针对现有跟练 App「听不到你」的黑盒问题，做了实时音频回显「The Ear」，让用户能判断错在琴还是错在识别；商业模式选择一次买断、无订阅。",
+        "problemSolved": "解决 Yousician 等 App 麦克风识别不透明、习惯用订阅制，以及吉他手无法用自己已有的 Guitar Pro 谱跟练的问题。",
+        "tags": [
+          "吉他练习",
+          "实时音频识别",
+          "跟谱演奏",
+          "音乐学习",
+          "买断制"
+        ],
+        "score": 8,
+        "scoreReason": "用手机麦克风做实时音高检测并显式展示「听到了什么」，把识别不确定性变透明，配合买断定价很讨喜；但只支持 iOS 17/Android 8 以上，麦克风在嘈杂环境或电吉他直连场景下精度受限。",
+        "competitors": [
+          {
+            "name": "Yousician",
+            "url": "https://yousician.com/",
+            "comparison": "游戏化课程体系成熟，但订阅制且只能用官方曲库，不能导入自己的谱。"
+          },
+          {
+            "name": "Songsterr",
+            "url": "https://www.songsterr.com/",
+            "comparison": "曲库庞大、谱面精准，但本质是播放器，不真正听你弹奏。"
+          },
+          {
+            "name": "Guitar Pro",
+            "url": "https://www.guitar-pro.com/",
+            "comparison": "谱面编辑与播放强大，但缺少麦克风实时跟弹反馈。"
+          }
+        ]
+      },
+      "cooldownExpiresAt": "2027-01-07T04:09:14.988657+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "lastFeaturedDate": "2026-12-24"
+      }
     }
   ],
-  "lastUpdated": "2026-12-23T04:06:21.762924+00:00",
-  "totalProducts": 1013
+  "lastUpdated": "2026-12-24T04:09:14.988657+00:00",
+  "totalProducts": 1023
 }
