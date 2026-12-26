@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T04:04:28.656263+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "v2ex.com/t/1267721",
+      "name": "SodaLab（AI 视频图片工作台）",
+      "slug": "sodalab",
+      "description": "把 Seedance、Veo、Kling、Nano Banana、GPT Image 等视频与图片生成模型收进一个工作台的 AI 创作平台：支持文生视频、图生视频、首尾帧、图片生成与编辑、放大、去背景，并提供带参考视频和可复用提示词的 Effect 模板。",
+      "url": "https://sodalab.ai/",
+      "homepage": "https://sodalab.ai/",
+      "type": "website",
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1267721_1798257880.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 视频生成",
+        "文生视频",
+        "图生视频",
+        "AI 图像编辑",
+        "创作工作台"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1267721",
+      "firstSeen": "2026-12-25T18:09:44+00:00",
+      "analysis": {
+        "targetAudience": "想在短视频、广告或社交媒体里用 AI 出片，但不想在多个生成平台和模型间来回切换的普通创作者与营销人员",
+        "useCases": [
+          "用一张人像或产品图生成短视频，控制首帧、首尾帧或参考素材",
+          "文生视频描述场景、动作和运镜，产出广告或社媒短片",
+          "套用 Effect 模板（如 Jeep Night Drive、Tear Reveal 撕纸转场），照着示例画面和提示词直接出同款",
+          "用文生图/图生图/放大/去背景准备首帧素材，再接着生成视频",
+          "在同一界面里比较不同模型的价格与时长，确认积分后再生成并下载结果"
+        ],
+        "designIntent": "创始团队把多家视频与图片模型收进同一个工作台，让「选模型→上传素材→写提示词→确认积分→下载」走成一条完整流程；又整理了一组 Effect 页面，把参考视频、示例画面、可复用提示词和操作步骤摊开，让第一次打开的人也知道该准备什么。",
+        "problemSolved": "解决 AI 视频/图片生成要在多个平台之间切来切去、不知道该选哪个模型、不知道提示词怎么写的问题；把积分成本在生成前就摆出来，避免盲试。",
+        "tags": [
+          "AI 视频生成",
+          "文生视频",
+          "图生视频",
+          "AI 图像编辑",
+          "创作工作台"
+        ],
+        "score": 8,
+        "scoreReason": "把多家主流视频与图片模型整合成一条创作流程，生成前先报积分价格，再用带参考视频的 Effect 模板降低上手门槛，对普通创作者很实用。扣分在于同类聚合平台不少，产品自称仍处早期、功能还在完善。",
+        "competitors": [
+          {
+            "name": "Runway",
+            "url": "https://runwayml.com/",
+            "comparison": "AI 视频生成的老牌平台，模型与编辑工具自研为主，不像 SodaLab 那样把多家外部模型放在一个工作台里比价。"
+          },
+          {
+            "name": "Krea AI",
+            "url": "https://www.krea.ai/",
+            "comparison": "同样支持图像与视频生成和实时画布，偏重实时生成与风格训练，模板化的 Effect 玩法较少。"
+          },
+          {
+            "name": "Higgsfield AI",
+            "url": "https://higgsfield.ai/",
+            "comparison": "以运镜和特效模板见长，社区感强；SodaLab 则更强调多模型切换和按次积分成本透明。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1379516",
+      "name": "Fastdive",
+      "slug": "fastdive",
+      "description": "Mac 上常驻的语音助手：一个带表情的小指针，随叫随应、会看你屏幕、替你点击和打字、在屏幕上圈画解释，再用语音回答。它可调用你已有的 Claude Code、Codex 或自备 API key，甚至本地模型；发送、付款、删除等操作前先征求你的确认。免费且开源。",
+      "url": "https://fastdive.velofy.co/",
+      "homepage": "https://fastdive.velofy.co/",
+      "type": "app",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1379516_1798257880.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "语音助手",
+        "Mac 自动化",
+        "屏幕理解",
+        "AI Agent",
+        "开源"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/fastdive",
+      "firstSeen": "2026-12-23T12:16:52-08:00",
+      "analysis": {
+        "targetAudience": "用 Mac 且已订阅 Claude Code / Codex 或愿意自备模型 key，希望动口不动手完成操作的人",
+        "useCases": [
+          "说一句「Fastdive，打开我的日历」，它替你点击界面完成操作",
+          "让它看当前屏幕，解释界面上的图表或按钮并在画面上圈画批注",
+          "语音口述内容直接写进光标位置，代替键盘输入",
+          "在一旁盯着你的 coding agent，用语音批准它的操作或询问进度",
+          "出门时通过 iMessage / FaceTime 让它指挥家里 Mac 完成事情，再回信确认"
+        ],
+        "designIntent": "作者想要一个会看屏幕的语音指针，把 Claude Code、Codex、自备 key 或本机模型当作大脑，用语音代替鼠标键盘；并刻意在发送、付款、删除前必须口头或点击确认，屏蔽密码框与通知，避免助手误操作。",
+        "problemSolved": "解决 Mac 上许多操作要点来点去、普通语音助手看不见屏幕、AI 编程 agent 无法直接操作桌面应用的问题；同时把「谁来看我的屏幕」「哪些操作要先问」讲清楚。",
+        "tags": [
+          "语音助手",
+          "Mac 自动化",
+          "屏幕理解",
+          "AI Agent",
+          "开源"
+        ],
+        "score": 8,
+        "scoreReason": "「看屏 + 动手 + 出声 + 屏幕上画」的组合比纯语音助手实用得多，开源可审计、可自备模型或本机运行，权限边界（审批确认、屏蔽密码框、图片不落盘）交代得非常细。限制是只支持 macOS 26 + Apple 芯片、尚未公证，项目很新、稳定性待验证。",
+        "competitors": [
+          {
+            "name": "Apple 语音控制",
+            "url": "https://support.apple.com/",
+            "comparison": "系统级无障碍语音控制能听指令点击，但基于固定命令，不会理解画面内容也不会解释或批注。"
+          },
+          {
+            "name": "Raycast AI",
+            "url": "https://www.raycast.com/",
+            "comparison": "快捷键唤起的高效启动器与 AI 对话，偏文字与脚本扩展，不能让 AI 直接看屏点击别家 App。"
+          },
+          {
+            "name": "ChatGPT 桌面版",
+            "url": "https://chatgpt.com/",
+            "comparison": "能看截图对话，但不会直接在桌面上替你点击、打字或画标注，控制权仍在自己手上。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1381071",
+      "name": "Comilla（读唇静默听写）",
+      "slug": "comilla",
+      "description": "不开麦克风的 Mac 听写工具：按下快捷键后用嘴型默念一句英文，Comilla 用摄像头读唇并把文字直接打到当前光标处。模型在 Apple 芯片本地运行，1GB 英文模型装好后可断网使用，免费、开源，支持保存短语和自定义词表。",
+      "url": "https://comilla.app/",
+      "homepage": "https://comilla.app/",
+      "type": "app",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1381071_1798257880.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "唇读输入",
+        "静默听写",
+        "Mac 工具",
+        "辅助输入",
+        "本地 AI"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/comilla",
+      "firstSeen": "2026-12-24T08:55:54-08:00",
+      "analysis": {
+        "targetAudience": "在开放办公室、图书馆、通勤等不能出声的场合仍需输入文字的 Mac 用户，以及嗓音不便、需要静默输入的辅助人群",
+        "useCases": [
+          "按 Ctrl+P / ⌘P 后对着摄像头做嘴型，在光标处直接打出英文句子",
+          "默念 prompt 或回复文字给 AI 工具，不必出声也不开麦克风",
+          "在终端或编辑器里口述命令，先核对再自己敲回车",
+          "用「保存短语」固定高频短句，用「词表」纠正专有名词的拼写",
+          "在私密场景中不使用麦克风与云端，本地完成识别"
+        ],
+        "designIntent": "作者想把「不出声也能打字」做成一个纯本地的小工具：摄像头读唇、模型跑在 Mac 上、不碰麦克风也不留录音；装好英文模型后可离线工作，免费开源，并明确标注这是研究性版本、识别可能出错。",
+        "problemSolved": "解决在安静环境不便开口、或不想使用麦克风语音输入时仍需输入文字的问题；给「小声说」的语音输入提供一条新的不发声替代路径。",
+        "tags": [
+          "唇读输入",
+          "静默听写",
+          "Mac 工具",
+          "辅助输入",
+          "本地 AI"
+        ],
+        "score": 8,
+        "scoreReason": "用摄像头读唇代替麦克风是非常新颖的输入路径，全部本地推理、装好模型后断网可用、免费开源，隐私设计（不出音频、不存历史）交代清楚。限制同样明显：仅英文、仅 Apple 芯片 + macOS 26.2、需 1GB 模型，识别可能整句出错，属实验性工具。",
+        "competitors": [
+          {
+            "name": "Apple 听写",
+            "url": "https://support.apple.com/",
+            "comparison": "系统自带语音听写，准确度高但必须出声、要用麦克风，安静场合无法使用。"
+          },
+          {
+            "name": "Superwhisper",
+            "url": "https://superwhisper.com/",
+            "comparison": "Mac 上很受欢迎的本地语音转写工具，同样依赖麦克风收音，不解决「不能出声」的问题。"
+          },
+          {
+            "name": "Whisper",
+            "url": "https://github.com/openai/whisper",
+            "comparison": "通用开源语音识别模型，是语音听写的基座，不给唇读能力也没有现成的光标输入体验。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aicrewroom.com",
+      "name": "AI Crew Room（多模型同室问答）",
+      "slug": "ai-crew-room",
+      "description": "把同一个问题一次抛给 ChatGPT、Claude、Gemini（还可加 Grok、DeepSeek、Llama、Qwen）的「同室问答」工具：每个模型的回答并排显示，再给出一份综合多数意见、标注分歧点的 crew 答案，并对价格、日期等做即时核查。免注册可试用，有网页与手机 App。",
+      "url": "https://aicrewroom.com/",
+      "homepage": "https://aicrewroom.com/",
+      "type": "website",
+      "screenshotUrl": "assets/screenshots/aicrewroom.com_1798257880.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "多模型对比",
+        "AI 问答",
+        "事实核查",
+        "分歧提示",
+        "效率工具"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51056418",
+      "firstSeen": "2026-12-26T02:06:00+00:00",
+      "analysis": {
+        "targetAudience": "想在做决定或发出去之前听听「第二个意见」的小商家、自由职业者与普通用户",
+        "useCases": [
+          "把要发的客户回复、报价或合同措辞丢进去，看几个模型是否都认可",
+          "比较同一问题的不同答案，直接看到模型之间分歧在哪里",
+          "对价格、里程费率、日期类问题让系统即时核查并附来源",
+          "一次订阅即可同时用多家模型，不必分别付费",
+          "在手机上随时把问题交给一整组 AI 要一份综合答案"
+        ],
+        "designIntent": "作者想把「问多个 AI」这件事做成一个房间：每个模型各自作答、互相交叉核对，再给出一份跟随多数意见并标出谁发现了什么的综合答案；不隐藏少数派回答，并针对价格、日期等做实时事实核查。",
+        "problemSolved": "解决单个 AI 会一本正经答错、用户无法判断该信谁的问题；把「货比三家」变成一次提问，并保留每个模型的原始回答供核对。",
+        "tags": [
+          "多模型对比",
+          "AI 问答",
+          "事实核查",
+          "分歧提示",
+          "效率工具"
+        ],
+        "score": 7,
+        "scoreReason": "一次提问拿到多模型对照与分歧提示，比单模型聊天更容易发现错误，对小商家和自由职业者的决策场景很对味；有免费试用、无注册门槛。扣分在于本质是多家 API 之上加投票与核查层，多数票在模型有共同盲区时并不可靠，且按订阅收费、模型调用成本不低。",
+        "competitors": [
+          {
+            "name": "Poe",
+            "url": "https://poe.com/",
+            "comparison": "可以在一个平台里切换多个聊天机器人，但每条对话各聊各的，不给出综合答案也不标分歧。"
+          },
+          {
+            "name": "Perplexity",
+            "url": "https://www.perplexity.ai/",
+            "comparison": "以联网搜索与引用见长，单一回答而非多模型并排对照。"
+          },
+          {
+            "name": "ChatGPT",
+            "url": "https://chatgpt.com/",
+            "comparison": "单一模型深度回答，遇到不确定内容无法同时看到其他模型的判断。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1376100",
+      "name": "Claude 3D Builds（对话生成可打印 3D 模型）",
+      "slug": "claude-3d-builds",
+      "description": "Claude 推出的 3D 设计能力（beta）：用文字描述或上传照片、草图、CAD 文件，Claude 直接生成可编辑、可做物理模拟与受力测试的 3D 模型，并导出 3MF/STL/STEP 给家用 3D 打印机或手工制作，无需 CAD 经验。",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "homepage": "https://claude.com/resources/articles/claude-3d-builds",
+      "type": "website",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1376100_1798257880.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "tags": [
+        "3D 建模",
+        "AI 设计",
+        "3D 打印",
+        "Claude",
+        "CAD"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/claude",
+      "firstSeen": "2026-12-21T22:55:12-08:00",
+      "analysis": {
+        "targetAudience": "想自己动手做收纳件、玩具、夹具等实物的创客、3D 打印爱好者和不懂 CAD 的普通人",
+        "useCases": [
+          "描述「能卡在 25mm 桌边的耳机挂钩」，直接得到可打印的 3D 模型",
+          "上传照片、草图或现有 CAD 文件，让 Claude 改尺寸、加结构",
+          "在模拟物理场景里推动玩具、拉扯衣物，检查齿轮和连杆是否合理",
+          "跑受力测试估计薄弱处，再下载 3MF 到切片软件打印",
+          "导出 STL/STEP 到其他 CAD 或制作可打印纸样，不用 3D 打印机也能做"
+        ],
+        "designIntent": "Anthropic 把「从想法到实体」的流程压缩成对话：既负责建模，也提供装配步骤、拆件清单和模拟测试，让没有 CAD 经验的人也能做出能用的实物，并承认这只是早期探索、复杂设计仍可能失败。",
+        "problemSolved": "解决不会用 CAD 的人没法把脑中的物件变成可打印模型的问题；同时也免去了在建模软件里反复试错、自己算结构强度的时间。",
+        "tags": [
+          "3D 建模",
+          "AI 设计",
+          "3D 打印",
+          "Claude",
+          "CAD"
+        ],
+        "score": 8,
+        "scoreReason": "把对话式生成从图片和文字推进到「可模拟、可打印的实体物件」，还配了模拟测试与导出格式，对创客群体是很实在的跨越。扣分在于需 Claude Pro/Max 等订阅、消耗额度较多，模拟与受力仅作估算，且对武器与版权角色有限制，复杂设计仍可能失败。",
+        "competitors": [
+          {
+            "name": "Zoo",
+            "url": "https://zoo.dev/",
+            "comparison": "面向工程师的 AI 文本转 CAD 工具，精度和专业性强，但门槛高、面向专业设计流程。"
+          },
+          {
+            "name": "Meshy",
+            "url": "https://www.meshy.ai/",
+            "comparison": "文生 3D 模型更偏美术资产与网格造型，缺少装配步骤和物理模拟测试。"
+          },
+          {
+            "name": "Tinkercad",
+            "url": "https://www.tinkercad.com/",
+            "comparison": "免费易用的拼块式建模，适合初学者，但完全靠手工拖拽，没有 AI 生成与模拟。"
+          }
+        ]
+      }
+    }
+  ]
+}
