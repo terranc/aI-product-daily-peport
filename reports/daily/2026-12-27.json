@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T04:09:10.991865+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1382296",
+      "name": "Google Flow Agent",
+      "slug": "google-flow-agent",
+      "description": "Google Flow 里重构的创作智能体：在一个对话线程里就能规划分镜、生成画面、配旁白与配乐，把多镜头视频做到最长 60 秒，还能局部改镜头和多比例导出。",
+      "url": "https://flow.google.com",
+      "homepage": "https://flow.google.com",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1382296_20261227120417.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 视频生成",
+        "多镜头视频",
+        "智能体",
+        "配音配乐",
+        "Google Labs"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/google-flow",
+      "firstSeen": "2026-12-25T04:39:59-08:00",
+      "analysis": {
+        "targetAudience": "想用 AI 一次做出完整短视频（产品发布、广告、社媒内容），却不会剪辑、也嫌多工具来回切的人",
+        "useCases": [
+          "把一个产品想法讲成 60 秒多镜头发布视频：自动列分镜、出画面、配旁白和配乐",
+          "上传参考图和 logo，让智能体在成片里摆准品牌标识与动态图文",
+          "对成片做局部修改（改标题卡文字、换一个镜头、调旁白时间），不用从头重来",
+          "借网页检索与 Google 地图给解说片加上真实场景信息",
+          "导出 16:9、9:16、1:1 三种比例，直接发 YouTube 或竖屏短视频"
+        ],
+        "designIntent": "Google Labs 把 Flow 从「单镜头生成工具」升级成能陪跑完整制作流程的创作智能体：把分镜规划、画面生成、配音配乐和剪辑收进同一个对话线程，并提供 Standard 与 Deep Thinking 两档来应付更长的多步项目。",
+        "problemSolved": "解决 AI 视频只能出一小段、拼不成完整片子、改一处要全部重来的问题；也让不懂剪辑的人靠对话走完从想法到成片的流程。",
+        "tags": [
+          "AI 视频生成",
+          "多镜头视频",
+          "智能体",
+          "配音配乐",
+          "Google Labs"
+        ],
+        "score": 9,
+        "scoreReason": "把分镜、生成、配音配乐、局部修改和多比例导出串成一个对话线程，是 AI 视频从「生成片段」走向「完成一条片子」的关键一步。扣分在于目前只对 Google AI Ultra 订阅者开放抢先体验、仅限桌面网页，门槛高且尚未广泛可用。",
+        "competitors": [
+          {
+            "name": "Sora",
+            "url": "https://sora.com/",
+            "comparison": "OpenAI 的视频生成产品，同样支持对话式生成与剪辑，但更多围绕单条短片和社区玩法，缺少按分镜清单产出完整 60 秒成片的流程。"
+          },
+          {
+            "name": "Runway",
+            "url": "https://runwayml.com/",
+            "comparison": "老牌 AI 视频平台，编辑工具与镜头控制更强，但分镜规划、配音和配乐往往要分多个工具完成。"
+          },
+          {
+            "name": "Kling AI",
+            "url": "https://klingai.com/",
+            "comparison": "以镜头控制和画质见长，仍是逐条生成的思路，没有对话式的一体化制片体验。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1380796",
+      "name": "ElevenCreative Apps（一键创意工具）",
+      "slug": "elevencreative-apps",
+      "description": "ElevenLabs 的 ElevenCreative 推出 Apps：把每周重复的创意流程（换角色、换背景、配音对口型、多语言本地化）变成团队里任何人都能一键运行的小工具，也可以用自己的话让 Producer 智能体现搭一个。",
+      "url": "https://elevenlabs.io/creative/apps",
+      "homepage": "https://elevenlabs.io/creative/apps",
+      "type": "saas",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1380796_20261227120417.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 视频",
+        "创意工作流",
+        "一键工具",
+        "品牌一致性",
+        "声音与配乐"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "firstSeen": "2026-12-24T05:52:45-08:00",
+      "analysis": {
+        "targetAudience": "每周都要重复做同类素材（产品图换场景、广告切多版本、视频多语言配音）的内容团队与市场、电商运营",
+        "useCases": [
+          "把一段视频里的主角换成另一个人（Recast），保留原来的动作和镜头",
+          "一条广告批量切成多种比例和版本",
+          "一步完成配音与对口型（Dub & Sync），把视频做成多个语言版本",
+          "给产品图换背景、换配色、换发型穿搭，快速出图集",
+          "把团队固定流程描述给 Producer 智能体生成自定义 App，同事填几个输入就能跑"
+        ],
+        "designIntent": "ElevenLabs 看到创意团队每周都在重复同样的几步，于是把模型、提示词和参数打包成一个「App」：输入固定、步骤固定，搭好一次就能反复用，还能套用品牌套件让出片保持一致。",
+        "problemSolved": "解决重复性创意工作每次都要从头搭流程、团队里只有少数人会用的痛点，让不懂技术的人也能复用一个成熟创作流程。",
+        "tags": [
+          "AI 视频",
+          "创意工作流",
+          "一键工具",
+          "品牌一致性",
+          "声音与配乐"
+        ],
+        "score": 8,
+        "scoreReason": "方向准确：把 AI 创作从「每次都重写提示词」变成「装一个工具反复跑」，支持团队共享与品牌一致性，还自带声音与配乐能力。扣分在于按 credits 计费、生态仍局限在 ElevenLabs 自家平台。",
+        "competitors": [
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com/",
+            "comparison": "以文本化剪辑和配音见长，偏单人编辑工作流，缺少把流程封装成团队可复用 App 的设计。"
+          },
+          {
+            "name": "Runway",
+            "url": "https://runwayml.com/",
+            "comparison": "模型和生成工具更强，但每次使用更像「进工作室调模型」，而不是一键跑固定流程。"
+          },
+          {
+            "name": "Canva Magic Studio",
+            "url": "https://www.canva.com/magic-studio/",
+            "comparison": "把 AI 能力嵌进模板化设计工具，面向大众做图；ElevenCreative 更偏视频、语音与角色类创意。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1381362",
+      "name": "Hey Mint（Mac 刘海语音助手）",
+      "slug": "hey-mint",
+      "description": "住在 MacBook 刘海里的开源语音智能体：说一声「Hey Mint」就能对话、看屏幕、在你自己的 App 里点按和输入，还带听写、会议记录、刘海小组件，甚至眨眼解锁。",
+      "url": "https://hey-mint.pages.dev",
+      "homepage": "https://hey-mint.pages.dev",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1381362_20261227120417.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "Mac 语音助手",
+        "开源",
+        "桌面智能体",
+        "语音听写",
+        "刘海小组件"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/hey-mint",
+      "firstSeen": "2026-12-24T13:16:34-08:00",
+      "analysis": {
+        "targetAudience": "想在 Mac 上直接用语音操作软件、做听写和会议记录，又在意隐私或不想再订一份订阅的个人用户",
+        "useCases": [
+          "说「Hey Mint」让它在 Slack、邮件等 App 里代你点按、填内容",
+          "按住按键把口述整理成干净文本，直接写进任何输入框",
+          "开会时自动记录要点和待办，会后翻看",
+          "把刘海当灵动岛用：日程、音乐、文件暂存、窗口布局",
+          "用眨眼的方式解锁锁屏，或在刘海里确认 Claude Code 的授权请求"
+        ],
+        "designIntent": "作者想做 OpenAI Skydive 那样的桌面语音智能体，但坚持开源、本地优先：唤醒词和听写在本机跑，模型用自己的 Gemini Key 或已有的 Claude、ChatGPT 订阅，不用注册账号。",
+        "problemSolved": "解决桌面语音助手要么闭源订阅、要么把数据交给云端的问题；同时用刘海这个不占屏幕的位置，把语音、小组件和文件工具收在一起。",
+        "tags": [
+          "Mac 语音助手",
+          "开源",
+          "桌面智能体",
+          "语音听写",
+          "刘海小组件"
+        ],
+        "score": 8,
+        "scoreReason": "开源、可自带 API Key，能力覆盖听写、代操作、会议记录和刘海小组件，形态也比悬浮窗更贴 Mac 使用习惯。扣分在于仅支持 Apple 芯片和 macOS 14.2 以上、需要自己配 Gemini Key，权限申请步骤偏多。",
+        "competitors": [
+          {
+            "name": "ChatGPT 桌面版",
+            "url": "https://chatgpt.com/",
+            "comparison": "OpenAI 官方桌面助手，能力与生态更强，但闭源、需要订阅，且不能在任意 App 里自由代操作。"
+          },
+          {
+            "name": "Wispr Flow",
+            "url": "https://wisprflow.ai/",
+            "comparison": "专注语音听写和改写，体验成熟；缺少屏幕理解、代操作和刘海小组件这类桌面智能体能力。"
+          },
+          {
+            "name": "Raycast",
+            "url": "https://www.raycast.com/",
+            "comparison": "Mac 快捷启动器加 AI 能力，偏向键盘唤起；Hey Mint 走的是语音唤醒加刘海的常驻形态。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1377893",
+      "name": "Osaurus for iPhone 和 iPad",
+      "slug": "osaurus-ios",
+      "description": "Osaurus 的手机伴侣 App：把 iPhone、iPad 变成你 Mac 或 Windows 上本地 AI 智能体的遥控器——随时和本机模型对话、发张照片提问、让智能体干完活打电话叫你，全程端到端加密、不需要账号。",
+      "url": "https://osaurus.ai/ios",
+      "homepage": "https://osaurus.ai/ios",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": "https://testflight.apple.com/join/yTF86bVb",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1377893_20261227120417.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "本地 AI",
+        "iOS App",
+        "语音通话",
+        "端到端加密",
+        "智能体"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/osaurus",
+      "firstSeen": "2026-12-22T19:26:03-08:00",
+      "analysis": {
+        "targetAudience": "已经在电脑上跑本地或自有模型、想在手机上随时用这些智能体的用户",
+        "useCases": [
+          "出门在外也能接上电脑上没做完的对话继续聊",
+          "直接打电话和智能体语音对话，问完就挂",
+          "拍一张看不懂的账单或报错截图，发过去问",
+          "描述一个例行动作（如「每天早上汇总科技新闻」）让它在电脑上跑，手机锁屏或灵动岛看进度",
+          "长任务完成后让智能体打电话叫你回来"
+        ],
+        "designIntent": "Osaurus 团队延续「自己的 AI 自己拥有」的思路：模型、记忆和工具都留在自己的电脑上，手机只是入口，用 iroh 做点对点、端到端加密的连接，不经过厂商服务器。",
+        "problemSolved": "解决本地 AI 只能坐在电脑前用、云端 App 又要把数据交出去的两难：手机随时连回自己的电脑，既有随身入口又不上传数据。",
+        "tags": [
+          "本地 AI",
+          "iOS App",
+          "语音通话",
+          "端到端加密",
+          "智能体"
+        ],
+        "score": 7,
+        "scoreReason": "把本地智能体安全地延伸到手机，思路干净（点对点加密、无账号、无订阅）。扣分在于只做手机端、依赖电脑常开，仍处在 TestFlight 公测，本地模型对硬件要求也偏高。",
+        "competitors": [
+          {
+            "name": "ChatGPT 手机 App",
+            "url": "https://chatgpt.com/",
+            "comparison": "随处可用、体验成熟，但模型在云端，手机离线或隐私敏感场景受限。"
+          },
+          {
+            "name": "Claude 手机 App",
+            "url": "https://claude.ai/",
+            "comparison": "对话与写作体验强，同样依赖云端服务，无法连回自己电脑上的模型。"
+          },
+          {
+            "name": "LM Studio",
+            "url": "https://lmstudio.ai/",
+            "comparison": "桌面端本地模型运行器，主打本机玩模型，没有把手机作为加密远程入口的配套方案。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v2ex.com/t/1267876",
+      "name": "Mango（AI 漫画生肉翻译器）",
+      "slug": "mango-manga-translator",
+      "description": "支持 Chrome、Firefox 扩展和原生 Android App 的 AI 漫画翻译器：在原位嵌字翻译日漫生肉与韩漫长条，约 1 秒一页、支持 15 种目标语言并保留手绘拟声词，按周卡/月卡/加油包透明计费。",
+      "url": "https://mangaot.top/zh-CN",
+      "homepage": "https://mangaot.top/zh-CN",
+      "type": "app",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1267876_20261227120627.png",
+      "appStoreScreenshots": [],
+      "tags": [
+        "AI 翻译",
+        "漫画阅读",
+        "浏览器扩展",
+        "Android 应用",
+        "多语言"
+      ],
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1267876",
+      "firstSeen": "2026-12-26T16:34:48+00:00",
+      "analysis": {
+        "targetAudience": "常看日漫、韩漫原文，又不想啃词典、也受不了悬浮翻译错位和广告多的读者",
+        "useCases": [
+          "在 Chrome 或 Firefox 里打开日漫页面，原位把对白翻成中文并保持气泡排版",
+          "在 Android 原生 App 里看本地 CBZ、ZIP、PDF 漫画，顺手翻译",
+          "看韩漫长条时边滚边翻，切后台自动缓存、回来不重复扣费",
+          "按站点记住目标语言，翻成简中、繁中、英语等 15 种语言",
+          "先用 30 页免费额度试读，失败或空白页不扣费"
+        ],
+        "designIntent": "作者自己看生肉时被悬浮翻译错位、手机浏览器插件不稳、重复扣费折腾，于是做了三端账号互通的翻译器，坚持「便宜、跨端、够快、打开就能看」。",
+        "problemSolved": "解决漫画翻译工具在手机上体验割裂、排版被破坏、计费不透明的问题；译文直接嵌进原图，看完还能接着在原处读。",
+        "tags": [
+          "AI 翻译",
+          "漫画阅读",
+          "浏览器扩展",
+          "Android 应用",
+          "多语言"
+        ],
+        "score": 8,
+        "scoreReason": "直击漫画读者的真实痛点：原位嵌字、跨浏览器与安卓、按页计费且不强制订阅，价格也低。扣分在于同类工具已有不少，iOS 端还在开发，长篇翻译的排版质量仍取决于模型。",
+        "competitors": [
+          {
+            "name": "Yomu",
+            "url": "https://github.com/artsaraiva/yomu",
+            "comparison": "同为主打手机端离线漫画翻译的开源方案，能力偏本地；Mango 更强调跨端账号互通与云端翻译速度。"
+          },
+          {
+            "name": "沉浸式翻译",
+            "url": "https://immersivetranslate.com/",
+            "comparison": "浏览器与手机上的通用翻译工具，网页和文档能力强，但缺少漫画气泡原位嵌字与排版保留。"
+          },
+          {
+            "name": "Google 翻译",
+            "url": "https://translate.google.com/",
+            "comparison": "免费且覆盖广，但只能整图或文字翻译，无法嵌回气泡，也不支持按站点记忆与批量阅读。"
+          }
+        ]
+      }
+    }
+  ]
+}
