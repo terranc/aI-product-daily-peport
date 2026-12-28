@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instinct 每周深度分析 · AI 产品雷达</title>
+  <link rel="stylesheet" href="../styles.css">
+  
+    <style>
+    /* ── Product Detail Modal ── */
+    .product-modal-overlay {
+      display:none; position:fixed; inset:0; z-index:9000;
+      background:rgba(0,0,0,.5); backdrop-filter:blur(4px);
+      overflow-y:auto; -webkit-overflow-scrolling:touch;
+    }
+    .product-modal-overlay.active { display:block; }
+    .product-modal-container {
+      position:relative; max-width:1120px; width:90%; margin:40px auto;
+      min-height:auto; background:var(--c-bg);
+      border-radius:var(--radius-lg); box-shadow:0 8px 32px rgba(0,0,0,.2);
+      overflow:hidden;
+    }
+    .product-modal-close {
+      position:sticky; top:0; z-index:10;
+      display:flex; align-items:center; justify-content:space-between;
+      padding:12px 16px; background:var(--c-surface);
+      border-bottom:1px solid var(--c-border);
+    }
+    .product-modal-close button {
+      background:none; border:none; cursor:pointer;
+      font-size:1rem; color:var(--c-text-2); padding:4px 8px;
+    }
+    .product-modal-close .title { font-weight:600; font-size:.9rem; color:var(--c-text); }
+    .product-modal-body {
+      padding:0;
+    }
+    </style>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container-wide">
+    <a href="../" class="site-logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 2a6 6 0 0 1 0 12"/><circle cx="12" cy="8" r="1" fill="currentColor"/></svg> AI 产品雷达</a>
+    <nav class="site-nav"><a href="../">每日简报</a><a href="../weekly.html" class="active">每周深度</a><a href="../archive.html">归档</a><a href="../starred.html" class="nav-starred"><svg class="star-ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="nav-label">星标</span><span class="star-count-badge"></span></a><a href="https://github.com/terranc/aI-product-daily-peport" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a></nav>
+  </div>
+</header>
+  <main>
+    <div class="container-wide">
+      <a href="../weekly.html" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg> 返回每周深度</a>
+      <div id="weekly-detail-content">
+      <article class="detail-card">
+        <div class="detail-hero">
+          <div class="entry-meta">
+            <span class="blog-post-date">2026-12-28</span>
+            <div class="entry-tags"><a href="../tags.html?tag=个人助理" class="tag">个人助理</a><a href="../tags.html?tag=AI Agent" class="tag">AI Agent</a><a href="../tags.html?tag=消息优先" class="tag">消息优先</a><a href="../tags.html?tag=日程管理" class="tag">日程管理</a><a href="../tags.html?tag=代办" class="tag">代办</a></div>
+          </div>
+          <h1 class="detail-title">Instinct · 每周深度分析</h1>
+          <p class="detail-subtitle">把要办的事直接用短信或电话丢给一个 AI 私人助理：它接管你已连接的邮箱、日历、支付方式和应用，替你订餐厅、订机票、排多人行程、比价下单、改约，并在花钱前先向你确认；原本寄生在 WhatsApp / iMessage 里，如今有了自己的 iOS / Android App，记忆与已连接账号可随平台迁移。</p>
+          <div class="detail-actions">
+            <span class="detail-score-badge">9</span>
+            <a href="https://instinct.com/" target="_blank" class="btn btn-primary"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> 访问官网</a>
+          </div>
+        </div>
+        <div class="detail-body">
+          <div class="detail-main">
+            <div class="weekly-metric-grid">
+              <div class="weekly-metric"><strong>17</strong><span>距首次发现天数</span></div>
+              <div class="weekly-metric"><strong>0</strong><span>近 7 天提及</span></div>
+              <div class="weekly-metric"><strong>0</strong><span>增长分数</span></div>
+            </div>
+            
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span> 增长证据</h2>
+              <ol class="use-case-list"><li>融资曲线是本轮消费者 Agent 热潮里最陡的：按 LinkedIn/Dealroom/Sacra 口径累计约 13.5 亿美元——2025 年早期约 1 亿（Conviction、Kleiner Perkins、NAVER Ventures 等）；2026-08 Series B 2.5 亿美元、投后 25 亿美元（Index Ventures 与 Benchmark 联合领投，此前累计约 3.5 亿）；33 天后 9-28 Series C 10 亿美元、投后 100 亿美元（Sequoia、Benchmark、Coatue），估值 33 天翻 4 倍，团队仍只有约 30 人。</li><li>规模口径均为创始人自述、未经审计：Shinn 9 月称年化交易额逼近 10 亿美元、其中旅行过半，平台日增约 10%、无付费投放；a16z 引用「前三周破 10 万用户、40% 用户在 3 周内绑定信用卡、绑定者月均消费约 1300 美元」；12-10 他对 Bloomberg/Sources 称已「数百万活跃用户」，内部以每小时活跃用户衡量，并称从 iMessage/RCS 进入的人参与度高于独立 App。The Information 9 月报道的「超过 10 万用户」与「数百万」存在口径差。</li><li>可核实的里程碑：2026-02 私人测试（WSJ）；08 月邀请制开放（每人 5 个邀请，后加到 10 个）；09-07 首次上 Product Hunt（3 票）；12-07 DoorDash 全量接入；12-09 Google Messages RCS 美国上线；12-10 Android App 开放、iOS 进入候补、Signal/Telegram 上线；12-14 除欧洲/巴西/土耳其外退出 WhatsApp；12-16 iOS App 上架（1.0.2）；12-21 Fandango 订票上线；12-27 iOS 已到 1.0.5。</li><li>第三方商店监测（低置信度，仅供参考）：美区 App Store 4.0 分/67 个评分、Productivity 免费榜约第 80 名；Google Play 3.9 分/约 2500 个评分；AppInsider 估算全球每天 1 万+ 下载，SpawnRadar 估算约 7.7 万/月，均无内购收入（0 美元）。</li></ol>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg></span> 社区反馈</h2>
+              <p>声量在 12 月发布周集中爆发，PH 只是配角：12-14 的「Instinct app」发布拿 137–146 票、当日第 7、7–8 条评论（9-07 首次发布仅 3 票）；热度主要来自媒体与监管——TechCrunch 12 月连发 DoorDash 合作、Google Messages RCS、WhatsApp 清退三篇，Bloomberg、The Verge、Fortune、Business Insider、Vox、PYMNTS 跟进，Reuters/BBC/CNBC TV18 覆盖 CMA 调查；12-15 CMA 临时措施与 Meta「AI 选择很多、可从应用商店下载」的回应成为行业争议。App 端反馈两极：Google Play 近 100 条美区评论约 79% 为 4–5 星，夸「比 iMessage 快、真能办事、Muse 比不上」「像多了两个各有所长的朋友」；差评集中在「卡顿/不响应」「账号恢复」「不能删除对话或上传文件」「不能改线程名」「伊拉克等地区不支持」，另有直白差评「硅谷泡沫、产品很烂、数据饥渴」。App Store 前 19 条评论里也反复出现「不能删聊天」诉求，同时多人肯定线程归类与 App 设计。创始人 Noah Shinn 的 X 约 5.66 万粉丝，Forbes/Business Insider/Fortune 的人物报道把它推向「Z 世代 AI 创业者」叙事中心。</p>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span> 近期更新</h2>
+              <p>iOS 明显是「发布即日更」：12-16 上架 1.0.2，12-18 1.0.3、12-21 1.0.4、12-27 1.0.5，十来天 4 个版本；更新点包括线程/对话归类、复制消息、搜索 Trusted Network、语音消息时长提示、分享入口读取语音转写、iPad 布局、短信邀请直达 Messages 等。功能与合作节奏同样密：12-07 DoorDash、12-09 RCS、12-10 Android App 与 Signal/Telegram、12-16 iOS、12-21 Fandango、12-27 新版本。官网无公开 changelog/blog，更新信息以 App Store 版本说明与 X 公告为主；Android 同步迭代（Google Play 约 2500 个评分）。</p>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span> 市场定位</h2>
+              <p>赛道在 2026 下半年被平台级玩家同时点燃：Meta Muse（App Store 4.8 分/约 140 万评分，Sensor Tower 口径约 3500 万下载、690 万日活，嵌在 WhatsApp 里）、OpenAI dots（09-29 发布，GPT-6 Astra，12-14 扩到全球 Plus）、Hark Pro（Brett Adcock，7 亿美元 A 轮、60 亿美元估值、订阅制+2027 硬件），Google 以 Gemini Agent 与 Google Messages RCS 渠道介入。Instinct 是独立挑战者里声量最大的一家：100 亿美元估值、约 30 人、仍邀请制，靠消息渠道而非独立 App 起量，Forbes 称其为 VC 圈的「默认个人 Agent」。优势是跨渠道、对旅行/餐饮/票务等生活场景更激进；劣势是渠道受制于人（12-14 WhatsApp 清退直接砍掉最大单一入口）、未披露模型来源、无平台补贴。需求侧仍在早期：PYMNTS 调查 69% 消费者对代管订阅/买菜有意愿，但 Uber 三季度称 3.2 亿次行程/订单中只有 500 次由 Agent 下单——「能演示」与「成规模」差距仍大，其年化接近 10 亿美元交易额因此更像高客单旅行场景的切片。</p>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg></span> 差异化</h2>
+              <ol class="use-case-list"><li>分发优先：不要求装新 App，回到短信/iMessage/RCS/Telegram/Signal/WhatsApp；App 只是补充（线程归纳、搜索、分享入口），记忆与任务跨渠道迁移。12-14 被 Meta 掐断后，「换渠道不丢上下文」反而成了卖点。</li><li>执行而不只是建议：自述「像你一样用手机和电脑」——打电话、读邮箱验证码、登录填表，接 DoorDash（含截图与团体拼单）和 Fandango；Vault 用 Face ID/Touch ID 保护登录与卡片。</li><li>商业化反着来：不向用户收费，向商户收 20%–30%（旅行可到 30% 以上），把 Agent 做成新流量分发口；与传统 OTA/外卖平台是「被绕过的入口」。</li><li>Trusted Network：把亲友的 Instinct 连起来，让多个助理互相敲时间、拼单——同类产品多停在单用户任务。</li><li>对比差异：Muse 绑 Meta 账号与广告生态且有安全事件；dots 按 ChatGPT 订阅分层、偏工作流；Hark 走 20/100 美元订阅与隐私牌要做硬件；Instinct 免费+佣金、纯软件、生活代办。</li></ol>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/><line x1="19" y1="21" x2="21" y2="19"/><polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"/><line x1="5" y1="14" x2="9" y2="18"/><line x1="7" y1="17" x2="4" y2="20"/><line x1="3" y1="19" x2="5" y2="21"/></svg></span> 风险挑战</h2>
+              <ol class="use-case-list"><li>隐私与授权是最大悬顶：ToS 曾给公司「永久、不可撤销」的材料使用与训练许可；TechCrunch 8 月报道测试者断连 Gmail 后邮件仍以明文留存、未经确认用邮箱验证码登录第三方、有人被冒名发信；条款写明代理代你订立的协议对你有效、责任上限 100 美元，官网隐私政策自认存在「意外付款与网页/邮件里的隐藏指令」风险。</li><li>平台渠道风险：WhatsApp 12-14 清退暴露「寄生他人 IM」的脆弱；CMA 临时措施只是调查期保护，若最终裁决不利或 Meta 改规则，分发会再受冲击。</li><li>口碑不稳：App Store 4.0、Google Play 3.9，新功能（不能删对话/文件、线程不可重命名、卡顿）与「高估值泡沫」叙事同时出现。</li><li>商业模式未验证：20%–30% 佣金依赖用户真的通过 Agent 下单；Uber 的 500 单说明 Agent 消费仍极早期，且旅行占一半——高客单掩盖日常频次不足。</li><li>成本与人：Shinn 称服务成本每 3 个月降 10 倍但无数据；30 人同时做多平台、多语言、多商户集成，邀请制可能既是算力约束也是增长瓶颈。</li></ol>
+            </div>
+            <div class="section">
+              <h2 class="section-title"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span> 后续观察</h2>
+              <p>短期（1–2 个季度）看三件事：iOS App 能否让「在消息里用」的人留下来（Shinn 自己说 iMessage/RCS 入口留存更高，App 是补充）；退出 WhatsApp 后 RCS/Signal/Telegram 的迁移是否无损；DoorDash/Fandango 之外能否签下更多高频商户。中期看监管：CMA 与欧盟的临时措施若把「第三方 Agent 可平等接入 WhatsApp」定成规则，Instinct 的最大分发风险会变成利好；反之若平台改走「自带 Agent + API key 限额」路线，独立玩家的渠道成本会上升。长期看价值捕获：若 20%–30% 佣金成立，年化 10 亿美元交易额对应 2–3 亿美元潜在收入，足以支撑 100 亿美元估值的故事；但若用户只在旅行这类低频高客单场景用它，估值故事会被压回「高端 OTA 入口」。观察指标：App Store 评分能否回到 4.5+、Google Play 评分趋势、是否公布留存/复购、是否扩到非英语市场、是否自研模型或与模型厂绑定。</p>
+            </div>
+            <div class="section">
+              <h2 class="section-title">引用日报</h2>
+              <p><a href="../products/instinct-app.html" class="source-link">2026-12-15 每日产品详情</a></p>
+            </div>
+          </div>
+          <aside class="detail-aside">
+            <div class="aside-block">
+              <div class="aside-label">标签</div>
+              <div class="aside-tags"><a href="../tags.html?tag=个人助理" class="tag">个人助理</a><a href="../tags.html?tag=AI Agent" class="tag">AI Agent</a><a href="../tags.html?tag=消息优先" class="tag">消息优先</a><a href="../tags.html?tag=日程管理" class="tag">日程管理</a><a href="../tags.html?tag=代办" class="tag">代办</a></div>
+            </div>
+            <div class="aside-block">
+              <div class="aside-label">跟踪渠道</div>
+              <p style="color:var(--c-text-2);font-size:.85rem">producthunt</p>
+            </div>
+            <div class="aside-block">
+              <div class="aside-label">元数据</div>
+              <div class="meta-row"><span class="label">周报日期</span><span class="value">2026-12-28</span></div>
+              <div class="meta-row"><span class="label">首次发现</span><span class="value">2026-12-11</span></div>
+              <div class="meta-row"><span class="label">产品类型</span><span class="value">app</span></div>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </div>
+    </div>
+  </main>
+  
+  <!-- 产品详情 Modal -->
+  <div class="product-modal-overlay" id="product-modal">
+    <div class="product-modal-container">
+      <div class="product-modal-close">
+        <span class="title" id="modal-title"></span>
+        <button onclick="closeProductModal()" aria-label="关闭">✕ 关闭</button>
+      </div>
+      <div class="product-modal-body" id="modal-body">
+        <div style="text-align:center;padding:40px;color:var(--c-text-3)">加载中...</div>
+      </div>
+    </div>
+  </div>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-links">
+      <a href="../archive.html">历史归档</a>
+      <a href="https://github.com/terranc/aI-product-daily-peport" target="_blank">GitHub</a>
+    </div>
+    <p>AI 产品雷达 · 自动化 AI 产品发现与分析</p>
+  </div>
+</footer>
+  
+    <script>
+    // 标星功能（共享）
+
+const STAR_KEY = 'ai_radar_starred';
+function getStarredSlugs() {
+  try { return JSON.parse(localStorage.getItem(STAR_KEY) || '[]'); } catch(e) { return []; }
+}
+function saveStarredSlugs(arr) {
+  try { localStorage.setItem(STAR_KEY, JSON.stringify(arr)); } catch(e) {}
+}
+function isStarred(slug) {
+  if (!slug) return false;
+  return getStarredSlugs().indexOf(String(slug).toLowerCase()) !== -1;
+}
+function toggleStar(btn) {
+  const slug = (btn.getAttribute('data-slug') || '').toLowerCase();
+  if (!slug) return;
+  let arr = getStarredSlugs();
+  const idx = arr.indexOf(slug);
+  const nowStarred = idx === -1;
+  if (nowStarred) { arr.push(slug); } else { arr.splice(idx, 1); }
+  saveStarredSlugs(arr);
+  refreshStarButton(btn);
+  updateStarBadges();
+  window.dispatchEvent(new CustomEvent('star-changed', { detail: { slug: slug, starred: nowStarred } }));
+}
+function refreshStarButton(btn) {
+  if (!btn || !btn.classList || !btn.classList.contains('btn-star')) return;
+  const slug = (btn.getAttribute('data-slug') || '').toLowerCase();
+  const starred = isStarred(slug);
+  if (starred) {
+    btn.classList.add('is-starred');
+    btn.setAttribute('aria-pressed', 'true');
+  } else {
+    btn.classList.remove('is-starred');
+    btn.setAttribute('aria-pressed', 'false');
+  }
+  const lbl = btn.querySelector('.star-label');
+  if (lbl) lbl.textContent = starred ? '已标星' : '标星';
+}
+function updateStarBadges() {
+  const count = getStarredSlugs().length;
+  document.querySelectorAll('.star-count-badge').forEach(el => {
+    el.textContent = count > 0 ? String(count) : '';
+    el.style.display = count > 0 ? '' : 'none';
+  });
+}
+function initStarButtons(root) {
+  (root || document).querySelectorAll('.btn-star[data-slug]').forEach(btn => {
+    refreshStarButton(btn);
+  });
+}
+document.addEventListener('DOMContentLoaded', function() {
+  updateStarBadges();
+  initStarButtons(document);
+});
+
+    // Modal 逻辑（所有设备）
+    const modal = document.getElementById('product-modal');
+    const modalBody = document.getElementById('modal-body');
+    const modalTitle = document.getElementById('modal-title');
+
+    // 大屏设备用 Modal，手机端和无 JS 环境保持普通链接跳转
+    const isDesktop = window.matchMedia('(min-width: 769px)').matches;
+    if (isDesktop) {
+      document.querySelectorAll('.source-link[href]').forEach(card => {
+        card.addEventListener('click', function(e) {
+          if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          const name = this.textContent?.trim() || '产品详情';
+          openProductModal(this.getAttribute('href'), name);
+        });
+      });
+    }
+
+    function rebaseModalUrls(root, baseUrl) {
+      // 修复：如果 baseUrl 是产品详情页，使用根页面作为基准，避免相对路径计算错误
+      let adjustedBase = baseUrl;
+      try {
+        const urlObj = new URL(baseUrl);
+        if (urlObj.pathname.startsWith('/products/') || urlObj.pathname.startsWith('/weekly/')) {
+          // 使用根页面作为基准
+          adjustedBase = urlObj.origin + '/';
+        }
+      } catch (e) {}
+
+      root.querySelectorAll('[src]').forEach(el => {
+        const value = el.getAttribute('src');
+        if (value && !value.startsWith('http') && !value.startsWith('data:')) {
+          el.setAttribute('src', new URL(value, adjustedBase).href);
+        }
+      });
+      root.querySelectorAll('[href]').forEach(el => {
+        const value = el.getAttribute('href');
+        if (value && !value.startsWith('http') && !value.startsWith('#') && !value.startsWith('mailto:')) {
+          el.setAttribute('href', new URL(value, adjustedBase).href);
+        }
+      });
+    }
+
+    async function openProductModal(detailUrl, name) {
+      modalTitle.textContent = name;
+      modalBody.innerHTML = '<div style="text-align:center;padding:40px;color:var(--c-text-3)">加载中...</div>';
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+
+      try {
+        const resp = await fetch(detailUrl);
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const html = await resp.text();
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+
+        const detailContent = doc.querySelector('#product-detail-content');
+        if (detailContent) {
+          rebaseModalUrls(detailContent, new URL(detailUrl, window.location.href).href);
+          modalBody.replaceChildren(detailContent);
+          initStarButtons(modalBody);
+        } else {
+          throw new Error('详情主体不存在');
+        }
+      } catch (err) {
+        modalBody.innerHTML = '<div style="text-align:center;padding:40px;color:var(--c-text-3)">加载失败，请<a href="' + detailUrl + '" style="color:var(--c-accent);font-weight:600">打开详情页</a></div>';
+      }
+
+      modal.scrollTop = 0;
+    }
+
+    function closeProductModal() {
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    modal.addEventListener('click', function(e) {
+      if (e.target === modal) closeProductModal();
+    });
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal.classList.contains('active')) {
+        closeProductModal();
+      }
+    });
+    </script>
+</body>
+</html>

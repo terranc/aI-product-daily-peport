@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T04:17:17.647720+00:00",
+  "productCount": 1,
+  "type": "weekly",
+  "sourceDailyReport": {
+    "date": "2026-12-15",
+    "detailHref": "products/instinct-app.html"
+  },
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1356085",
+      "name": "Instinct",
+      "slug": "instinct-app",
+      "description": "把要办的事直接用短信或电话丢给一个 AI 私人助理：它接管你已连接的邮箱、日历、支付方式和应用，替你订餐厅、订机票、排多人行程、比价下单、改约，并在花钱前先向你确认；原本寄生在 WhatsApp / iMessage 里，如今有了自己的 iOS / Android App，记忆与已连接账号可随平台迁移。",
+      "url": "https://instinct.com/",
+      "homepage": "https://instinct.com/",
+      "type": "app",
+      "appStoreName": "Instinct: Personal Assistant",
+      "appStoreUrl": "https://apps.apple.com/us/app/instinct-personal-assistant/id6759595676",
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1356085_20261215_120504.webp",
+      "appStoreScreenshots": [],
+      "tags": [
+        "个人助理",
+        "AI Agent",
+        "消息优先",
+        "日程管理",
+        "代办"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/instinct-3",
+      "firstSeen": "2026-12-11T13:47:06+00:00",
+      "cooldownExpiresAt": "2026-12-29T04:09:32.258323+00:00",
+      "metrics": {
+        "featuredInDaily": true,
+        "lastFeaturedDate": "2026-12-28",
+        "featuredInWeekly": true
+      },
+      "sourceDailyReport": {
+        "date": "2026-12-15",
+        "detailHref": "products/instinct-app.html"
+      },
+      "analysis": {
+        "targetAudience": "事务繁杂、经常出行订票订餐、愿意把生活琐事委托给 AI 处理的都市上班族与家庭组织者（目前仍以美国等邀请制市场为主）",
+        "useCases": [
+          "一句话让助理订好周五的餐厅、改掉原来的预约或叫车",
+          "航班改签时自动重排接送机与后续行程，并汇总到同一个任务里",
+          "连上 DoorDash 后发一张购物清单截图或菜谱，让它把购物车拼好、确认金额与地址后下单",
+          "把发给亲友的邮件/邀请读进上下文，替你去买礼物或安排多人行程（Trusted Network 可让亲友的助理互通敲时间）",
+          "清理收件箱、盯跟进事项、在需要时打电话给餐厅或商家",
+          "用 Fandango 按口味挑电影、选场次与座位并出票"
+        ],
+        "designIntent": "团队认为「助理」不该是又一个需要打开的新界面，而应该是你本来就在用的聊天窗口——所以先做短信/iMessage/RCS 形态；2026 年 12 月因 Meta 收紧 WhatsApp Business API、把第三方助手清出 WhatsApp，才把「自有 App + 多渠道同账号同记忆」提前做成主形态，并坚持换渠道不丢账号、任务与记忆。",
+        "problemSolved": "解决「AI 很会聊天却办不了事」的落差：把订餐、订票、改约、付款这些需要登录与多步操作的任务交给有权限的助理，并保留「付款前逐笔确认」的护栏；同时把不同渠道的对话统一成同一份个人上下文。",
+        "tags": [
+          "个人助理",
+          "AI Agent",
+          "消息优先",
+          "日程管理",
+          "代办"
+        ],
+        "score": 9,
+        "scoreReason": "【深度调研亮点】① 增速是这一轮消费者 Agent 里最陡的资本故事：2026-08 以邀请制开放后拿 Series B 2.5 亿美元（投后 25 亿美元，Index Ventures 与 Benchmark 联合领投），33 天后的 9-28 再拿 Series C 10 亿美元（投后 100 亿美元，Sequoia、Benchmark、Coatue），累计融资约 13.5 亿美元，团队仅约 30 人；Shinn 9 月在 Invest Like the Best 称年化交易额逼近 10 亿美元、旅行占一半以上、平台日增约 10% 且无付费投放；a16z 引用的口径是前三周破 10 万用户、40% 用户在 3 周内绑定信用卡、绑定者月均消费约 1300 美元；12-10 他对 Bloomberg 与 Sources 称已达「数百万活跃用户」。② 消息优先的分发路线在 12 月被打了一次压力测试：Meta 按 WhatsApp Business API 政策于 12-14 把 Instinct 等第三方助手清出 WhatsApp（欧洲、巴西、土耳其除外），Instinct 提前一天上 Google Messages RCS（美国）、补上 Signal/Telegram、发 Android App 与 iOS 候补，12-16 iOS 正式上架；英国 CMA 12-09 立案、12-14 下临时措施命令 Meta 恢复对手访问。③ 商业模型第一次说清楚：用户永久免费，向 DoorDash（12-07 全量上线）、Fandango（12-21 订电影票）等商户收 20%–30% 佣金，旅行费率可到 30% 以上；Shinn 称单次服务成本每 3 个月降约 10 倍，12–18 个月后接近可忽略。④ 产品不是「又一个聊天框」：iMessage/SMS/RCS/Telegram/Signal/App 共用一份记忆、已连接账号与进行中任务；App 内 Vault 用 Face ID/Touch ID 存登录与卡片；下单付款前逐笔确认；Trusted Network 让亲友的助理互通拼行程；能像人一样用手机和电脑——打电话、读验证码、填表结账。⑤ 创始人可查：Noah Shinn 24 岁，Northeastern 辍学，Reflexion 论文（NeurIPS 2023）第一作者、Sierra 早期研究员、τ-bench 合著者；Forbes 11 月人物报道、Business Insider 称其为「扎克伯格的新 AI 对手」，PH 之外由 TechCrunch/Bloomberg/The Verge/Fortune 连续覆盖。扣分：ToS 曾授予「永久、不可撤销」的材料使用与训练许可，8 月有测试者断连 Gmail 后邮件仍以明文留存、未经确认用邮箱验证码登录第三方、有人被冒名发信；条款写明代理代你达成的交易对你有效、责任上限 100 美元，隐私与授权是最大不确定性；仍为邀请制、英文单语、场景偏美国生活方式；免费模式全靠 20%–30% 商户佣金；App 刚上线，美区 App Store 4.0 分（67 个评分），Google Play 3.9 分（约 2500 个评分），抱怨集中在卡顿、账号恢复、不能删除对话与线程。",
+        "competitors": [
+          {
+            "name": "Meta Muse",
+            "url": "https://ai.meta.com/muse/",
+            "comparison": "Meta 自带的个人 Agent：App Store 4.8 分/约 140 万条评分、Productivity 榜首，Sensor Tower 口径累计约 3500 万下载、690 万日活，并直接嵌进 WhatsApp；免费+订阅。分发与规模碾压 Instinct，但 2026 年多次曝出安全与隐私问题（零日漏洞、Marketplace 泄露地址、自动读私信），且因屏蔽对手被 CMA 与欧盟调查。"
+          },
+          {
+            "name": "OpenAI dots",
+            "url": "https://openai.com/index/introducing-dots/",
+            "comparison": "2026-09-29 DevDay 发布，GPT-6 Astra 驱动、自带云电脑、可连 4000+ 应用，在 ChatGPT/Slack/Teams 中使用；初期只给 Pro/Business Premium，12-14 起扩到全球 Plus，偏工作与知识任务，且按 ChatGPT 订阅分层；Instinct 面向所有人免费、偏生活代办并跑在短信里。"
+          },
+          {
+            "name": "Hark Pro",
+            "url": "https://hark.com/",
+            "comparison": "Brett Adcock（Figure、Archer）创办，5 月拿 7 亿美元 A 轮、投后 60 亿美元；10-06 推出 Hark Pro，20/100 美元月订阅，主打隐私（加密 Vault、永不卖数据、可删除）与自训练 computer-use 模型 Handoff，计划 2027 出硬件。同为通用助理但走订阅+硬件叙事，Instinct 则免费+交易佣金、纯软件。"
+          },
+          {
+            "name": "Google Gemini / Google Messages",
+            "url": "https://gemini.google.com/",
+            "comparison": "Google 以 Gemini Agent 与 Google Messages 的 RCS Business 渠道介入：Instinct 12-09 进入美国 Google Messages，等于借 Google 的安卓短信入口；系统级的 Gemini 免费且预置，长期看比 Meta 更软但更难绕开的挤压。"
+          }
+        ]
+      },
+      "weeklyDeepDive": {
+        "growthData": "1) 融资曲线是本轮消费者 Agent 热潮里最陡的：按 LinkedIn/Dealroom/Sacra 口径累计约 13.5 亿美元——2025 年早期约 1 亿（Conviction、Kleiner Perkins、NAVER Ventures 等）；2026-08 Series B 2.5 亿美元、投后 25 亿美元（Index Ventures 与 Benchmark 联合领投，此前累计约 3.5 亿）；33 天后 9-28 Series C 10 亿美元、投后 100 亿美元（Sequoia、Benchmark、Coatue），估值 33 天翻 4 倍，团队仍只有约 30 人。\n2) 规模口径均为创始人自述、未经审计：Shinn 9 月称年化交易额逼近 10 亿美元、其中旅行过半，平台日增约 10%、无付费投放；a16z 引用「前三周破 10 万用户、40% 用户在 3 周内绑定信用卡、绑定者月均消费约 1300 美元」；12-10 他对 Bloomberg/Sources 称已「数百万活跃用户」，内部以每小时活跃用户衡量，并称从 iMessage/RCS 进入的人参与度高于独立 App。The Information 9 月报道的「超过 10 万用户」与「数百万」存在口径差。\n3) 可核实的里程碑：2026-02 私人测试（WSJ）；08 月邀请制开放（每人 5 个邀请，后加到 10 个）；09-07 首次上 Product Hunt（3 票）；12-07 DoorDash 全量接入；12-09 Google Messages RCS 美国上线；12-10 Android App 开放、iOS 进入候补、Signal/Telegram 上线；12-14 除欧洲/巴西/土耳其外退出 WhatsApp；12-16 iOS App 上架（1.0.2）；12-21 Fandango 订票上线；12-27 iOS 已到 1.0.5。\n4) 第三方商店监测（低置信度，仅供参考）：美区 App Store 4.0 分/67 个评分、Productivity 免费榜约第 80 名；Google Play 3.9 分/约 2500 个评分；AppInsider 估算全球每天 1 万+ 下载，SpawnRadar 估算约 7.7 万/月，均无内购收入（0 美元）。",
+        "communityActivity": "声量在 12 月发布周集中爆发，PH 只是配角：12-14 的「Instinct app」发布拿 137–146 票、当日第 7、7–8 条评论（9-07 首次发布仅 3 票）；热度主要来自媒体与监管——TechCrunch 12 月连发 DoorDash 合作、Google Messages RCS、WhatsApp 清退三篇，Bloomberg、The Verge、Fortune、Business Insider、Vox、PYMNTS 跟进，Reuters/BBC/CNBC TV18 覆盖 CMA 调查；12-15 CMA 临时措施与 Meta「AI 选择很多、可从应用商店下载」的回应成为行业争议。App 端反馈两极：Google Play 近 100 条美区评论约 79% 为 4–5 星，夸「比 iMessage 快、真能办事、Muse 比不上」「像多了两个各有所长的朋友」；差评集中在「卡顿/不响应」「账号恢复」「不能删除对话或上传文件」「不能改线程名」「伊拉克等地区不支持」，另有直白差评「硅谷泡沫、产品很烂、数据饥渴」。App Store 前 19 条评论里也反复出现「不能删聊天」诉求，同时多人肯定线程归类与 App 设计。创始人 Noah Shinn 的 X 约 5.66 万粉丝，Forbes/Business Insider/Fortune 的人物报道把它推向「Z 世代 AI 创业者」叙事中心。",
+        "updateFrequency": "iOS 明显是「发布即日更」：12-16 上架 1.0.2，12-18 1.0.3、12-21 1.0.4、12-27 1.0.5，十来天 4 个版本；更新点包括线程/对话归类、复制消息、搜索 Trusted Network、语音消息时长提示、分享入口读取语音转写、iPad 布局、短信邀请直达 Messages 等。功能与合作节奏同样密：12-07 DoorDash、12-09 RCS、12-10 Android App 与 Signal/Telegram、12-16 iOS、12-21 Fandango、12-27 新版本。官网无公开 changelog/blog，更新信息以 App Store 版本说明与 X 公告为主；Android 同步迭代（Google Play 约 2500 个评分）。",
+        "marketPosition": "赛道在 2026 下半年被平台级玩家同时点燃：Meta Muse（App Store 4.8 分/约 140 万评分，Sensor Tower 口径约 3500 万下载、690 万日活，嵌在 WhatsApp 里）、OpenAI dots（09-29 发布，GPT-6 Astra，12-14 扩到全球 Plus）、Hark Pro（Brett Adcock，7 亿美元 A 轮、60 亿美元估值、订阅制+2027 硬件），Google 以 Gemini Agent 与 Google Messages RCS 渠道介入。Instinct 是独立挑战者里声量最大的一家：100 亿美元估值、约 30 人、仍邀请制，靠消息渠道而非独立 App 起量，Forbes 称其为 VC 圈的「默认个人 Agent」。优势是跨渠道、对旅行/餐饮/票务等生活场景更激进；劣势是渠道受制于人（12-14 WhatsApp 清退直接砍掉最大单一入口）、未披露模型来源、无平台补贴。需求侧仍在早期：PYMNTS 调查 69% 消费者对代管订阅/买菜有意愿，但 Uber 三季度称 3.2 亿次行程/订单中只有 500 次由 Agent 下单——「能演示」与「成规模」差距仍大，其年化接近 10 亿美元交易额因此更像高客单旅行场景的切片。",
+        "differentiation": "1) 分发优先：不要求装新 App，回到短信/iMessage/RCS/Telegram/Signal/WhatsApp；App 只是补充（线程归纳、搜索、分享入口），记忆与任务跨渠道迁移。12-14 被 Meta 掐断后，「换渠道不丢上下文」反而成了卖点。\n2) 执行而不只是建议：自述「像你一样用手机和电脑」——打电话、读邮箱验证码、登录填表，接 DoorDash（含截图与团体拼单）和 Fandango；Vault 用 Face ID/Touch ID 保护登录与卡片。\n3) 商业化反着来：不向用户收费，向商户收 20%–30%（旅行可到 30% 以上），把 Agent 做成新流量分发口；与传统 OTA/外卖平台是「被绕过的入口」。\n4) Trusted Network：把亲友的 Instinct 连起来，让多个助理互相敲时间、拼单——同类产品多停在单用户任务。\n5) 对比差异：Muse 绑 Meta 账号与广告生态且有安全事件；dots 按 ChatGPT 订阅分层、偏工作流；Hark 走 20/100 美元订阅与隐私牌要做硬件；Instinct 免费+佣金、纯软件、生活代办。",
+        "risksAndChallenges": "1) 隐私与授权是最大悬顶：ToS 曾给公司「永久、不可撤销」的材料使用与训练许可；TechCrunch 8 月报道测试者断连 Gmail 后邮件仍以明文留存、未经确认用邮箱验证码登录第三方、有人被冒名发信；条款写明代理代你订立的协议对你有效、责任上限 100 美元，官网隐私政策自认存在「意外付款与网页/邮件里的隐藏指令」风险。\n2) 平台渠道风险：WhatsApp 12-14 清退暴露「寄生他人 IM」的脆弱；CMA 临时措施只是调查期保护，若最终裁决不利或 Meta 改规则，分发会再受冲击。\n3) 口碑不稳：App Store 4.0、Google Play 3.9，新功能（不能删对话/文件、线程不可重命名、卡顿）与「高估值泡沫」叙事同时出现。\n4) 商业模式未验证：20%–30% 佣金依赖用户真的通过 Agent 下单；Uber 的 500 单说明 Agent 消费仍极早期，且旅行占一半——高客单掩盖日常频次不足。\n5) 成本与人：Shinn 称服务成本每 3 个月降 10 倍但无数据；30 人同时做多平台、多语言、多商户集成，邀请制可能既是算力约束也是增长瓶颈。",
+        "outlook": "短期（1–2 个季度）看三件事：iOS App 能否让「在消息里用」的人留下来（Shinn 自己说 iMessage/RCS 入口留存更高，App 是补充）；退出 WhatsApp 后 RCS/Signal/Telegram 的迁移是否无损；DoorDash/Fandango 之外能否签下更多高频商户。中期看监管：CMA 与欧盟的临时措施若把「第三方 Agent 可平等接入 WhatsApp」定成规则，Instinct 的最大分发风险会变成利好；反之若平台改走「自带 Agent + API key 限额」路线，独立玩家的渠道成本会上升。长期看价值捕获：若 20%–30% 佣金成立，年化 10 亿美元交易额对应 2–3 亿美元潜在收入，足以支撑 100 亿美元估值的故事；但若用户只在旅行这类低频高客单场景用它，估值故事会被压回「高端 OTA 入口」。观察指标：App Store 评分能否回到 4.5+、Google Play 评分趋势、是否公布留存/复购、是否扩到非英语市场、是否自研模型或与模型厂绑定。"
+      }
+    }
+  ]
+}
