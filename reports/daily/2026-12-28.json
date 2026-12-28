@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T04:04:40.868750+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "goalkicker.app",
+      "name": "GoalKicker",
+      "slug": "goalkicker",
+      "description": "把目标拆成带日期的步骤、每天早上只给你一个「今天该做什么」的 AI 目标管理应用，可接入 Claude、ChatGPT 等助手在对话里查进度、勾步骤。",
+      "url": "https://goalkicker.app/",
+      "homepage": "https://goalkicker.app/",
+      "type": "website",
+      "tags": [
+        "目标管理",
+        "AI 规划",
+        "效率工具",
+        "智能体集成"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51079573",
+      "firstSeen": "2026-12-27T23:44:26Z",
+      "analysis": {
+        "targetAudience": "定了目标却总停在计划阶段、需要外部节奏推着走的个人用户（创业者、自由职业者、备考者）。",
+        "useCases": [
+          "把一句口语化目标（「6 月前上线产品」）转成带日期的执行路线图",
+          "每天早上打开只看「今天的下一步」并打勾",
+          "通过 Claude / ChatGPT 语音式对话查到期步骤、让 AI 帮忙起草当天内容",
+          "用连续打卡天数和完成百分比跟踪长期目标"
+        ],
+        "designIntent": "作者想解决「目标写完就烂尾」的问题：用 AI 把大目标拆成可执行的日期步骤，再靠一天只暴露一步来降低启动阻力。产品刻意不做华丽仪表盘，打开就是今天那一件事。",
+        "problemSolved": "解决了目标管理工具里计划太重、维护成本高导致的弃用问题。AI 负责拆解与调整计划，把「重新规划」的负担从用户身上卸下来，避免用户每天对着空白待办列表发呆。",
+        "tags": [
+          "目标管理",
+          "AI 规划",
+          "效率工具",
+          "智能体集成"
+        ],
+        "score": 8,
+        "scoreReason": "切入点小但扎实：AI 拆解计划 + 每日单步骤 + 与 Claude/ChatGPT 等助手打通（可被主动提醒、勾选），把「计划」做成了可被对话代理驱动的执行层。免费版可完整体验 1 个目标，订阅 7.99 美元/月，模式清晰；缺点是门槛低、容易被笔记类工具抄走，且依赖第三方智能体的生态开放度。",
+        "competitors": [
+          {
+            "name": "Todoist",
+            "url": "https://todoist.com/",
+            "comparison": "任务清单功能更全，但需要用户自己拆解与排期，没有每日单步骤的强引导。"
+          },
+          {
+            "name": "Sunsama",
+            "url": "https://www.sunsama.com/",
+            "comparison": "主打每日计划与时间块，偏日程协同；GoalKicker 更专注「一个长期目标的分步推进」。"
+          },
+          {
+            "name": "Motion",
+            "url": "https://www.usemotion.com/",
+            "comparison": "AI 自动排程复杂且价格高，GoalKicker 轻量得多且把 AI 能力开放给用户自己的聊天助手。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/goalkicker.app_1798430703.png"
+    },
+    {
+      "id": "producthunt.com/r/p/1384281",
+      "name": "Learning Loop Lab",
+      "slug": "learning-loop-lab",
+      "description": "用可逐步播放的动态图解讲 AI 与软件工程的免费学习站：12 门课 276 节课，覆盖 AI Agent、后端、数据库、系统设计、DevOps 等，每步配代码与来源链接。",
+      "url": "https://lllab.space/",
+      "homepage": "https://lllab.space/",
+      "type": "website",
+      "tags": [
+        "互动教学",
+        "动态图解",
+        "AI 学习",
+        "免费课程"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/learning-loop-lab",
+      "firstSeen": "2026-12-26T18:28:51Z",
+      "analysis": {
+        "targetAudience": "想搞懂 AI Agent 和系统内部机制、但看文档和长文抓不住重点的开发者与进阶学习者。",
+        "useCases": [
+          "按步骤走一遍「一个请求的一生」，看到数据如何在系统里流动",
+          "学 Claude 或 Google ADK 构建 Agent 的 20 多节专题课（工具调用、上下文压缩、评估）",
+          "进数据库课程逐帧看 B 树索引、MVCC、查询计划器如何工作",
+          "作为带学员的教学素材，先建立直觉再动手写代码"
+        ],
+        "designIntent": "作者认为文字教程很难传达系统运行动态，于是把每节课做成可逐步推进的等距动态图，旁边配对应代码，并在课末附上原始文档来源，让「直觉」和「可核对的事实」并存。",
+        "problemSolved": "解决了系统设计、数据库、Agent 机制这类抽象知识「读得懂字但脑子里没画面」的问题，同时免费、免注册、进度存本地，比付费互动课程门槛低得多。",
+        "tags": [
+          "互动教学",
+          "动态图解",
+          "AI 学习",
+          "免费课程"
+        ],
+        "score": 8,
+        "scoreReason": "276 节课全部免费、免登录，且课程直接覆盖当下最热的 Agent 开发（Claude / ADK），每课标注来源（968 页文档摘编）显得认真。风险是内容更新压力大（SDK 变化快）且图解是「示意动画」而非真实执行，深度有限，但作为入门与建立心智模型的产品完成度很高。",
+        "competitors": [
+          {
+            "name": "Coursera",
+            "url": "https://www.coursera.org/",
+            "comparison": "体系完整但以视频为主、需付费证书，缺少可交互的机制动画。"
+          },
+          {
+            "name": "Brilliant",
+            "url": "https://brilliant.org/",
+            "comparison": "同样主打互动式学习，但内容偏数理，不覆盖 AI Agent 与后端工程。"
+          },
+          {
+            "name": "roadmap.sh",
+            "url": "https://roadmap.sh/",
+            "comparison": "提供学习路径与链接清单，但没有逐帧演示机制的教学内容。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1384281_1798430710.png"
+    },
+    {
+      "id": "transcribepod.app",
+      "name": "TranscribePod",
+      "slug": "transcribepod",
+      "description": "贴一个播客链接（Spotify、Apple Podcasts、YouTube、RSS 或 MP3）就能得到可编辑、带时间戳的逐字稿，还能生成 AI 章节、摘要、节目说明、翻译与问答。",
+      "url": "https://transcribepod.app/",
+      "homepage": "https://transcribepod.app/",
+      "type": "saas",
+      "tags": [
+        "播客转写",
+        "语音转文字",
+        "AI 摘要",
+        "内容创作"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51080451",
+      "firstSeen": "2026-12-28T01:44:59Z",
+      "analysis": {
+        "targetAudience": "独立播客制作人、记者、内容编辑，以及需要读长节目的听力学习者和研究者。",
+        "useCases": [
+          "把一期播客直接转成可发布的逐字稿、章节与节目说明",
+          "点击时间戳跳转波形，边听边改错别字、批量重命名说话人",
+          "生成 SRT / WebVTT 字幕或翻译成其他语言",
+          "对整期节目做带引用的问答，快速提取观点"
+        ],
+        "designIntent": "作者想做一款「贴链接就有稿」的播客专用转写工作室：不需要下载大文件，三栏界面把播放器、文稿与 AI 工具放在一起，让编辑流程一次完成。",
+        "problemSolved": "解决播客内容难以被检索、引用和二次分发的问题，也免去了通用转写工具要先下载音频再上传、且不认播客平台的麻烦。",
+        "tags": [
+          "播客转写",
+          "语音转文字",
+          "AI 摘要",
+          "内容创作"
+        ],
+        "score": 7,
+        "scoreReason": "直接吃播客链接是明显差异点，编辑界面（时间戳联动、说话人批改、6 种导出）做得完整，免费 30 分钟可先验证质量。转写是成熟赛道，Otter/Descript 等已有品牌势能，定价 9.5 美元/月起需靠「链接直转 + 更准的播客语料」守住位置。",
+        "competitors": [
+          {
+            "name": "Otter.ai",
+            "url": "https://otter.ai/",
+            "comparison": "强项是会中实时转写，不支持直接粘贴播客链接。"
+          },
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com/",
+            "comparison": "音视频剪辑一体化更强，但需要手动导入文件、学习成本较高。"
+          },
+          {
+            "name": "Podscribe",
+            "url": "https://podscribe.com/",
+            "comparison": "更偏广告主侧的播客内容分析，对个人创作者的编辑工作流支持较弱。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/transcribepod.app_1798430718.png"
+    },
+    {
+      "id": "ahaonair.kizuna.ai/en",
+      "name": "AhaOnAir",
+      "slug": "ahaonair",
+      "description": "给直播和视频加实时双语字幕的 Chrome 扩展：不用等平台自带字幕，会员专属视频也能用，声音与字幕都在本机处理。",
+      "url": "https://ahaonair.kizuna.ai/en/",
+      "homepage": "https://ahaonair.kizuna.ai/en/",
+      "type": "website",
+      "tags": [
+        "实时字幕",
+        "双语翻译",
+        "浏览器扩展",
+        "直播观看"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51079105",
+      "firstSeen": "2026-12-27T22:50:44Z",
+      "analysis": {
+        "targetAudience": "看外语直播、发布会、游戏赛事、VTuber 与影视节目，却没有字幕或只有一种语言字幕的观众。",
+        "useCases": [
+          "看英文发布会/新闻直播时实时看到英中双语字幕",
+          "为 Twitch、YouTube 首播等无字幕的直播补上双语字幕",
+          "看会员专享内容也能叠字幕",
+          "外语影视和长视频跟读学习"
+        ],
+        "designIntent": "作者希望「看什么都能配上字幕」，并且不让字幕数据离开用户的电脑：直接捕获本机播放的声音，在本地生成字幕，覆盖到画面底部。",
+        "problemSolved": "解决直播、会员视频、小语种内容普遍缺少字幕的问题，同时避免把观看内容上传到云端带来的隐私顾虑。",
+        "tags": [
+          "实时字幕",
+          "双语翻译",
+          "浏览器扩展",
+          "直播观看"
+        ],
+        "score": 7,
+        "scoreReason": "直击「直播没字幕」的真实痛点，本地处理隐私友好，支持会员视频是巧思。局限是实时字幕有数秒延迟（官网也承认需缓冲几秒才对齐画面）、每月 2 小时免费额度偏紧，且同类本地字幕工具正在变多，壁垒在识别与翻译质量。",
+        "competitors": [
+          {
+            "name": "Language Reactor",
+            "url": "https://www.languagereactor.com/",
+            "comparison": "偏 Netflix/YouTube 的字幕学习功能，不覆盖直播场景。"
+          },
+          {
+            "name": "YouTube 自动字幕",
+            "url": "https://www.youtube.com/",
+            "comparison": "平台内建但语言单一、对新直播常延迟且不提供双语对照。"
+          },
+          {
+            "name": "Aiko",
+            "url": "https://sindresorhus.com/aiko",
+            "comparison": "iOS/macOS 本地转写工具，偏录音转写而非实时叠加直播画面字幕。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/ahaonair.kizuna.ai_en_1798430726.png"
+    },
+    {
+      "id": "study1central.pages.dev",
+      "name": "Study1Central",
+      "slug": "study1central",
+      "description": "离线优先的个人学习工作区：阅读、搜索、闪卡、测验、笔记、思维导图与朗读都不需要联网，接入 Gemini、OpenAI、Claude 或本地 Ollama key 后解锁更强的 AI 生成能力。",
+      "url": "https://study1central.pages.dev/",
+      "homepage": "https://study1central.pages.dev/",
+      "type": "website",
+      "tags": [
+        "学习工具",
+        "闪卡复习",
+        "离线优先",
+        "BYOK"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51080183",
+      "firstSeen": "2026-12-28T01:15:40Z",
+      "analysis": {
+        "targetAudience": "自学者和备考学生（尤其是希望数据留在本地、不想被订阅制锁定的人）。",
+        "useCases": [
+          "把学习材料导入后生成闪卡与测验，并按遗忘曲线安排复习",
+          "在无网络环境下继续阅读、搜索、做闪卡和朗读",
+          "用自带 API key（Gemini/OpenAI/Claude）或 Ollama 本地模型生成笔记与题目",
+          "用思维导图和每日目标/学习连续天数追踪进度，定位薄弱知识点"
+        ],
+        "designIntent": "作者希望学习工具「离线可用、模型不信于一家」：基础功能不依赖任何 AI key 也能跑，AI 能力由用户自己提供 key 或本地模型，数据与进度都掌握在学习者手里。",
+        "problemSolved": "解决了学习类 AI 工具必须联网、必须订阅、且把学习资料交给单一服务商的问题，同时把闪卡、笔记、测验整合到一个界面，避免在多个应用间来回切换。",
+        "tags": [
+          "学习工具",
+          "闪卡复习",
+          "离线优先",
+          "BYOK"
+        ],
+        "score": 7,
+        "scoreReason": "离线优先 + BYOK（含 Ollama）在同类 AI 学习工具里是清晰的差异点，弱项诊断和连续天数等留存设计也到位。目前是个人开发者的静态站点形态，品牌与内容生态薄弱，AI 生成质量取决于用户自备的模型。",
+        "competitors": [
+          {
+            "name": "Anki",
+            "url": "https://apps.ankiweb.net/",
+            "comparison": "闪卡领域标杆，但界面陈旧、无 AI 生成与笔记整合。"
+          },
+          {
+            "name": "NotebookLM",
+            "url": "https://notebooklm.google.com/",
+            "comparison": "AI 笔记与问答体验强，但必须联网且绑定 Google 账号，无法离线使用。"
+          },
+          {
+            "name": "RemNote",
+            "url": "https://www.remnote.com/",
+            "comparison": "笔记与闪卡结合不错，云端为主、高级功能需订阅。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/study1central.pages.dev_1798430733.png"
+    }
+  ]
+}
