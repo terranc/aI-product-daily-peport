@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T04:07:40.225835+00:00",
+ "productCount": 5,
+ "products": [
+  {
+   "id": "producthunt.com/r/p/1369796",
+   "name": "NotClass — 会追问的白板 AI 老师",
+   "slug": "notclass",
+   "description": "一块会自己画图的白板加一个不肯直接给答案的 AI 老师：你讲思路、它画出来，再指着画问出你理解里的漏洞。",
+   "url": "https://notclass.com/",
+   "homepage": "https://notclass.com/",
+   "type": "website",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1369796_1798517119.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "AI 辅导",
+    "白板",
+    "教育",
+    "苏格拉底式提问",
+    "学习工具"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/notclass",
+   "firstSeen": "2026-12-18T14:19:03+00:00",
+   "analysis": {
+    "targetAudience": "想真正搞懂物理、数学、工程等硬核学科的学生与自学者。",
+    "useCases": [
+     "把一道不会的题贴上去，先自己讲思路，让老师指出卡壳的那一步",
+     "上传讲义或论文，让它在白板上把抽象概念一步步画演示出来",
+     "备考时用它追问，直到能自己想出完整推理链",
+     "用语音提问、手绘草图讨论，像请了一对一家教"
+    ],
+    "designIntent": "作者当过 Udemy 讲师、教过十万人，想做的不是又一个答题机器人，而是能坐在旁边问「你觉得为什么会这样」的私人家教。它刻意不给答案，而是把学生自己的推理画出来，让错误自己现形。",
+    "problemSolved": "生成式 AI 让「抄答案」变得太容易，但理解并没有发生。NotClass 用「提问—画图—证伪」的循环替代长篇解释，逼学习者自己重构认知，解决「看得懂却做不出来」的假学习问题。",
+    "tags": [
+     "AI 辅导",
+     "白板",
+     "教育",
+     "苏格拉底式提问",
+     "学习工具"
+    ],
+    "score": 9,
+    "scoreReason": "把对话式 AI 从「给答案」扭到「逼你想」，白板可视化让抽象推理看得见，教育场景的产品思路罕见且清晰；免费可试、网页与平板即用，推广门槛低。",
+    "competitors": [
+     {
+      "name": "Khanmigo",
+      "url": "https://www.khanacademy.org/khan-labs",
+      "comparison": "同为苏格拉底式 AI 助教，但绑定 Khan Academy 课程体系，不能上传自己的讲义，也没有会动态作画的白板。"
+     },
+     {
+      "name": "ChatGPT / Claude",
+      "url": "https://chat.openai.com/",
+      "comparison": "通用对话助手，倾向直接给出完整解答；NotClass 把「不给答案」做成产品约束，并配可视化白板。"
+     },
+     {
+      "name": "Photomath",
+      "url": "https://photomath.com/",
+      "comparison": "拍照解题给出步骤，偏工具性输出；NotClass 关注的是让学生自己说出推理过程。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "testflight.apple.com/join/wy5ayg76",
+   "name": "Arbor — 会读懂截图的 AI 相册管家",
+   "slug": "arbor-photo-curator",
+   "description": "把你攒下来的截图和照片读懂：起一个真名字，按你定义的分类自动归档，之后搜一个词就能翻出来。",
+   "url": "https://arborcurator.com/",
+   "homepage": "https://arborcurator.com/",
+   "type": "app",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/testflight.apple.com_join_wy5ayg76_1798517119.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "AI 相册",
+    "截图管理",
+    "本地处理",
+    "iOS",
+    "效率工具"
+   ],
+   "sourceChannels": [
+    "hackernews"
+   ],
+   "sourceUrl": "https://news.ycombinator.com/item?id=51098566",
+   "firstSeen": "2026-12-29T03:43:31+00:00",
+   "analysis": {
+    "targetAudience": "截图和收藏图堆积成山、又懒得手动整理的手机重度用户。",
+    "useCases": [
+     "把几千张截图自动命名并归到「要读的书」「菜谱」「想买的东西」等分类",
+     "回忆某张图时只记得一个词，直接搜索找回",
+     "把图里提到的书、播客、商品变成待办或日历提醒",
+     "旅行与家庭照片按地点、事件自动分桶"
+    ],
+    "designIntent": "开发者自己就有「离谱多」的截图，收藏时有用、之后被埋没。所以先让用户定义「哪些东西该进哪个抽屉」，再由 AI 逐张读图、起名、投递，错了纠正一次它就学会。",
+    "problemSolved": "手机相册只能按时间和文件名排列，IMG_4821 这样的名字等于没有信息。Arbor 用视觉理解把图片内容变成可检索的元数据，解决「存了但再也找不到」的收藏黑洞。",
+    "tags": [
+     "AI 相册",
+     "截图管理",
+     "本地处理",
+     "iOS",
+     "效率工具"
+    ],
+    "score": 8,
+    "scoreReason": "痛点极广（每个人的相册都是垃圾场），方案直觉清晰：先定分类逻辑再自动投递，且本地推理保护隐私。目前仍在 TestFlight 早期，App Store 上架与稳定性待观察。",
+    "competitors": [
+     {
+      "name": "Apple 照片（回忆/搜索）",
+      "url": "https://www.apple.com/photos/",
+      "comparison": "系统级视觉搜索，能找物体和场景，但不能按用户自定义语义分类，也不会给图片起可读名字。"
+     },
+     {
+      "name": "Gemini in Google Photos",
+      "url": "https://photos.google.com/",
+      "comparison": "支持自然语言问句搜索相册，但依赖云端，整理动作仍需用户手动完成。"
+     },
+     {
+      "name": "Eagle",
+      "url": "https://eagle.cool/",
+      "comparison": "桌面素材管理强，适合设计师；面向手机的截图 OCR 归类与命名体验不如 Arbor 轻量。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1363354",
+   "name": "Canva Dream Lab（AI 影像工作室）",
+   "slug": "canva-dream-lab",
+   "description": "Canva 重建的 AI 创作工作室：在一个模型选择器里调用 15 个以上图像、视频、音频模型，比稿、定稿，再进编辑器发布。",
+   "url": "https://www.canva.com/features/dream-lab/",
+   "homepage": "https://www.canva.com/features/dream-lab/",
+   "type": "saas",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1363354_1798517119.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "AI 视频",
+    "AI 图像",
+    "AI 音乐",
+    "内容创作",
+    "Canva"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/canva",
+   "firstSeen": "2026-12-15T14:40:36+00:00",
+   "analysis": {
+    "targetAudience": "小商家、市场运营与独立内容创作者，需要一个地方把想法直接变成成品素材。",
+    "useCases": [
+     "同一个创意切到不同视频模型比稿，并排看效果后挑最好的",
+     "从一句话或一张参考图生成产品短片与广告镜头",
+     "为视频配人声、歌词或音效",
+     "用「配方」模板快速做出开箱、试穿、品牌样机等热门格式"
+    ],
+    "designIntent": "Canva 想把自己从编辑工具扩成端到端的 AI 生产平台：不必在十几个网站之间注册和搬运文件，模型放在一起选、成品直接回编辑器加工、再发布。",
+    "problemSolved": "创作者要在多个 AI 生图/生视频网站之间来回切换、比价、下载再上传，工作流断裂。Dream Lab 把多模型放进同一工作区并接上 Canva 的编辑器与素材库，省掉搬运和账号成本。",
+    "tags": [
+     "AI 视频",
+     "AI 图像",
+     "AI 音乐",
+     "内容创作",
+     "Canva"
+    ],
+    "score": 8,
+    "scoreReason": "把「挑模型」这件事产品化，普通用户不用关心背后是哪家模型；还能一键落到可编辑的画布里，闭环完整。扣分点是深度绑定 Canva 生态且高分辨率生成消耗点数。",
+    "competitors": [
+     {
+      "name": "Adobe Firefly",
+      "url": "https://firefly.adobe.com/",
+      "comparison": "同样整合多家模型并接入编辑软件，但生态门槛更高、以 Adobe 全家桶用户为主。"
+     },
+     {
+      "name": "Pipeboard / Freepik AI",
+      "url": "https://www.freepik.com/ai",
+      "comparison": "也是聚合多模型的生成平台，但缺少成熟的设计编辑器与发布链路。"
+     },
+     {
+      "name": "Runway",
+      "url": "https://runwayml.com/",
+      "comparison": "视频生成专业度更高、控制项更细，但不适合做普通人日常营销素材的快速产出。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "producthunt.com/r/p/1376384",
+   "name": "Conjuro — 把客户通话变成任务和发票",
+   "slug": "conjuro",
+   "description": "录下客户通话，把每句承诺变成有负责人的任务并计时，完工后直接进发票，让「做了但没收费」的活无处可逃。",
+   "url": "https://conjuro.app/",
+   "homepage": "https://conjuro.app/",
+   "type": "saas",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1376384_1798517119.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "AI 会议记录",
+    "任务管理",
+    "开票",
+    "自由职业",
+    "MCP"
+   ],
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/conjuro",
+   "firstSeen": "2026-12-22T09:28:53+00:00",
+   "analysis": {
+    "targetAudience": "小型工作室、代理公司与自由职业者，靠按工时或项目收客户钱。",
+    "useCases": [
+     "客户电话结束后自动生成任务清单并派给负责人",
+     "项目 Wizard 定期巡检，提醒快延期和还没开票的工作",
+     "已完成的工时一键汇总成发票，人工确认后发出",
+     "通过 MCP 让 Claude / Codex 在会话里查项目、建任务"
+    ],
+    "designIntent": "开发者做外包二十多年，反复看到「电话里答应的事没落成任务、做完的工时没进账单」。所以把记录、任务、计时、开票塞进一个工作区，按活跃项目而不是按人头收费。",
+    "problemSolved": "AI 会议助手大多停在「给一份摘要」，承诺与实际交付之间仍然断链。Conjuro 把通话里的承诺一路带到任务、计时和发票，减少漏单漏收的隐性损失。",
+    "tags": [
+     "AI 会议记录",
+     "任务管理",
+     "开票",
+     "自由职业",
+     "MCP"
+    ],
+    "score": 7,
+    "scoreReason": "切入点很实在：不是再做一个会议总结，而是把「说了→做了→收了钱」串成链路。受众偏 B 端小团队，会议录制与转录按量另计费，成本结构对外不够直观。",
+    "competitors": [
+     {
+      "name": "Fireflies.ai",
+      "url": "https://fireflies.ai/",
+      "comparison": "会议转写与摘要成熟，但任务之后的开票与工时流程需要外接工具完成。"
+     },
+     {
+      "name": "Bonsai",
+      "url": "https://www.hellobonsai.com/",
+      "comparison": "自由职业者的合同+发票套件，缺少从通话自动提取承诺的能力。"
+     },
+     {
+      "name": "Granola",
+      "url": "https://www.granola.ai/",
+      "comparison": "笔记体验出色，同样停在记录与摘要层，不负责后续交付与收款。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "omalled.com/projects/apps/uncraq",
+   "name": "Uncraq — 浏览器里给古画做数字修复",
+   "slug": "uncraq",
+   "description": "一个 29M 参数的小模型跑在浏览器里，只抹掉油画表面的龟裂纹，尽量不碰笔触细节，上传一张画即可对比修复前后。",
+   "url": "https://omalled.com/projects/apps/uncraq/",
+   "homepage": "https://omalled.com/projects/apps/uncraq/",
+   "type": "website",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "screenshotUrl": "assets/screenshots/omalled.com_projects_apps_uncraq_1798517119.png",
+   "appStoreScreenshots": [],
+   "tags": [
+    "AI 图像修复",
+    "艺术",
+    "浏览器本地",
+    "WebGPU",
+    "模型微调"
+   ],
+   "sourceChannels": [
+    "hackernews"
+   ],
+   "sourceUrl": "https://news.ycombinator.com/item?id=51096951",
+   "firstSeen": "2026-12-29T00:28:19+00:00",
+   "analysis": {
+    "targetAudience": "艺术爱好者、藏家与做图像修复/临摹的创作者。",
+    "useCases": [
+     "上传一张古画照片，看一下去掉龟裂后的效果",
+     "对比通用生图模型与专用模型的修复差异",
+     "给临摹、印刷或教学素材做预处理",
+     "在手机浏览器里本地试一下，不上传原图"
+    ],
+    "designIntent": "作者把 NAFNet 微调成一个只针对「龟裂」做去除的小模型，并把权重直接搬到网页端，用 WebGPU 在本地推理——让这种学术向的小任务变得即开即用。",
+    "problemSolved": "通用图像模型也能「修画」，但会顺手改掉笔触和细节，等于重画了一遍。Uncraq 把修复约束在龟裂纹上，保住原作细节，同时不需要装软件、不需要上传图片。",
+    "tags": [
+     "AI 图像修复",
+     "艺术",
+     "浏览器本地",
+     "WebGPU",
+     "模型微调"
+    ],
+    "score": 7,
+    "scoreReason": "垂直得干净：一个 29M 小模型、纯浏览器运行、不上传原图，技术选择克制又可验证。使用场景偏窄，更像一个有趣的研究型小工具而非日常刚需。",
+    "competitors": [
+     {
+      "name": "OpenAI GPT Image 编辑",
+      "url": "https://openai.com/",
+      "comparison": "通用图像编辑也能去裂，但会连笔触一起改掉，作者实测不如 Uncraq 保真。"
+     },
+     {
+      "name": "Photoshop 照片修复滤镜",
+      "url": "https://www.adobe.com/products/photoshop.html",
+      "comparison": "功能强但要装软件、手动调参，且没有针对龟裂的专用处理。"
+     },
+     {
+      "name": "GFPGAN / 老照片修复类工具",
+      "url": "https://github.com/TencentARC/GFPGAN",
+      "comparison": "专注人脸重建与整体增强，并不解决画面龟裂这一特定瑕疵。"
+     }
+    ]
+   }
+  }
+ ]
+}
