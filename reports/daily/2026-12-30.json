@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T04:08:27.575414+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "kalamus.app/en",
+      "name": "Kalamus — 保住原排版的 AI 电子书翻译器",
+      "slug": "kalamus",
+      "description": "导入一本外文 EPUB，按章挑选翻译、先试一章再决定翻全本；原文与译文逐段对齐，可双语对照阅读或导出标准 EPUB3。",
+      "url": "https://kalamus.app/en",
+      "homepage": "https://kalamus.app/en",
+      "type": "app",
+      "appStoreName": "Kalamus - EPUB Book Translator",
+      "appStoreUrl": "https://apps.apple.com/us/app/kalamus-epub-book-translator/id6798074896",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/22/be/4e22bef2-a348-3738-248e-dd35504b8a2e/01_EPUB_Translation.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/7a/5e/347a5e8d-e197-aaf2-75ca-47ef638f6234/02_Bilingual_Interleaved.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/8b/f2/348bf298-d7cb-a383-c4ae-ddfea168123a/03_Chapter_Selection.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/d4/b2/90d4b27b-bede-0c6b-c8bf-631792430a21/04_No_Subscription.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/d4/59/7ad4597f-a0c4-295f-d88a-a1f4da25ecd9/06_EPUB_Export.png/320x480bb.jpg"
+      ],
+      "screenshotUrl": "assets/screenshots/kalamus_app_en_1798603509.png",
+      "tags": [
+        "AI 翻译",
+        "电子书",
+        "双语阅读",
+        "EPUB",
+        "iOS 应用"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51111485",
+      "firstSeen": "2026-12-29T22:55:54+00:00",
+      "analysis": {
+        "targetAudience": "想读外文原版书却被语言挡住的读者：小说、教材、研究类书籍。",
+        "useCases": [
+          "导入外文 EPUB，先翻一章看看质量再决定是否翻全本",
+          "原文与译文逐段对照阅读，学语言或核对译法",
+          "导出双语 EPUB3，放进 Kindle / Apple Books 离线读",
+          "跳过版权页、致谢等无关注部分，只翻正文章节"
+        ],
+        "designIntent": "作者想让整本书的翻译回到「书」本身：章节、图片、目录结构都保留，而不是把段落一段段粘进聊天窗口。按章节试译加按量计费，把「翻整本很贵」的顾虑压到最低。",
+        "problemSolved": "聊天式 AI 翻译丢排版、丢目录，逐段粘贴又费时；Kalamus 把导入、试译、对照阅读和导出串成一条流水线，没有订阅。",
+        "tags": [
+          "AI 翻译",
+          "电子书",
+          "双语阅读",
+          "EPUB",
+          "iOS 应用"
+        ],
+        "score": 8,
+        "scoreReason": "切口小而完整：保排版、按章试译、逐段对照、EPUB3 导出，都是读原版书时真正会碰到的细节。翻译整本《爱丽丝》约耗 15 点（约 0.15 美元），成本几乎可忽略。",
+        "competitors": [
+          {
+            "name": "沉浸式翻译",
+            "url": "https://immersivetranslate.com/",
+            "comparison": "以浏览器插件为主，网页与 PDF 对照强，但不管 EPUB 的内部排版，也无法导出成书。"
+          },
+          {
+            "name": "Google 翻译文档",
+            "url": "https://translate.google.com/",
+            "comparison": "免费，但会打乱书籍排版，也拿不到逐段对齐的双语 EPUB。"
+          },
+          {
+            "name": "ChatGPT / Claude",
+            "url": "https://chatgpt.com/",
+            "comparison": "逐段贴进去翻最灵活，但长篇书籍不可行，也没有目录和版式概念。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1388941",
+      "name": "Nuko — 浏览器里的动态设计工具，AI 能直接接手",
+      "slug": "nuko",
+      "description": "不用装软件的浏览器动态设计工具：手工调关键帧做动画海报，也可以把 Claude 或 ChatGPT 通过 MCP 接进来，在同一个工程里边聊边改。",
+      "url": "https://nuko.design/",
+      "homepage": "https://nuko.design/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "screenshotUrl": "assets/screenshots/producthunt_com_r_p_1388941_1798603522.png",
+      "tags": [
+        "动态设计",
+        "AI 协作",
+        "浏览器工具",
+        "MCP",
+        "视频导出"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/nuko",
+      "firstSeen": "2026-12-29T06:38:25+00:00",
+      "analysis": {
+        "targetAudience": "要做社媒素材、宣传片和网站动效的设计师与市场人员。",
+        "useCases": [
+          "用现成模板改文案、数字、配色，快速出一条动态海报",
+          "接上 Claude/ChatGPT，让它直接改当前打开的工程：改字、换色、调节奏",
+          "导出 MP4/GIF/PNG/SVG，或粘一行代码把动效嵌进官网做可交互效果",
+          "不想学 AE 这类桌面上手很重的软件也能出片"
+        ],
+        "designIntent": "作者想让「做一个能直接发出去的动效」不必先学一整套笨重的桌面软件，于是做成浏览器里的卡片式工具，并开放 MCP 让 AI 参与同一个工程。",
+        "problemSolved": "专业动效软件学习成本高、协作难；纯生成式工具又只给一个不好改的成品。Nuko 把手工可编辑与 AI 编辑合在一条时间线上，AI 的每一步修改都还能撤销。",
+        "tags": [
+          "动态设计",
+          "AI 协作",
+          "浏览器工具",
+          "MCP",
+          "视频导出"
+        ],
+        "score": 8,
+        "scoreReason": "把 AI 接进真实编辑器而不是生成一段视频，是这一波工具里更务实的路线；浏览器零安装、免费可用、模板与导出齐全，上手门槛低。",
+        "competitors": [
+          {
+            "name": "Canva",
+            "url": "https://www.canva.com/",
+            "comparison": "模板丰富、上手快，但动效与时间线控制远弱于 Nuko，也没有让 Claude/ChatGPT 直接编辑工程的接口。"
+          },
+          {
+            "name": "Adobe After Effects",
+            "url": "https://www.adobe.com/products/aftereffects.html",
+            "comparison": "专业标准，但价格与学习曲线高，且无法在浏览器里运行。"
+          },
+          {
+            "name": "Rive",
+            "url": "https://rive.app/",
+            "comparison": "交互式动效强，偏产品内动画；与 Nuko 的社媒/营销场景重叠但不是同一种工作流。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn_51110923",
+      "name": "Owl Editor — 不替你写，只给你改的 AI 编辑",
+      "slug": "owl-editor",
+      "description": "自己把草稿写完，再点一下 Review：几个 AI 审稿人分别从清晰、结构、影响力等角度给批注，你逐条接受或拒绝。",
+      "url": "https://owleditor.com/",
+      "homepage": "https://owleditor.com/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "screenshotUrl": "assets/screenshots/hn_51110923_1798603532.png",
+      "tags": [
+        "AI 写作",
+        "写作反馈",
+        "编辑校对",
+        "事实核查"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51110923",
+      "firstSeen": "2026-12-29T22:10:22+00:00",
+      "analysis": {
+        "targetAudience": "自己动笔但缺一个编辑视角的写作者：Newsletter 作者、创业者、科研与自由撰稿人。",
+        "useCases": [
+          "写完草稿后拿多个角度的批注再改一遍",
+          "让内置的事实核查找出文中的可疑说法",
+          "把 Google 文档分享给 review@owleditor.com，零注册就拿反馈",
+          "把还不成熟、不好意思给人看的稿子先做一次试读"
+        ],
+        "designIntent": "作者明确不喜欢 AI 替他写，只想要一个会读草稿、会挑毛病的编辑。所以产品刻意不做自动补全和悬浮提示，页面保持干净。",
+        "problemSolved": "多数 AI 写作工具都在往「替你写」上卷，反而让人丢掉自己的声音。Owl Editor 只做审稿、只给能接受能拒绝的批注，解决「想要编辑、不想要代笔」。",
+        "tags": [
+          "AI 写作",
+          "写作反馈",
+          "编辑校对",
+          "事实核查"
+        ],
+        "score": 7,
+        "scoreReason": "定位清晰、逆潮流，「多视角审稿 + 逐条接受」的交互比一次性重写更尊重作者。10 美元/月的定价合理，但实际操作要借道 Google 文档，使用路径稍绕。",
+        "competitors": [
+          {
+            "name": "Grammarly",
+            "url": "https://www.grammarly.com/",
+            "comparison": "语法与风格纠正很强，但只逐句改，不提供多视角的审稿意见。"
+          },
+          {
+            "name": "Notion AI",
+            "url": "https://www.notion.com/product/ai",
+            "comparison": "嵌在文档里，偏重生成与重写，不会像编辑那样给出可讨论的批注。"
+          },
+          {
+            "name": "ChatGPT / Claude",
+            "url": "https://claude.ai/",
+            "comparison": "把稿子贴进去就能要反馈，免费又灵活，但没有结构化的审稿界面和逐条接受流程。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1387313",
+      "name": "ClipStyles — 交给 Claude 一段口播，还你一条成片竖屏",
+      "slug": "clipstyles",
+      "description": "把手持拍的口播片段交给 Claude，它剪掉停顿、加大字字幕、加上镜头运动和音效，渲染成一条可以直接发的竖屏短视频。",
+      "url": "https://clipstyles.com/",
+      "homepage": "https://clipstyles.com/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "screenshotUrl": "assets/screenshots/producthunt_com_r_p_1387313_1798603540.png",
+      "tags": [
+        "AI 视频剪辑",
+        "短视频",
+        "口播",
+        "自动字幕",
+        "本地渲染"
+      ],
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/clipstyles",
+      "firstSeen": "2026-12-28T11:22:24+00:00",
+      "analysis": {
+        "targetAudience": "自己拍、自己剪口播短视频的创作者与营销人员。",
+        "useCases": [
+          "把十分钟口播剪成一条 60 秒竖屏 reels",
+          "从 11 种视觉风格里选一种批量套版出片",
+          "自动剪掉停顿和口吃、让字幕跟着语气对齐",
+          "在自己电脑本地渲染，原始素材不用上传"
+        ],
+        "designIntent": "作者把剪辑规则做成 Claude 能调用的技能（在 Claude Code 里通过 MCP 跑），希望「一段原始口播 → 一条成片」只需要说一句话。",
+        "problemSolved": "短视频剪辑最耗时的不是创意而是粗剪、字幕对齐和套版。ClipStyles 用 AI 把这些重复劳动一次做掉，并且保留本地渲染，素材不出本机。",
+        "tags": [
+          "AI 视频剪辑",
+          "短视频",
+          "口播",
+          "自动字幕",
+          "本地渲染"
+        ],
+        "score": 7,
+        "scoreReason": "把「剪口播」这件苦活端到端做掉，输出是成品而不是一段素材，付费一次买断 19 美元也够便宜。门槛在环境：要装 Claude Code 加支持算力的机器，作者自己说 30 秒成片在 RTX 4060 上约半小时。",
+        "competitors": [
+          {
+            "name": "Opus Clip",
+            "url": "https://www.opus.pro/",
+            "comparison": "把长视频自动切条、配字幕，云端一健出片；ClipStyles 更强调风格化的成片与本地渲染。"
+          },
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com/",
+            "comparison": "以文字编辑视频见长，适合播客与长内容；ClipStyles 更偏竖屏口播的自动化套版。"
+          },
+          {
+            "name": "CapCut",
+            "url": "https://www.capcut.com/",
+            "comparison": "免费剪映能力全面，但要手动剪辑；ClipStyles 想省掉的正是这一步操作。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wikis.ai",
+      "name": "Wikis.ai — 问一次，并排看各家大模型怎么答",
+      "slug": "wikis-ai",
+      "description": "同一个问题同时丢给多个大模型，答案并排铺开；还能顺手做实时联网的深度研究，把来源整理成可核查的报告。",
+      "url": "https://www.wikis.ai/",
+      "homepage": "https://www.wikis.ai/",
+      "type": "website",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "screenshotUrl": "assets/screenshots/wikis_ai_1798603645.png",
+      "tags": [
+        "多模型对比",
+        "AI 搜索",
+        "深度研究",
+        "答案核查"
+      ],
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51113875",
+      "firstSeen": "2026-12-30T03:18:30+00:00",
+      "analysis": {
+        "targetAudience": "需要交叉验证答案的研究者与知识工作者。",
+        "useCases": [
+          "同一个问题看多个模型的回答差异与共识",
+          "做深度调研时看实时来源计数与来源分类",
+          "把模型之间的分歧当成要核查的线索继续追问",
+          "省掉在多个标签页里反复粘贴同一个问题的功夫"
+        ],
+        "designIntent": "作者认为单个模型的流畅回答会把分歧压平，所以把「并排对比」做成第一屏的核心交互，再用 AI Wiki 提供大家共用的讨论基线。",
+        "problemSolved": "核验成本高：单个模型说得再顺也分不清是共识还是幻觉。Wikis.ai 把多模型并排与联网检索放进同一个工作台，让分歧变得可见。",
+        "tags": [
+          "多模型对比",
+          "AI 搜索",
+          "深度研究",
+          "答案核查"
+        ],
+        "score": 6,
+        "scoreReason": "思路清楚（共识给信心、分歧给线索），界面也直白；但 Poe、ChatHub、Perplexity 早已覆盖同类能力，差异化有限。作为浏览器工具零门槛，适合尝鲜。",
+        "competitors": [
+          {
+            "name": "Poe",
+            "url": "https://poe.com/",
+            "comparison": "多模型对话很成熟，可自选模型，但没有以「并排对比为一等公民」的界面。"
+          },
+          {
+            "name": "ChatHub",
+            "url": "https://www.chathub.ai/",
+            "comparison": "同样支持多模型并排，主打插件形态；Wikis.ai 多了 AI Wiki 式的基线内容。"
+          },
+          {
+            "name": "Perplexity",
+            "url": "https://www.perplexity.ai/",
+            "comparison": "联网深研与带引用回答是强项，但不提供多模型的并排对照。"
+          }
+        ]
+      }
+    }
+  ]
+}
