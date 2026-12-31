@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T04:09:26.210850+00:00",
+ "productCount": 5,
+ "products": [
+  {
+   "id": "producthunt.com/r/p/1387118",
+   "name": "Jife — 给日本电视直播加英文字幕的 Google TV 应用",
+   "slug": "jife",
+   "description": "装在 Google TV / Android TV 上的实时字幕应用：监听正在播的日本电视声音，几秒延迟后在画面上叠出英文字幕，还能同时显示日文原句。",
+   "url": "https://jife.com/",
+   "homepage": "https://jife.com/",
+   "type": "app",
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/jife",
+   "firstSeen": "2026-12-28T01:30:53-08:00",
+   "tags": [
+    "实时翻译",
+    "字幕",
+    "日语",
+    "Google TV",
+    "语音识别"
+   ],
+   "analysis": {
+    "targetAudience": "在海外或日本用 Google TV 看日本电视的观众、日语学习者，以及家里只有部分人懂日语的混语家庭。",
+    "useCases": [
+     "用 Google TV 看日本新闻直播时实时出英文字幕",
+     "追综艺、相扑等原本没有任何字幕的直播节目",
+     "日语学习者同时开日文原句 + 英文译文对照着看",
+     "和家人一起看日本电视，谁都不用等事后翻译稿"
+    ],
+    "designIntent": "直播没法暂停等翻译，作者干脆把语音识别和机器翻译压到电视画面最上层，让你继续用原来的 App 看节目。Jife 不提供频道也不提供片源，只补「听懂」这一层。",
+    "problemSolved": "日本电视台的直播基本只有日语字幕，几乎没有英文字幕，非日语观众只能等事后的翻译摘要。Jife 在节目播出的当下把话翻出来，把「等翻译」变成「跟着看」。",
+    "tags": [
+     "实时翻译",
+     "字幕",
+     "日语",
+     "Google TV",
+     "语音识别"
+    ],
+    "score": 9,
+    "scoreReason": "切口极具体、痛点真实：直播字幕目前几乎无解，而它已经从免费试看走到 Google Play 订阅收费。难点也都交代得很实——只支持能听见声音的 App，Netflix 等会拦，用户在装之前就知道边界在哪。",
+    "competitors": [
+     {
+      "name": "NHK WORLD-JAPAN",
+      "url": "https://www3.nhk.or.jp/nhkworld/",
+      "comparison": "官方英语频道，但是独立节目，不会给你正在看的日本节目加字幕。"
+     },
+     {
+      "name": "Google 实时转写",
+      "url": "https://www.android.com/accessibility/live-transcribe/",
+      "comparison": "手机端的实时转写，面向面对面沟通，不翻译也不叠加在电视画面上。"
+     },
+     {
+      "name": "Otter.ai",
+      "url": "https://otter.ai/",
+      "comparison": "会议场景的实时转写与纪要，不做电视直播的即时字幕叠加。"
+     }
+    ]
+   },
+   "screenshotUrl": "assets/screenshots/producthunt_com_r_p_1387118_1798689933.png",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "appStoreScreenshots": []
+  },
+  {
+   "id": "producthunt.com/r/p/1389271",
+   "name": "Ideogram Canvas — 把文生图、视频、3D 串成可复用工作流的无限画布",
+   "slug": "ideogram-canvas",
+   "description": "Ideogram 应用内的节点式画布：把提示词、图片、工具摆在一块板子上连成流程，一步的产出喂给下一步，换个输入就能整条重跑。",
+   "url": "https://ideogram.ai/tools/canvas/",
+   "homepage": "https://ideogram.ai/tools/canvas/",
+   "type": "website",
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/ideogram",
+   "firstSeen": "2026-12-29T01:56:25-08:00",
+   "tags": [
+    "AI 创作",
+    "节点工作流",
+    "图像生成",
+    "视频生成",
+    "创意协作"
+   ],
+   "analysis": {
+    "targetAudience": "做广告、电商、社媒素材的创意与市场团队，以及需要批量出图的小品牌主和独立设计师。",
+    "useCases": [
+     "一张图串成「出图 → 放大 → 上模特 → 改四版 → 做成视频」的流水线",
+     "四种服装 × 三种语言 × 三种尺寸，一次跑出 36 条广告素材",
+     "只换掉某一步的输入或提示词，其余步骤照旧重跑不浪费额度",
+     "在团队工作区里共享一块画布，让同事直接改某一步再出结果"
+    ],
+    "designIntent": "创意工作真正的浪费是在各个生成服务之间来回搬文件、复制提示词。Canvas 把图像、视频、3D 和语言模型都摆上同一块板子，让每一步的输入输出关系可见，换个输入就能复用整套流程。",
+    "problemSolved": "提示词式生成不留过程，改一个细节就得整条重来、额度也白花。Canvas 保留可见的节点链路，支持「只跑到这一步」和「从这步往后跑」，还事前给出花费估算。",
+    "tags": [
+     "AI 创作",
+     "节点工作流",
+     "图像生成",
+     "视频生成",
+     "创意协作"
+    ],
+    "score": 8,
+    "scoreReason": "把 ComfyUI 式的节点工作流做进了大众创作工具，混用多家模型、支持部分重跑与批量组合，对做素材的团队是实打实的效率提升。扣分点在按步计费的额度压力，且共享画布得升级团队工作区。",
+    "competitors": [
+     {
+      "name": "ComfyUI",
+      "url": "https://www.comfy.org/",
+      "comparison": "节点工作流的鼻祖，自由度高但要自己装环境和选模型；Canvas 开箱即用、模型一站配好。"
+     },
+     {
+      "name": "Weavy",
+      "url": "https://weavy.ai/",
+      "comparison": "同样是节点式 AI 画布，偏专业创作；Canvas 胜在和 Ideogram 现有出图能力与团队空间打通。"
+     },
+     {
+      "name": "Krea",
+      "url": "https://www.krea.ai/",
+      "comparison": "实时生成与视频工具很强，但流程更偏单点交互，缺少可保存复用的节点链路。"
+     }
+    ]
+   },
+   "screenshotUrl": "assets/screenshots/producthunt_com_r_p_1389271_1798689941.png",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "appStoreScreenshots": []
+  },
+  {
+   "id": "v2ex.com/t/1268781",
+   "name": "Korgino — 原生 Mac 的会议双语字幕与跨语言翻译工作台",
+   "slug": "korgino",
+   "description": "纯 Swift 写的 macOS 翻译工作台：同时抓系统声音与麦克风出会议双语字幕、Fn 语音输入、连按三下空格就地将选中文本翻译，还能在发出前本地自动脱敏。",
+   "url": "https://korgino.sliiu.app",
+   "homepage": "https://korgino.sliiu.app",
+   "type": "app",
+   "sourceChannels": [
+    "v2ex"
+   ],
+   "sourceUrl": "https://www.v2ex.com/t/1268781",
+   "firstSeen": "2026-12-30T06:46:21+00:00",
+   "tags": [
+    "翻译工作台",
+    "实时字幕",
+    "语音输入",
+    "macOS",
+    "隐私"
+   ],
+   "analysis": {
+    "targetAudience": "跨语言开会、看外语视频或用外文材料办公的 Mac 用户，也包括听障人群这类对字幕有刚需的人。",
+    "useCases": [
+     "在线会议同时抓系统声音和麦克风，出双语实时字幕与 AI 纪要",
+     "按住 Fn 说话直接转写成文字，省掉切换输入法的动作",
+     "连按三下空格就把选中的外文就地翻成中文",
+     "把要发出去的内容先在本地脱敏，再交给云端翻译模型"
+    ],
+    "designIntent": "作者自己从沉浸式翻译换过来，想要一个不靠浏览器、原生在系统里的跨语言工作台：字幕、语音输入、划词、文档与截图翻译都收进一个窗口，并且默认不传遥测。",
+    "problemSolved": "浏览器插件只能在网页里翻译，会议里听不太懂的话和随口要写的外文都没法就地解决。Korgino 直接挂到系统音频与输入层，把会议字幕、语音输入和划词翻译做成同一个动作。",
+    "tags": [
+     "翻译工作台",
+     "实时字幕",
+     "语音输入",
+     "macOS",
+     "隐私"
+    ],
+    "score": 8,
+    "scoreReason": "完成度比一般工具高：纯原生、支持 40+ 服务与本地 Ollama、自带脱敏、还能处理会议双路音源。自述隐私优先且无遥测，定位清楚；扣分是因为同类划词翻译竞争激烈，且目前只能直接下载公证包、未上 Mac App Store。",
+    "competitors": [
+     {
+      "name": "沉浸式翻译",
+      "url": "https://immersivetranslate.com/",
+      "comparison": "网页与文档对照翻译做得极好，但依赖浏览器，管不到会议音频和系统级语音输入。"
+     },
+     {
+      "name": "Bob",
+      "url": "https://bobtranslate.com/",
+      "comparison": "Mac 上的划词翻译老牌工具，长于文本与截图翻译，缺少会议实时双语字幕与 AI 纪要。"
+     },
+     {
+      "name": "Otter.ai",
+      "url": "https://otter.ai/",
+      "comparison": "会议转写与纪要是强项，但以英语会议为主，没有系统级划词翻译和语音输入。"
+     }
+    ]
+   },
+   "screenshotUrl": "assets/screenshots/v2ex_com_t_1268781_1798689949.png",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "appStoreScreenshots": []
+  },
+  {
+   "id": "producthunt.com/r/p/1388924",
+   "name": "YapShelf — 把散在各家 AI 里的对话做成本地第二大脑",
+   "slug": "yapshelf",
+   "description": "免费开源的 Chrome 扩展：把 ChatGPT、Claude、Gemini 等七家 AI 的对话存在自己电脑上，自动把相关的对话连成图谱，还能通过 MCP 让其他 AI 应用来读。",
+   "url": "https://yapshelf.pranaybathini.com",
+   "homepage": "https://yapshelf.pranaybathini.com",
+   "type": "website",
+   "sourceChannels": [
+    "producthunt"
+   ],
+   "sourceUrl": "https://www.producthunt.com/products/yapshelf",
+   "firstSeen": "2026-12-28T22:23:27-08:00",
+   "tags": [
+    "AI 对话管理",
+    "第二大脑",
+    "本地优先",
+    "语义检索",
+    "MCP"
+   ],
+   "analysis": {
+    "targetAudience": "同时在用多款 AI 助手、经常要把上下文重新讲一遍的重度用户与研究者。",
+    "useCases": [
+     "一键保存当前对话，或直接导入 ChatGPT / Claude 的整包导出文件",
+     "按关键词或语义搜遍所有历史对话，找回当时那个结论",
+     "看同一主题的对话自动聚成一簇，理清一条项目线的来龙去脉",
+     "通过本地 MCP 连接器把过去的对话变成 Claude、Cursor 可查的记忆"
+    ],
+    "designIntent": "每天和 AI 讨论完的结论都沉在各自的长历史列表里，换个应用就得重新解释一遍。YapShelf 把对话当成自己的资产存在本地，顺手把相关对话连起来，再开放给任何 AI 应用读取。",
+    "problemSolved": "上下文锁在单一产品的历史记录里，跨应用无法复用。YapShelf 用一个本地库 + 图谱 + MCP 接口，把「上次我们怎么决定的」变成可以随时检索、甚至直接喂给新模型的东西。",
+    "tags": [
+     "AI 对话管理",
+     "第二大脑",
+     "本地优先",
+     "语义检索",
+     "MCP"
+    ],
+    "score": 8,
+    "scoreReason": "直击多模型用户的真实痛点，方案克制：数据全在本地、无需账号、开源可验证，MCP 出口又让价值可以外溢。扣分是还在 0.1.0 早期版本，且扩展的 Chrome 数据在卸载时会被清掉，依赖用户手动选备份文件夹。",
+    "competitors": [
+     {
+      "name": "NotebookLM",
+      "url": "https://notebooklm.google.com/",
+      "comparison": "能基于资料做问答，但资料要手动上传，数据存在 Google 而不是本地。"
+     },
+     {
+      "name": "Mem",
+      "url": "https://get.mem.ai/",
+      "comparison": "自动抓取做个人知识库的定位相近，但闭源且以云端为主，不处理各家聊天记录本身。"
+     },
+     {
+      "name": "ChatGPT 项目与记忆",
+      "url": "https://chatgpt.com/",
+      "comparison": "只覆盖自己家的历史，记忆不透明也搬不走，跨模型无从谈起。"
+     }
+    ]
+   },
+   "screenshotUrl": "assets/screenshots/producthunt_com_r_p_1388924_1798689957.png",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "appStoreScreenshots": []
+  },
+  {
+   "id": "flicktoy.com",
+   "name": "FlickToy — 上下滑着玩的 AI 小游戏信息流",
+   "slug": "flicktoy",
+   "description": "像刷短视频一样上下滑动就能试玩的 AI 生成小游戏流，点一下就能在别人的作品上改款二创并分享。",
+   "url": "https://flicktoy.com",
+   "homepage": "https://flicktoy.com",
+   "type": "website",
+   "sourceChannels": [
+    "hackernews"
+   ],
+   "sourceUrl": "https://news.ycombinator.com/item?id=51124856",
+   "firstSeen": "2026-12-30T21:44:04+00:00",
+   "tags": [
+    "AI 小游戏",
+    "信息流",
+    "二创",
+    "浏览器游戏",
+    "UGC"
+   ],
+   "analysis": {
+    "targetAudience": "碎片时间想随便玩两把的休闲玩家，以及好奇 AI 能做出什么玩具的人。",
+    "useCases": [
+     "通勤或等餐时像刷短视频一样连玩二十几个小游戏",
+     "玩到一个有意思的点一下，改改就生成自己的版本",
+     "把改出来的版本甩给朋友，让对方接着改",
+     "顺着二创谱系看出一个小游戏是怎么被一步步玩变形的"
+    ],
+    "designIntent": "作者把短视频的上下滑手势搬到小游戏上：不需要下载、不需要跳转列表页，刷到即玩；再配上一键改款，让每个玩过的人都能变成作者。",
+    "problemSolved": "网页小游戏平台仍以「选游戏 → 进页 → 加载」为主，发现和尝试门槛高。FlickToy 用信息流把「试玩」成本压到一次滑动，并用二创链路让内容自己繁殖。",
+    "tags": [
+     "AI 小游戏",
+     "信息流",
+     "二创",
+     "浏览器游戏",
+     "UGC"
+    ],
+    "score": 7,
+    "scoreReason": "玩法形态聪明，是 AI 生成内容里少见的「即刷即玩 + 一键二创」闭环；但目前规模很小，示例游戏多是点击打碎的浅玩法，缺少让人连玩的深度与留存机制。",
+    "competitors": [
+     {
+      "name": "Poki",
+      "url": "https://poki.com/",
+      "comparison": "网页小游戏聚合的流量大户，品类丰富，但没有 AI 生成与一键二创的链路。"
+     },
+     {
+      "name": "itch.io",
+      "url": "https://itch.io/",
+      "comparison": "独立游戏与实验作品的聚集地，偏下载与页面浏览，缺少刷不动的信息流体验。"
+     },
+     {
+      "name": "CrazyGames",
+      "url": "https://www.crazygames.com/",
+      "comparison": "浏览器游戏平台，发现方式以榜单和分类为主，内容全部由人工开发而非生成。"
+     }
+    ]
+   },
+   "screenshotUrl": "assets/screenshots/flicktoy_com_1798690128.png",
+   "appStoreName": null,
+   "appStoreUrl": null,
+   "appStoreScreenshots": []
+  }
+ ]
+}
