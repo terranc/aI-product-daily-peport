@@ -1,0 +1,322 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T04:11:22.450793+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "producthunt.com/r/p/1393047",
+      "name": "Unsloth Creative Studio — 本地跑的免费开源图像/视频/音频创作台",
+      "slug": "unsloth-creative-studio",
+      "description": "免费开源的桌面创作软件：在自己的电脑上生成与编辑图片、视频、音频——文生图、圈选区一句话改图、图片变视频、配音与声音克隆、写歌、分轨、去背景、转录都在一起，本地模型全程不上传素材。",
+      "url": "https://www.unsloth.ai/creative",
+      "homepage": "https://www.unsloth.ai/creative",
+      "type": "app",
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/unsloth",
+      "firstSeen": "2026-12-31T04:02:02+00:00",
+      "tags": [
+        "本地AI",
+        "图像生成",
+        "视频生成",
+        "音频创作",
+        "开源"
+      ],
+      "analysis": {
+        "targetAudience": "不想把素材传到云端、又希望一站式生成图片/视频/音频的创作者和小团队，以及没接触过 ComfyUI 的普通人。",
+        "useCases": [
+          "在一张图上圈出区域，用一句话改掉画面里的东西",
+          "把静态照片变成带音效的短视频，或让上一段视频接着往下长",
+          "用十秒录音克隆声音，做播客、旁白，或给整本电子书每个角色配不同声音",
+          "输入几句描述生成一首带歌词的歌，并把成品拆成主唱、鼓、贝斯分轨",
+          "只用 CPU 跑 Kokoro 等小模型做配音与转录，断网也能出活"
+        ],
+        "designIntent": "把散落在命令行和各种工作流里的开源生成模型收进一个桌面应用，让不懂技术的人也能在本地出图、出片、出声音；本地优先意味着提示词、照片和录音默认不离开设备。",
+        "problemSolved": "开源生成模型能力已经够用，但要装环境、拼节点，普通人用不起来；云端服务又得上传隐私素材并按次收费。Creative Studio 把模型、界面和一键安装打包成 Mac/Windows/Linux 客户端，还给开发者留了 OpenAI 兼容接口。",
+        "tags": [
+          "本地AI",
+          "图像生成",
+          "视频生成",
+          "音频创作",
+          "开源"
+        ],
+        "score": 8,
+        "scoreReason": "定位清楚：完全免费开源、本地运行，一个应用覆盖图像、视频、音频三类生成，还支持用自己的素材训模型。扣分在对硬件要求不低、首次下载模型包体积大，桌面端稳定性与生态也要时间验证。",
+        "competitors": [
+          {
+            "name": "ComfyUI",
+            "url": "https://www.comfy.org/",
+            "comparison": "节点式工作流与社区生态更强，但需要自己搭流程，面向进阶用户，不是开箱即用的消费级界面。"
+          },
+          {
+            "name": "Draw Things",
+            "url": "https://drawthings.ai/",
+            "comparison": "Mac/iOS 上成熟的本地出图 App，但只管图片，没有视频与音频能力。"
+          },
+          {
+            "name": "Pinokio",
+            "url": "https://pinokio.computer/",
+            "comparison": "一键安装各种本地 AI 应用的启动器，本身不是统一创作界面，装完还得各用各的。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1393047_1798776398.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": []
+    },
+    {
+      "id": "producthunt.com/r/p/1384029",
+      "name": "Notion Custom Blocks — 对 Notion AI 说一句话，造出能读写数据的工具",
+      "slug": "notion-custom-blocks",
+      "description": "Notion 的新功能（Beta）：用自然语言描述需求，Notion AI 就生成能直接读写工作区数据库的看板、图表、表单和小工具，作为块、数据库视图或整页嵌进 Notion，遵守原有权限。",
+      "url": "https://www.notion.com/help/custom-blocks",
+      "homepage": "https://www.notion.com/help/custom-blocks",
+      "type": "saas",
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/notion",
+      "firstSeen": "2026-12-26T15:50:13+00:00",
+      "tags": [
+        "Notion",
+        "AI 生成应用",
+        "无代码",
+        "数据看板",
+        "工作流"
+      ],
+      "analysis": {
+        "targetAudience": "已经在 Notion 里管项目和数据的团队，尤其是想做看板、表单却不愿写代码的运营、项目经理和团队管理员。",
+        "useCases": [
+          "对着团队花名册描述一句，生成一张能把队员拖来拖去的阵容/值班看板",
+          "给项目库做一个比内置图表更好看的进度仪表盘，数据实时更新",
+          "做一张续约报价计算器，同事改人数价格就自动变",
+          "把复盘白板、办公室座位图这类小工具做成页面里的块",
+          "交给 Claude Code、Codex 等编码 agent 构建更复杂的块并发布到工作区"
+        ],
+        "designIntent": "Notion 发现用户常在「差一点就能用」的地方卡住（特殊图表、流程表单），只能导出数据去别家工具，于是让 AI 直接生成跑在沙箱里的代码块，并沿用原有权限模型。",
+        "problemSolved": "过去要定制仪表盘或表单，得把数据导到外部工具或找人做集成；现在描述需求就能得到与实时数据联通、且只看见自己有权看的数据的界面，数据不用搬走。",
+        "tags": [
+          "Notion",
+          "AI 生成应用",
+          "无代码",
+          "数据看板",
+          "工作流"
+        ],
+        "score": 8,
+        "scoreReason": "切中 Notion 用户长期「差一点够不着」的痛点，AI 生成 + 实时双向读写 + 继承权限的组合很扎实。目前仅限 Business/Enterprise 计划的 beta，有 Workers 额度与信任成本，个人和小团队暂时用不上。",
+        "competitors": [
+          {
+            "name": "Airtable",
+            "url": "https://www.airtable.com/",
+            "comparison": "自带 AI 应用搭建能力与更强的数据结构，但搭建和使用都留在 Airtable 里。"
+          },
+          {
+            "name": "Coda",
+            "url": "https://coda.io/",
+            "comparison": "以 AI 生成公式与自动化为卖点，应用式文档能力强，但生态与 Notion 用户群基本不重叠。"
+          },
+          {
+            "name": "Retool",
+            "url": "https://retool.com/",
+            "comparison": "面向开发者的内部工具平台，能力更强但需要连数据库和写代码，不是给普通员工的。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1384029_1798776407.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": []
+    },
+    {
+      "id": "v2ex.com/t/1269186",
+      "name": "KiwiDoc — 100% 本地离线的 PDF 工具箱，带本地 AI OCR",
+      "slug": "kiwidoc",
+      "description": "用 Tauri 2 + Rust 写的跨平台 PDF 工具箱：24 项高频功能（压缩、合并、转 Office、脱敏、签章、对比、转 Markdown 等）全在本机完成，另有本地 ONNX AI 做 50+ 语种 OCR、扫描件增强与表格提取，¥9.9 一次买断。",
+      "url": "https://www.kiwidoc.app/",
+      "homepage": "https://www.kiwidoc.app/",
+      "type": "app",
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1269186",
+      "firstSeen": "2026-12-31T16:26:09+00:00",
+      "tags": [
+        "PDF",
+        "本地离线",
+        "OCR",
+        "隐私",
+        "一次买断"
+      ],
+      "analysis": {
+        "targetAudience": "经常处理合同、发票、标书和证件扫描件、又不放心把文件传上云的个人和小团队。",
+        "useCases": [
+          "把扫描件做成可全文搜索的双层 PDF，OCR 全程在本机跑",
+          "给合同做不可逆脱敏，把身份证号、手机号彻底抹掉再外发",
+          "PDF 或图片一键转 Word/Excel/PPT，批量合并、拆分、压缩",
+          "对比两版合同找出改动、加电子签章、清除文档元数据",
+          "让 Claude Code / Codex 通过内置 MCP 调用这些工具批量处理文件夹"
+        ],
+        "designIntent": "作者受不了在线 PDF 工具「先上传原件再给你脱敏」的别扭，也嫌传统客户端又重又贵，于是把 24 个常用工具收进一个清爽的桌面软件，并让本地 AI 能力离线可用、不按页收费。",
+        "problemSolved": "隐私敏感的文档不敢上传、订阅制软件年年收费、OCR 按页计费。KiwiDoc 把处理和识别都留在本机硬盘，断网也能跑 OCR，用一次性买断替代订阅。",
+        "tags": [
+          "PDF",
+          "本地离线",
+          "OCR",
+          "隐私",
+          "一次买断"
+        ],
+        "score": 7,
+        "scoreReason": "细分切口选得准：离线 + 买断 + 本地 AI OCR，卖点正对 Acrobat 与在线工具的两个软肋。功能列表很长但单项深度未知，¥9.9 买断能否持续维护、Mac/Windows/Linux 三端体验是否一致都待验证。",
+        "competitors": [
+          {
+            "name": "Adobe Acrobat",
+            "url": "https://www.adobe.com/acrobat.html",
+            "comparison": "功能最全的行业标准，但订阅制，且不少 AI 能力依赖云端。"
+          },
+          {
+            "name": "Stirling PDF",
+            "url": "https://www.stirlingpdf.com/",
+            "comparison": "开源自托管 PDF 工具箱，免订阅但要自己部署服务，没有桌面端本地 AI OCR。"
+          },
+          {
+            "name": "UPDF",
+            "url": "https://www.updf.com/",
+            "comparison": "便宜的一次买断/订阅替代品，但 AI 功能按额度走云端，离线不可用。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1269186_1798776439.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": []
+    },
+    {
+      "id": "autoeditor.app",
+      "name": "AutoEditor — 用一句话剪视频的 AI「留存」剪辑器",
+      "slug": "autoeditor",
+      "description": "面向创作者和短视频团队的 AI 视频剪辑器：把原始素材丢进去，说一句想要什么，它自动剪掉空白、找出钩子并按观看留存来控节奏，先给一版可预览的成片，再把手动时间线交回给你。",
+      "url": "https://www.autoeditor.app/",
+      "homepage": "https://www.autoeditor.app/",
+      "type": "saas",
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51141164",
+      "firstSeen": "2027-01-01T01:06:33+00:00",
+      "tags": [
+        "AI剪辑",
+        "短视频",
+        "提升留存",
+        "内容创作",
+        "SaaS"
+      ],
+      "analysis": {
+        "targetAudience": "每周要出多条视频却不想在剪辑台里泡几小时的个人创作者和小型营销团队。",
+        "useCases": [
+          "把直播录像或长访谈丢进去，自动删空白、找出能当开头的钩子",
+          "先看 AI 给出的留存优化版剪辑，再决定要不要动手改",
+          "同一批素材按不同平台的节奏批量出多条短视频",
+          "用自然语言描述风格让 AI 改，而不是逐帧拖时间线",
+          "通过 MCP 或 API 接进自己的内容工作流做批量剪辑"
+        ],
+        "designIntent": "作者认为现有 AI 剪辑工具擅长拼花哨片段却不懂长内容和节奏，于是把「观众为什么看下去」当成剪辑目标，让模型按留存信号剪片，同时保留可还原的时间线交回创作者。",
+        "problemSolved": "长视频剪辑最费时间的是删空白、找钩子和控节奏，靠人做要几个小时而且很难客观判断会不会掉观众。AutoEditor 把这一层交给模型，用先出成片的方式压低试错成本。",
+        "tags": [
+          "AI剪辑",
+          "短视频",
+          "提升留存",
+          "内容创作",
+          "SaaS"
+        ],
+        "score": 7,
+        "scoreReason": "找到「留存优化」这个比自动字幕更痛也更能量化的切入点，先出预览再交回时间线的做法也尊重创作者。但 AI 剪辑赛道人满为患，留存提升能否稳定复现缺少公开样片，$15/月起的定价对个人创作者偏贵。",
+        "competitors": [
+          {
+            "name": "Descript",
+            "url": "https://www.descript.com/",
+            "comparison": "以「像改文档一样剪视频」著称，适合口播与播客，但没有专门围绕留存节奏做剪辑。"
+          },
+          {
+            "name": "OpusClip",
+            "url": "https://www.opus.pro/",
+            "comparison": "长视频切短视频的头部工具，偏重切条与抓钩子，不做整条片子的留存剪辑。"
+          },
+          {
+            "name": "Vizard",
+            "url": "https://vizard.ai/",
+            "comparison": "同类长转短自动剪辑，模板化输出为主，缺少时间线级别的节奏控制。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/autoeditor.app_1798776449.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": []
+    },
+    {
+      "id": "v2ex.com/t/1269202",
+      "name": "Find Music By Sound — 用片段、哼唱或半句歌词在浏览器里找歌",
+      "slug": "find-music-by-sound",
+      "description": "打开浏览器就能用的 AI 听歌识曲工具箱：上传音频/视频片段、对着麦克风哼 10 秒副歌、或只记得半句歌词都能被匹配出来，还附带 BPM 与调性检测、本地不上传的视频转 MP3。",
+      "url": "https://findmusicbysound.com/",
+      "homepage": "https://findmusicbysound.com/",
+      "type": "website",
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1269202",
+      "firstSeen": "2027-01-01T01:27:30+00:00",
+      "tags": [
+        "听歌识曲",
+        "哼唱找歌",
+        "浏览器工具",
+        "音频工具",
+        "AI 搜索"
+      ],
+      "analysis": {
+        "targetAudience": "在短视频里听到抓耳 BGM 却只记得半句歌词、或脑子里卡着一段副歌旋律的人，以及想扒 BPM/调性的音乐爱好者。",
+        "useCases": [
+          "刷短视频、看剧时听到 BGM，录 10 秒或上传片段直接找歌",
+          "只记得副歌旋律，对着麦克风哼 10-15 秒让它匹配",
+          "只记得模糊的一句歌词，用文字描述让模型推理出歌名",
+          "把视频拖进浏览器本地转成 MP3，文件不上传服务器",
+          "测一首歌的 BPM 与调性，为翻唱或打碟做准备"
+        ],
+        "designIntent": "作者发现传统识曲在有旁白、变速变调或只能哼唱时经常翻车，于是把声学指纹、哼唱旋律匹配和大模型推理拼在一起，做一个打开浏览器就能用、不用装 App 的识曲台。",
+        "problemSolved": "识曲 App 主要解决「干净原曲」的识别，遇到混着旁白的短视频、变调片段或记不清的歌词就没办法。它把几条互补的技术路线组合起来覆盖这些模糊记忆场景，并给出未命中不扣费的透明计价。",
+        "tags": [
+          "听歌识曲",
+          "哼唱找歌",
+          "浏览器工具",
+          "音频工具",
+          "AI 搜索"
+        ],
+        "score": 6,
+        "scoreReason": "片段/哼唱/歌词/描述四条路一起上，确实补到了 Shazam 的盲区，浏览器即用、未命中不扣费的计价也讨喜。但找歌准确度没有公开命中率数据，$1.99/10 次的定价对高频使用偏贵，单点工具也容易被大厂顺手做掉。",
+        "competitors": [
+          {
+            "name": "Shazam",
+            "url": "https://www.shazam.com/",
+            "comparison": "识曲准确率最高且免费，但只认干净音频，不支持哼唱和模糊歌词检索。"
+          },
+          {
+            "name": "SoundHound",
+            "url": "https://www.soundhound.com/",
+            "comparison": "支持哼唱识曲，但绑定在移动 App 里，网页端与视频找歌能力弱。"
+          },
+          {
+            "name": "AHA Music",
+            "url": "https://www.aha-music.com/",
+            "comparison": "浏览器插件识别网页里正在播的音乐，无法处理上传片段和歌词检索。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1269202_1798776638.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": []
+    }
+  ]
+}
