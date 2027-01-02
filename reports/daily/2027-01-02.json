@@ -1,0 +1,362 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T04:18:40.198839+00:00",
+  "productCount": 5,
+  "products": [
+    {
+      "id": "v2ex.com/t/1269358",
+      "name": "Tiiii 钛字幕：把外语实时变成字幕，生词直接标在词上方",
+      "slug": "tiiii",
+      "description": "在 iPhone、iPad 和 Mac 上运行的实时字幕翻译 App：把正在播放或当面说的外语变成双语字幕，并按你的词汇量（四级/六级/雅思/GRE 等）把生词的中文释义标在词上方；识别和翻译都在本机完成，声音不上传。",
+      "url": "https://catfolio.app/tiiii",
+      "homepage": "https://catfolio.app/tiiii",
+      "type": "app",
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1269358",
+      "firstSeen": "2027-01-01T23:16:55+00:00",
+      "tags": [
+        "实时翻译",
+        "字幕",
+        "语言学习",
+        "本地AI",
+        "隐私"
+      ],
+      "analysis": {
+        "targetAudience": "看外语视频、开跨国会议、听外文播客的人，以及想顺带背单词的英语学习者；对隐私敏感、不想把声音传上云的用户。",
+        "useCases": [
+          "看 YouTube、播客或网课时看双语字幕，生词的中文释义直接标在词上方",
+          "开会时实时翻译，用不同颜色区分说话人，并把整场留下文稿",
+          "面对面和外国人交谈，用麦克风把话变成字幕",
+          "在 iPhone 上给别的 App 播放的视频配字幕，画中画小窗继续显示",
+          "把原文、译文和生词一键导出成网页或 Markdown 复习"
+        ],
+        "designIntent": "作者想解决「看中文字幕就只顾读中文、看英文字幕又得停下来查词」的割裂感，于是把不认识的词的释义直接放在词的上方，让眼睛不用离开字幕。产品坚持本地优先：识别、翻译、标注都在设备上跑，录音不离开设备，也不用注册账号。",
+        "problemSolved": "常见字幕工具要么只能听系统音频、要么要把音频传上云端，而且不区分你会不会这个词。Tiiii 按词汇量只标注「你可能会不认识的高频词」，并允许在 Apple、Nemotron、Qwen3-ASR 等识别模型间切换，装上语言包后离线也能用。",
+        "tags": [
+          "实时翻译",
+          "字幕",
+          "语言学习",
+          "本地AI",
+          "隐私"
+        ],
+        "score": 9,
+        "scoreReason": "场景非常具体（看视频/开会时学外语），按词汇量分级标注生词是同类里少见的设计；全程端侧识别翻译、无账号不上传，隐私承诺干净；支持 14 种原文语言和 16 种译文语言。扣分在暂未上架中国大陆 App Store，且需要 macOS 26 / iOS 26 以上系统。",
+        "competitors": [
+          {
+            "name": "Apple 实时字幕",
+            "url": "https://www.apple.com/accessibility/live-captions/",
+            "comparison": "系统自带，免费，但不做翻译、不标注生词，也没有按说话人分色的文稿结构。"
+          },
+          {
+            "name": "Notta",
+            "url": "https://www.notta.ai/",
+            "comparison": "主打会议转写和翻译，走云服务，缺少按词汇量标注生词的学习设计。"
+          },
+          {
+            "name": "沉浸式翻译",
+            "url": "https://immersivetranslate.com/",
+            "comparison": "浏览器插件，只翻网页、PDF 等文字，不处理正在播放的声音和面对面说话。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1269358_1798862671.png",
+      "appStoreName": "Tiiii 钛字幕",
+      "appStoreUrl": "https://apps.apple.com/hk/app/tiiii-%E9%88%A6%E5%AD%97%E5%B9%95/id6834640136",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/8e/9a/378e9a0e-0489-5f01-ed3d-6b1a145c0ecf/Cat01-CN.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/6e/f9/ae6ef912-9223-7cf6-3927-e725d55620d4/Cat01-CN-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/07/b6/0c07b6a1-df2c-1a26-a341-2256928455a1/Cat01-CN-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/6d/80/ca6d8043-0e23-78c2-f699-f2ee9e2b93ed/Cat01-CN-2.png/320x480bb.jpg"
+      ],
+      "lastFeaturedDate": "2027-01-02",
+      "cooldownExpiresAt": "2027-01-16T04:18:40.198839+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "writermode.io",
+      "name": "Writer Mode：为长写作准备的安静写作台，AI 只在你要时才出场",
+      "slug": "writer-mode",
+      "description": "浏览器里的写作与研究空间：专注的单栏编辑器、文献阅读与高亮批注、自动生成 APA/MLA/Harvard 引用；AI 补全与改写默认关闭，开启后只根据你给的文档和资料回应，每条建议都要你确认才会写进正文。",
+      "url": "https://writermode.io/",
+      "homepage": "https://writermode.io/",
+      "type": "website",
+      "sourceChannels": [
+        "hackernews"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51152762",
+      "firstSeen": "2027-01-01T21:59:09+00:00",
+      "tags": [
+        "写作",
+        "AI 写作助手",
+        "学术研究",
+        "引用管理",
+        "无障碍"
+      ],
+      "analysis": {
+        "targetAudience": "要写学位论文、长篇报告的学生和研究人员，以及需要长时间写作、又嫌聊天机器人太吵的写作者；有阅读障碍或对可访问性有要求的用户。",
+        "useCases": [
+          "在同一个窗口里写作，右侧开 AI 助手问「我选的资料怎么说」，回答带出处标签可点开核对",
+          "把 PDF 资料放在正文旁高亮批注，再一键插入规范引用和 APA/MLA/Harvard 参考文献表",
+          "选中一段让它改得更精简或换语气，先预览满意再替换，原文不会被自动改掉",
+          "按 OpenDyslexic、Atkinson Hyperlegible 字体与高对比主题、行距来定制阅读环境",
+          "按项目组织整篇作品（论文、小说），可以接自己的 OpenRouter 账号来控制 AI 用量"
+        ],
+        "designIntent": "作者不满意通用聊天机器人把答案变成一串会滚走的对话，写作时来回复制粘贴很打断思路，于是把 AI 直接放进编辑器里——它只读你正在写的这一段和指定的资料。",
+        "problemSolved": "既想用 AI 帮忙写作、又不想让 AI 偷偷改原文的人，得到一个「建议先预览、接受才生效」的流程；研究阅读、引用格式和写作也合在一个界面里，不用在几个软件之间切换。",
+        "tags": [
+          "写作",
+          "AI 写作助手",
+          "学术研究",
+          "引用管理",
+          "无障碍"
+        ],
+        "score": 8,
+        "scoreReason": "把 AI 做成可控、可关闭的助手而不是聊天框，设计克制；研究资料、引用、无障碍三块拼得完整。扣分在是网页版、没有原生移动端，AI 按 credit 计费（首次 500）且 $99 买断价对网页应用偏高，功能更多是「好用的编辑器」而非独特技术。",
+        "competitors": [
+          {
+            "name": "ChatGPT",
+            "url": "https://chat.openai.com/",
+            "comparison": "通用助手更强，但需要复制粘贴来回搬运，无法基于你的文献库带出处回答。"
+          },
+          {
+            "name": "Notion",
+            "url": "https://www.notion.so/",
+            "comparison": "文档和知识库全面，但 AI 是附加功能，长期写作和文献引用的体验不如 Writer Mode 专注。"
+          },
+          {
+            "name": "Zotero",
+            "url": "https://www.zotero.org/",
+            "comparison": "管理文献和引用最强，但不包含写作编辑器，也不会把资料带进 AI 上下文。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/writermode.io_1798862680.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "lastFeaturedDate": "2027-01-02",
+      "cooldownExpiresAt": "2027-01-16T04:18:40.198839+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1394471",
+      "name": "DoTell：AI 把一个问题铺成一张能改的无限画布",
+      "slug": "dotell",
+      "description": "输入或说出一个主题，AI 就在无限画布上铺开笔记、图片和关系图；你可以用手或 Apple Pencil 拖动、画箭头指示方向，让它继续在空位补内容。适合规划生意、学一门课或把想法想清楚。",
+      "url": "https://dotell.eu/",
+      "homepage": "https://dotell.eu/",
+      "type": "website",
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/dotell",
+      "firstSeen": "2026-12-31T23:26:03+00:00",
+      "tags": [
+        "无限画布",
+        "思维导图",
+        "AI 助手",
+        "创意工具",
+        "可视化"
+      ],
+      "analysis": {
+        "targetAudience": "习惯把想法摊开来看的创业者、设计师、学生和脑暴爱好者；想可视化梳理想法、却不想花时间自己画图的人。",
+        "useCases": [
+          "输入「帮我开一家 3D 打印生意」，让 AI 在画布上铺开要点、预算、视频和链接",
+          "用笔画出箭头表示新想法该放哪，AI 顺着箭头往那里补内容",
+          "把散落的笔记、Markdown、图片和链接拉到同一张画布上，由助手关联起来",
+          "用可复用组件让「定价」这类内容改一处、画布上别处同步",
+          "接入 Claude 等外部助手（MCP）读写这张画布，或随时回退到 AI 改之前的版本"
+        ],
+        "designIntent": "作者认为聊天机器人的回答会滚走，于是在 DoTell 里让答案落到画布上——你能看到全部、随意移动、在空白处接着长。AI 只在你明确要求时才改动已有内容，每次回答前都先存一个版本。",
+        "problemSolved": "解决「AI 聊完就散、想法不成形」的问题：所有 AI 产出都变成可摆放、可编辑的元素，带图层、布局、变量和组件；数据存在欧盟，AI 调用走欧盟的 Mistral 和 Black Forest Labs。",
+        "tags": [
+          "无限画布",
+          "思维导图",
+          "AI 助手",
+          "创意工具",
+          "可视化"
+        ],
+        "score": 8,
+        "scoreReason": "用空间化画布替代线性对话是 AI 产品里少见的方向，「画箭头、AI 跟随」有记忆点，支持手写笔和语音。扣分在还在 beta、付费起步 €7/月且 AI 功能要到 €15/月，部分标注还在 coming soon，稳定性待验证。",
+        "competitors": [
+          {
+            "name": "Miro",
+            "url": "https://miro.com/",
+            "comparison": "白板协作的成熟玩家，团队协作强，但 AI 主要做辅助整理，不会从一句话直接铺出整张图。"
+          },
+          {
+            "name": "Xmind",
+            "url": "https://xmind.com/",
+            "comparison": "传统思维导图工具，结构化能力强，但缺少 AI 自动填图和自由布置的无限画布。"
+          },
+          {
+            "name": "Napkin AI",
+            "url": "https://www.napkin.ai/",
+            "comparison": "擅长把文字变成图文并茂的视觉版面，但集中在单页视觉化，不是可持续编辑的画布。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1394471_1798862688.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "lastFeaturedDate": "2027-01-02",
+      "cooldownExpiresAt": "2027-01-16T04:18:40.198839+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "producthunt.com/r/p/1394253",
+      "name": "Spotyum：刷到美食视频，直接告诉你叫什么、帮你点单",
+      "slug": "spotyum",
+      "description": "把 Instagram、TikTok、YouTube 上的美食视频（或截图、照片）分享给它，就认出画面里的菜品，并一键在 DoorDash、Uber Eats 等外卖 App 里带着菜名打开搜索；想自己做则给出食谱和买菜清单。",
+      "url": "https://spotyum.vercel.app/",
+      "homepage": "https://spotyum.vercel.app/",
+      "type": "app",
+      "sourceChannels": [
+        "producthunt"
+      ],
+      "sourceUrl": "https://www.producthunt.com/products/spotyum",
+      "firstSeen": "2026-12-31T19:05:48+00:00",
+      "tags": [
+        "美食",
+        "图像识别",
+        "外卖",
+        "菜谱",
+        "Android"
+      ],
+      "analysis": {
+        "targetAudience": "爱在社交平台刷美食视频、却常常看到标题只有「wait for it」不知道是什么菜的人；外卖常客，以及想照着视频学做菜的家庭厨子。",
+        "useCases": [
+          "看到一条美食 Reel，分享给 Spotyum，得到菜名并直接跳到外卖 App 搜索",
+          "地方特色菜会同时给出当地叫法和英文名",
+          "一条视频里有好几道菜时逐道识别，最多 8 道",
+          "想自己做：给出分步食谱和食材清单，点食材跳去下单",
+          "把看中的菜分类收藏在手机里，而不是淹没在收藏夹"
+        ],
+        "designIntent": "作者被凌晨刷到的美食视频困住：Google Lens 有时能认出来，但还要截图、提问、再切外卖 App 搜，搜到的不一定送得到。于是他做了「分享视频 → 告诉你菜名 → 直接跳进你在用的外卖 App」这条顺手流程。",
+        "problemSolved": "视频标题和字幕往往不写菜名；看图工具识别完还要复制去别的应用。Spotyum 把识别、菜名、外卖搜索和菜谱串成一条链，免登录、无广告。",
+        "tags": [
+          "美食",
+          "图像识别",
+          "外卖",
+          "菜谱",
+          "Android"
+        ],
+        "score": 7,
+        "scoreReason": "痛点真实、流程顺，识别结果直接对接外卖 App 搜索这一步很聪明；14 个国家可用、免费无广告。扣分在只有 Android 且要从官网下 APK（未上 Play Store）、每天限 12 次，地方菜识别偶有漏识，单人作品的稳定性还要看。",
+        "competitors": [
+          {
+            "name": "Google Lens",
+            "url": "https://lens.google/",
+            "comparison": "视觉识别更强、覆盖更广，但识别完就结束，不接力外卖 App，也不给食谱和买菜清单。"
+          },
+          {
+            "name": "DoorDash",
+            "url": "https://www.doordash.com/",
+            "comparison": "点单的终点，但没有「从视频里认出菜」的入口。"
+          },
+          {
+            "name": "Paprika Recipe Manager",
+            "url": "https://www.paprikaapp.com/",
+            "comparison": "能做菜谱和买菜清单，但不会解析社交平台的美食视频。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/producthunt.com_r_p_1394253_1798862698.png",
+      "appStoreName": null,
+      "appStoreUrl": null,
+      "appStoreScreenshots": [],
+      "lastFeaturedDate": "2027-01-02",
+      "cooldownExpiresAt": "2027-01-16T04:18:40.198839+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    },
+    {
+      "id": "v2ex.com/t/1269373",
+      "name": "Flit：Mac 上复制一下、按 ⌘⇧T 就能翻译的端侧小工具",
+      "slug": "flit",
+      "description": "常驻菜单栏的 Mac 翻译工具：复制文字后按 ⌘⇧T 弹出译文浮窗，截图后按同一快捷键会自动 OCR 再翻译；用苹果设备端翻译模型，装上语言包后断网可用，不注册、无广告，翻译历史只存本机。",
+      "url": "https://x2z.online/flit/",
+      "homepage": "https://x2z.online/flit/",
+      "type": "app",
+      "sourceChannels": [
+        "v2ex"
+      ],
+      "sourceUrl": "https://www.v2ex.com/t/1269373",
+      "firstSeen": "2027-01-02T02:48:44+00:00",
+      "tags": [
+        "翻译",
+        "Mac 工具",
+        "端侧AI",
+        "隐私",
+        "OCR"
+      ],
+      "analysis": {
+        "targetAudience": "经常在 Mac 上读英文文档、技术资料和论文的人，以及想要一个「随手翻一句、不弹网页不登录」的小工具的用户。",
+        "useCases": [
+          "复制一段英文按 ⌘⇧T，浮窗直接显示译文",
+          "按 ⌃⌘⇧4 截图文字，再按 ⌘⇧T 自动 OCR 后翻译",
+          "把译文窗口钉在屏幕上，和原文对照着读",
+          "在本地历史里搜索以前翻过的内容",
+          "断网或飞机上，靠已下载的语言包继续翻译"
+        ],
+        "designIntent": "作者想要的操作只有「复制、按快捷键、看一眼译文、继续干活」三步，不注册账号、不做广告，也不愿把原文发到服务器，于是选用苹果系统自带的端侧翻译框架。",
+        "problemSolved": "划词翻译工具常要装扩展、登录或上传文本，系统翻译入口又藏得深。Flit 把入口缩成两个快捷键并常驻菜单栏，而且默认全部在设备上完成，图片里的文字也能直接翻。",
+        "tags": [
+          "翻译",
+          "Mac 工具",
+          "端侧AI",
+          "隐私",
+          "OCR"
+        ],
+        "score": 7,
+        "scoreReason": "极简、免费、无账号、端侧离线，符合 Mac 上高频轻量使用的场景。扣分在强依赖 macOS 26.4 以上的苹果翻译框架（语言对和效果都受系统限制）、功能单一容易被系统自带能力替代，也是首发独立作品。",
+        "competitors": [
+          {
+            "name": "DeepL for Mac",
+            "url": "https://www.deepl.com/mac-app",
+            "comparison": "翻译质量更强、语言对更多，但依赖云端，免费额度有限，需要联网。"
+          },
+          {
+            "name": "Bob",
+            "url": "https://bobtranslate.com/",
+            "comparison": "Mac 上的老牌划词翻译工具，支持多引擎和截图 OCR，但要授权付费、要配置 API，不是零设置即用。"
+          },
+          {
+            "name": "Apple 系统「翻译」",
+            "url": "https://www.apple.com/macos/",
+            "comparison": "同样用苹果端侧模型且免费，但要切到该 App，不支持复制即译和截图 OCR 的快捷流程。"
+          }
+        ]
+      },
+      "screenshotUrl": "assets/screenshots/v2ex.com_t_1269373_1798863471.png",
+      "appStoreName": "Flit",
+      "appStoreUrl": "https://apps.apple.com/cn/app/flit/id6762421586",
+      "appStoreScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/e2/73/e5e273ad-27e6-9d1e-50f3-1c4245f8c6fe/01-shortcut-zh-imagegen.jpg/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/37/93/a2379315-44ea-18ae-8779-57fa0df1fe8d/03-ocr-zh-imagegen.jpg/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/df/da/4adfda3d-3f81-14c0-8035-d1c4febcef8f/02-local-zh.jpg/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/8f/a9/ef8fa9dc-8c4e-414e-036f-4669c1151490/zh-translation.jpg/800x500bb.jpg"
+      ],
+      "lastFeaturedDate": "2027-01-02",
+      "cooldownExpiresAt": "2027-01-16T04:18:40.198839+00:00",
+      "metrics": {
+        "featuredInDaily": 1,
+        "featuredInWeekly": false
+      }
+    }
+  ]
+}
